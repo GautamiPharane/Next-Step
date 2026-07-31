@@ -232,7 +232,6 @@ margin:15px;
 padding:25px;
 border-radius:18px;
 box-shadow:0 5px 15px rgba(0,0,0,.15);
-transition:.4s;
 text-align:center;
 }
 
@@ -922,7 +921,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <div class="card">
 
-<img src="icons/career.png">
+<img src="https://www.shutterstock.com/search/career-counselors">
 
 <h3>Career Guidance</h3>
 
@@ -932,7 +931,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <div class="card">
 
-<img src="icons/company.png">
+<img src="top comapnies.webp">
 
 <h3>Top Companies</h3>
 
@@ -942,7 +941,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <div class="card">
 
-<img src="icons/resume.png">
+<img src="C:\xampp\htdocs\gautami php\Next Step\image\resum bulider.jpg">
 
 <h3>Resume Builder</h3>
 
@@ -1209,7 +1208,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/amazon.png">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ64NWxsS5BvKPRrFIXT1ZqmjZD-gqmi3rMpvWtB07_gQ&s=10">
 
 <h3>Amazon</h3>
 
@@ -1237,7 +1236,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/infosys.png">
+<img src="Infosys.jpg">
 
 <h3>Infosys</h3>
 
