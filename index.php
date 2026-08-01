@@ -824,7 +824,7 @@ margin-top:20px;
 
 <div class="logo">
 
-<img src="images/logo.png">
+<img src="image/logo.jpeg" height=90% width=50%>
 
 <div>
 
@@ -941,7 +941,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <div class="card">
 
-<img src="images/resum bulider.jpg">
+<img src="image/resum bulider.jpg">
 
 <h3>Resume Builder</h3>
 
@@ -1082,7 +1082,7 @@ Choose your dream career and explore detailed guidance.
 
 <div class="career-card">
 
-<img src="image/Aritificial Intelligence.jpg">
+<img src="image/Artificial Intelligence.jpg">
 
 <h3>Artificial Intelligence</h3>
 
@@ -1180,7 +1180,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/Google.jpg">
+<img src="image/Google.jpg">
 
 <h3>Google</h3>
 
@@ -1194,7 +1194,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/Microsoft.png">
+<img src="image/Microsoft.png">
 
 <h3>Microsoft</h3>
 
@@ -1208,7 +1208,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/Amazon.png">
+<img src="image/Amazon.png">
 
 <h3>Amazon</h3>
 
@@ -1222,7 +1222,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/TCS.jpg">
+<img src="image/TCS.jpg">
 
 <h3>TCS</h3>
 
@@ -1250,7 +1250,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/Wipro.jpg">
+<img src="image/Wipro.jpg">
 
 <h3>Wipro</h3>
 
@@ -1264,7 +1264,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/Capgemini.png">
+<img src="image/Capgemini.png">
 
 <h3>Capgemini</h3>
 
@@ -1278,7 +1278,7 @@ Explore top companies and prepare for your dream job.
 
 <div class="company-card">
 
-<img src="images/Accenture.png">
+<img src="image/Accenture.png">
 
 <h3>Accenture</h3>
 
@@ -1306,7 +1306,7 @@ Read career guidance articles and improve your placement preparation.
 
 <div class="blog-card">
 
-<img src="images/blog1.jpg">
+<img src="image/blog1.jpg">
 
 <h3>How to Crack Your First Interview</h3>
 
