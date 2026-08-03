@@ -840,9 +840,9 @@ margin-top:20px;
 
 <ul>
 
-<li><a href="#">Home</a></li>
+<li><a href="index.php">Home</a></li>
 
-<li><a href="#">Career</a></li>
+<li><a href="career.php">Career</a></li>
 
 <li><a href="#">Company</a></li>
 
@@ -890,7 +890,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <div class="right">
 
-<img src="images/student.png" alt="Career">
+<img src="image/main.png" alt="Career">
 
 <div class="box1">
 <h3>500+</h3>
@@ -988,7 +988,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <div class="why-image">
 
-<img src="images/why.png" alt="Career Guidance">
+<img src="image/career.png" alt="Career Guidance">
 
 </div>
 
@@ -1306,7 +1306,7 @@ Read career guidance articles and improve your placement preparation.
 
 <div class="blog-card">
 
-<img src="image/blog1.jpg">
+<img src="image/how to Crack Your First Interview.jpg">
 
 <h3>How to Crack Your First Interview</h3>
 
@@ -1320,7 +1320,7 @@ Learn how to answer HR questions confidently and make a great first impression.
 
 <div class="blog-card">
 
-<img src="images/blog2.jpg">
+<img src="image/Build an ATS Friendly Resume.jpg">
 
 <h3>Build an ATS Friendly Resume</h3>
 
@@ -1334,7 +1334,7 @@ Create a resume that increases your chances of getting shortlisted.
 
 <div class="blog-card">
 
-<img src="images/blog3.jpg">
+<img src="image/Top 10 In-Demand IT Skills.jpg">
 
 <h3>Top 10 In-Demand IT Skills</h3>
 
@@ -1362,7 +1362,7 @@ Follow these simple steps to achieve your dream career.
 <div class="roadmap-container">
 
 <div class="step">
-<img src="icons/career.png">
+<img src="image/step 1.webp">
 <h3>Step 1</h3>
 <h4>Choose Career</h4>
 <p>Select the career that matches your interests.</p>
@@ -1371,7 +1371,7 @@ Follow these simple steps to achieve your dream career.
 <div class="arrow">➜</div>
 
 <div class="step">
-<img src="icons/skills.png">
+<img src="image/step 2.jpg">
 <h3>Step 2</h3>
 <h4>Learn Skills</h4>
 <p>Develop technical and soft skills.</p>
@@ -1380,7 +1380,7 @@ Follow these simple steps to achieve your dream career.
 <div class="arrow">➜</div>
 
 <div class="step">
-<img src="images/resume builder.jpg">
+<img src="image/step3.avif">
 <h3>Step 3</h3>
 <h4>Build Resume</h4>
 <p>Create a professional ATS-friendly resume.</p>
@@ -1389,7 +1389,7 @@ Follow these simple steps to achieve your dream career.
 <div class="arrow">➜</div>
 
 <div class="step">
-<img src="images/interview practice.png">
+<img src="image/interview practice.png">
 <h3>Step 4</h3>
 <h4>Interview Practice</h4>
 <p>Prepare HR and technical interview questions.</p>
@@ -1398,7 +1398,7 @@ Follow these simple steps to achieve your dream career.
 <div class="arrow">➜</div>
 
 <div class="step">
-<img src="images/company.png">
+<img src="image/step 5.jpg">
 <h3>Step 5</h3>
 <h4>Get Placed</h4>
 <p>Apply to companies and start your career.</p>
