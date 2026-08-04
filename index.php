@@ -8,811 +8,1876 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
 <style>
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   GLOBAL
+=========================== */
 
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
 }
 
 body{
-background:#f7f9fc;
+    background:#f4f8fc;
+    color:#1e293b;
+    overflow-x:hidden;
 }
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#eef2f7;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#1d4ed8;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+section{
+    padding:90px 8%;
+}
+
+/* ===========================
+HEADER
+=========================== */
+/*==========================
+   PREMIUM HEADER
+==========================*/
 
 header{
-width:100%;
-height:90px;
-background:white;
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:0 70px;
-box-shadow:0 2px 10px rgba(0,0,0,.1);
-position:sticky;
-top:0;
-z-index:1000;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:90px;
+    background:#000;      /* Black Header */
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 70px;
+    z-index:9999;
+    box-shadow:0 5px 20px rgba(0,0,0,.5);
 }
 
+/* Body ला Header खाली Space */
+body{
+    padding-top:90px;
+}
+
+/* Logo */
+
 .logo{
-display:flex;
-align-items:center;
+    display:flex;
+    align-items:center;
 }
 
 .logo img{
-width:60px;
-margin-right:12px;
+    width:80px;          /* Logo मोठा */
+    height:80px;
+    border-radius:50%;
+    margin-right:15px;
 }
 
 .logo h2{
-color:#0F172A;
-font-size:30px;
+    color:#fff;
+    font-size:34px;
+    font-weight:bold;
 }
 
 .logo p{
-font-size:14px;
-color:#666;
+    color:#d1d5db;
+    font-size:15px;
 }
 
+/* Navigation */
+
 nav ul{
-display:flex;
-list-style:none;
+    display:flex;
+    list-style:none;
 }
 
 nav ul li{
-margin-left:30px;
+    margin-left:35px;
 }
 
 nav ul li a{
-text-decoration:none;
-color:#0F172A;
-font-weight:bold;
-transition:.3s;
+    text-decoration:none;
+    color:white;          /* White Menu */
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+    padding-bottom:5px;
 }
 
 nav ul li a:hover{
-color:#2563EB;
+    color:#3b82f6;
+    border-bottom:2px solid #3b82f6;
 }
 
+/* ===========================
+HERO
+=========================== */
+
 .hero{
-width:100%;
-min-height:90vh;
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:80px;
-background:linear-gradient(to right,#eef5ff,#ffffff);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:60px;
+
+    background:
+    linear-gradient(135deg,#eff6ff,#ffffff,#dbeafe);
+
+    padding-top:130px;
 }
 
 .left{
-width:50%;
+
+    width:50%;
 }
 
 .left h1{
-font-size:60px;
-color:#0F172A;
-margin-bottom:20px;
+
+    font-size:68px;
+
+    line-height:1.2;
+
+    color:#0f172a;
+
+    margin-bottom:25px;
 }
 
 .left h1 span{
-color:#2563EB;
+
+    color:#2563eb;
 }
 
 .left p{
-font-size:20px;
-line-height:32px;
-color:#555;
-margin-bottom:35px;
+
+    font-size:19px;
+
+    color:#475569;
+
+    line-height:34px;
+
+    margin-bottom:35px;
 }
 
+/* ===========================
+SEARCH BOX
+=========================== */
+
 .search-box{
-width:600px;
-height:60px;
-background:white;
-display:flex;
-align-items:center;
-border-radius:40px;
-box-shadow:0 0 15px rgba(0,0,0,.15);
-overflow:hidden;
+
+    display:flex;
+
+    align-items:center;
+
+    background:white;
+
+    border-radius:60px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 40px rgba(37,99,235,.18);
+
+    border:2px solid transparent;
+
+    transition:.35s;
+}
+
+.search-box:hover{
+
+    border-color:#2563eb;
 }
 
 .search-box i{
-font-size:20px;
-padding-left:20px;
-color:#2563EB;
+
+    font-size:22px;
+
+    color:#2563eb;
+
+    padding:0 22px;
 }
 
 .search-box input{
-width:100%;
-border:none;
-outline:none;
-padding:15px;
-font-size:17px;
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    font-size:17px;
+
+    padding:20px 10px;
 }
 
 .search-box button{
-width:150px;
-height:60px;
-background:#2563EB;
-color:white;
-border:none;
-font-size:16px;
-cursor:pointer;
+
+    padding:20px 35px;
+
+    border:none;
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
 }
 
+.search-box button:hover{
+
+    background:linear-gradient(135deg,#1d4ed8,#0f4ad8);
+}
+
+/* ===========================
+BUTTONS
+=========================== */
+
 .hero-btn{
-margin-top:35px;
+
+    margin-top:40px;
 }
 
 .hero-btn a{
-text-decoration:none;
-padding:15px 35px;
-background:#2563EB;
-color:white;
-border-radius:8px;
-margin-right:15px;
-display:inline-block;
-transition:.3s;
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:16px 36px;
+
+    border-radius:50px;
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:white;
+
+    font-weight:600;
+
+    margin-right:15px;
+
+    transition:.35s;
+
+    box-shadow:0 15px 30px rgba(37,99,235,.25);
 }
 
 .hero-btn a:hover{
-background:#1D4ED8;
+
+    transform:translateY(-6px);
+
+    box-shadow:0 25px 40px rgba(37,99,235,.35);
 }
 
+/* ===========================
+RIGHT IMAGE
+=========================== */
+
 .right{
-width:45%;
-position:relative;
-text-align:center;
+
+    width:45%;
+
+    position:relative;
 }
 
 .right img{
-width:500px;
+
+    width:100%;
+
+    border-radius:25px;
+
+    animation:float 4s ease-in-out infinite;
+
+    filter:drop-shadow(0 25px 45px rgba(0,0,0,.18));
 }
 
-.box1,.box2,.box3{
-position:absolute;
-background:white;
-padding:15px;
-border-radius:12px;
-box-shadow:0 5px 15px rgba(0,0,0,.15);
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+}
+
+50%{
+
+transform:translateY(-15px);
+}
+
+100%{
+
+transform:translateY(0px);
+}
+
+}
+
+/* ===========================
+FLOATING BOX
+=========================== */
+
+.box1,
+.box2,
+.box3{
+
+    position:absolute;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+    transition:.35s;
+}
+
+.box1:hover,
+.box2:hover,
+.box3:hover{
+
+    transform:scale(1.08);
 }
 
 .box1{
-top:20px;
-left:20px;
+
+    top:20px;
+
+    left:-20px;
 }
 
 .box2{
-bottom:120px;
-right:20px;
+
+    top:45%;
+
+    right:-25px;
 }
 
 .box3{
-bottom:20px;
-left:100px;
+
+    bottom:0;
+
+    left:-15px;
 }
 
 .box1 h3,
 .box2 h3,
 .box3 h3{
-color:#2563EB;
-font-size:28px;
+
+    color:#2563eb;
+
+    font-size:30px;
 }
 
 .box1 p,
 .box2 p,
 .box3 p{
-color:#555;
+
+    color:#64748b;
+}
+/*=====================================
+        SECTION TITLE
+======================================*/
+
+section h2{
+    font-size:48px;
+    text-align:center;
+    color:#0f172a;
+    font-weight:700;
+    margin-bottom:15px;
 }
 
+section h2 span{
+    color:#2563eb;
+}
+
+section .sub-title,
+.career-text,
+.company-text,
+.blog-text,
+.roadmap-text,
+.statistics-text,
+.faq-text{
+    text-align:center;
+    color:#64748b;
+    font-size:18px;
+    line-height:30px;
+    margin-bottom:60px;
+}
+
+/*=====================================
+        SERVICES
+======================================*/
 
 .services{
-padding:70px;
-background:#ffffff;
-text-align:center;
-}
-
-.services h2{
-font-size:40px;
-color:#0F172A;
-margin-bottom:40px;
+    background:#ffffff;
 }
 
 .service-container{
-display:flex;
-gap:25px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    justify-content:center;
 }
 
 .card{
-display:inline-block;
-width:250px;
-height:250px;
-background:white;
-margin:15px;
-padding:25px;
-border-radius:18px;
-box-shadow:0 5px 15px rgba(0,0,0,.15);
-text-align:center;
+
+    background:#ffffff;
+
+    border-radius:25px;
+
+    padding:35px 30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    border:1px solid #e5e7eb;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.05);
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:6px;
+
+    background:linear-gradient(90deg,#2563eb,#60a5fa);
 }
 
 .card:hover{
-transform:translateY(-10px);
-box-shadow:0 10px 25px rgba(37,99,235,.3);
+
+    transform:translateY(-15px);
+
+    box-shadow:
+    0 25px 45px rgba(37,99,235,.18);
 }
 
 .card img{
-width:70px;
-height:70px;
-margin-bottom:20px;
+
+    width:90px;
+
+    height:90px;
+
+    object-fit:contain;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    transition:.4s;
+}
+
+.card:hover img{
+
+    transform:rotate(10deg) scale(1.08);
 }
 
 .card h3{
-margin-bottom:15px;
-color:#0F172A;
+
+    color:#0f172a;
+
+    margin-bottom:15px;
+
+    font-size:23px;
 }
 
 .card p{
-font-size:15px;
-color:#666;
-line-height:24px;
+
+    color:#64748b;
+
+    line-height:28px;
 }
+
+/*=====================================
+        WHY CHOOSE
+======================================*/
 
 .why{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:80px;
-background:#f8fbff;
-}
 
-.why-image{
-width:45%;
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+    background:#f8fbff;
 }
 
 .why-image img{
-width:100%;
-}
 
-.why-content{
-width:50%;
+    border-radius:30px;
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.12);
 }
 
 .why-content h2{
-font-size:42px;
-color:#0F172A;
-margin-bottom:20px;
-}
 
-.why-content span{
-color:#2563EB;
+    text-align:left;
+
+    margin-bottom:20px;
 }
 
 .why-content p{
-font-size:18px;
-color:#555;
-line-height:30px;
-margin-bottom:30px;
+
+    color:#64748b;
+
+    line-height:32px;
+
+    margin-bottom:35px;
+
+    font-size:18px;
 }
 
 .why-box{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:20px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
 }
 
 .info{
-background:white;
-padding:20px;
-border-radius:15px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-transition:.3s;
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    transition:.35s;
+
+    border-left:5px solid #2563eb;
+
+    box-shadow:
+    0 12px 30px rgba(0,0,0,.06);
 }
 
 .info:hover{
-transform:translateY(-8px);
-box-shadow:0 10px 20px rgba(37,99,235,.25);
+
+    transform:translateY(-10px);
+
+    background:#2563eb;
 }
 
 .info h3{
-color:#2563EB;
-margin-bottom:10px;
+
+    color:#2563eb;
+
+    margin-bottom:12px;
+
+    transition:.3s;
 }
 
 .info p{
-font-size:15px;
-line-height:24px;
-margin:0;
+
+    color:#64748b;
+
+    line-height:26px;
+
+    transition:.3s;
 }
+
+.info:hover h3,
+.info:hover p{
+
+    color:#fff;
+}
+
+/*=====================================
+        CAREER
+======================================*/
 
 .career{
-padding:80px;
-background:#ffffff;
-text-align:center;
-}
 
-.career h2{
-font-size:42px;
-color:#0F172A;
-margin-bottom:15px;
-}
-
-.career-text{
-font-size:18px;
-color:#666;
-margin-bottom:50px;
+    background:#ffffff;
 }
 
 .career-container{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:25px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:35px;
 }
 
 .career-card{
-background:#fff;
-padding:30px;
-border-radius:18px;
-box-shadow:0 5px 15px rgba(0,0,0,.12);
-transition:.4s;
+
+    background:#ffffff;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    border:1px solid #edf1f7;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.05);
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.career-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    left:0;
+
+    top:-100%;
+
+    background:linear-gradient(
+    rgba(37,99,235,.05),
+    rgba(37,99,235,.18));
+
+    transition:.4s;
+}
+
+.career-card:hover::before{
+
+    top:0;
 }
 
 .career-card:hover{
-transform:translateY(-10px);
-box-shadow:0 10px 25px rgba(37,99,235,.25);
+
+    transform:translateY(-15px);
+
+    box-shadow:
+    0 25px 45px rgba(37,99,235,.18);
 }
 
 .career-card img{
-width:70px;
-height:70px;
-margin-bottom:20px;
+
+    width:95px;
+
+    height:95px;
+
+    object-fit:contain;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    transition:.4s;
+}
+
+.career-card:hover img{
+
+    transform:scale(1.1) rotate(6deg);
 }
 
 .career-card h3{
-margin-bottom:15px;
-color:#0F172A;
+
+    color:#0f172a;
+
+    margin-bottom:15px;
+
+    font-size:24px;
 }
 
 .career-card p{
-font-size:15px;
-line-height:25px;
-color:#666;
-margin-bottom:20px;
+
+    color:#64748b;
+
+    line-height:28px;
+
+    margin-bottom:30px;
 }
 
 .career-card a{
-display:inline-block;
-padding:10px 20px;
-background:#2563EB;
-color:white;
-text-decoration:none;
-border-radius:8px;
-transition:.3s;
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:#fff;
+
+    padding:14px 30px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.35s;
 }
 
 .career-card a:hover{
-background:#1D4ED8;
+
+    transform:scale(1.08);
+
+    box-shadow:
+    0 15px 35px rgba(37,99,235,.30);
 }
+
+/*====================================
+        COMPANY SECTION
+====================================*/
+
 .company{
-padding:80px;
-background:#F8FAFC;
-text-align:center;
-}
-
-.company h2{
-font-size:42px;
-color:#0F172A;
-margin-bottom:15px;
-}
-
-.company-text{
-font-size:18px;
-color:#666;
-margin-bottom:50px;
+    background:#f8fbff;
 }
 
 .company-container{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:25px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:35px;
 }
 
 .company-card{
-background:white;
-padding:25px;
-border-radius:18px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-transition:.4s;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.06);
+
+    border:1px solid #edf2f7;
+}
+
+.company-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+    height:5px;
+
+    left:0;
+    top:0;
+
+    background:linear-gradient(90deg,#2563eb,#60a5fa);
 }
 
 .company-card:hover{
-transform:translateY(-10px);
-box-shadow:0 10px 20px rgba(37,99,235,.25);
+
+    transform:translateY(-15px);
+
+    box-shadow:0 25px 50px rgba(37,99,235,.18);
 }
 
 .company-card img{
-width:90px;
-height:90px;
-margin-bottom:20px;
+
+    width:100px;
+    height:100px;
+
+    object-fit:contain;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    transition:.4s;
+}
+
+.company-card:hover img{
+
+    transform:scale(1.08) rotate(5deg);
 }
 
 .company-card h3{
-margin-bottom:10px;
-color:#0F172A;
+
+    font-size:24px;
+
+    margin-bottom:12px;
+
+    color:#0f172a;
 }
 
 .company-card p{
-color:#666;
-margin-bottom:8px;
+
+    color:#64748b;
+
+    margin-bottom:10px;
 }
 
 .company-card h4{
-color:#2563EB;
-margin-bottom:20px;
+
+    color:#2563eb;
+
+    font-size:28px;
+
+    margin-bottom:25px;
 }
 
 .company-card a{
-display:inline-block;
-padding:10px 22px;
-background:#2563EB;
-color:white;
-text-decoration:none;
-border-radius:8px;
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:14px 28px;
+
+    border-radius:40px;
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:#fff;
+
+    transition:.35s;
 }
 
 .company-card a:hover{
-background:#1D4ED8;
+
+    transform:scale(1.05);
 }
+
+/*====================================
+        BLOG
+====================================*/
 
 .blog{
-padding:80px;
-background:#ffffff;
-text-align:center;
-}
 
-.blog h2{
-font-size:42px;
-color:#0F172A;
-margin-bottom:15px;
-}
-
-.blog-text{
-font-size:18px;
-color:#666;
-margin-bottom:50px;
+    background:#ffffff;
 }
 
 .blog-container{
-display:flex;
-justify-content:center;
-gap:30px;
-flex-wrap:wrap;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+    gap:40px;
 }
 
 .blog-card{
-width:350px;
-background:white;
-border-radius:18px;
-overflow:hidden;
-box-shadow:0 5px 15px rgba(0,0,0,.12);
-transition:.4s;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
 }
 
 .blog-card:hover{
-transform:translateY(-10px);
-box-shadow:0 10px 25px rgba(37,99,235,.25);
+
+    transform:translateY(-15px);
 }
 
 .blog-card img{
-width:100%;
-height:220px;
-object-fit:cover;
+
+    width:100%;
+
+    height:230px;
+
+    object-fit:cover;
+
+    transition:.4s;
+}
+
+.blog-card:hover img{
+
+    transform:scale(1.08);
 }
 
 .blog-card h3{
-padding:20px 20px 10px;
-color:#0F172A;
+
+    padding:25px;
+
+    padding-bottom:10px;
+
+    color:#0f172a;
 }
 
 .blog-card p{
-padding:0 20px 20px;
-color:#666;
-line-height:25px;
+
+    padding:0 25px;
+
+    line-height:30px;
+
+    color:#64748b;
 }
 
 .blog-card a{
-display:inline-block;
-margin-bottom:25px;
-padding:12px 25px;
-background:#2563EB;
-color:white;
-text-decoration:none;
-border-radius:8px;
+
+    display:inline-block;
+
+    margin:25px;
+
+    text-decoration:none;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    padding:12px 25px;
+
+    border-radius:40px;
+
+    transition:.35s;
 }
 
 .blog-card a:hover{
-background:#1D4ED8;
+
+    background:#1d4ed8;
 }
 
+/*====================================
+        ROADMAP
+====================================*/
 
 .roadmap{
-padding:80px;
-background:#F8FAFC;
-text-align:center;
-}
 
-.roadmap h2{
-font-size:42px;
-color:#0F172A;
-margin-bottom:15px;
-}
-
-.roadmap-text{
-font-size:18px;
-color:#666;
-margin-bottom:50px;
+    background:linear-gradient(135deg,#eef6ff,#ffffff);
 }
 
 .roadmap-container{
-display:flex;
-justify-content:center;
-align-items:center;
-flex-wrap:wrap;
-gap:15px;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    justify-content:center;
+
+    align-items:center;
 }
 
 .step{
-width:200px;
-background:white;
-padding:25px;
-border-radius:18px;
-box-shadow:0 5px 15px rgba(0,0,0,.12);
-transition:.3s;
+
+    
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+
+    width:100%;
+
+    max-width:260px;
+
+    margin:auto;
+}
 }
 
 .step:hover{
-transform:translateY(-8px);
-box-shadow:0 10px 25px rgba(37,99,235,.25);
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(37,99,235,.18);
 }
 
 .step img{
-width:70px;
-height:70px;
-margin-bottom:15px;
+
+    width:90px;
+
+    height:90px;
+
+    object-fit:contain;
+
+    margin:auto;
+
+    margin-bottom:20px;
 }
 
 .step h3{
-color:#2563EB;
-margin-bottom:8px;
+
+    color:#2563eb;
+
+    margin-bottom:10px;
 }
 
 .step h4{
-margin-bottom:12px;
-color:#0F172A;
+
+    color:#0f172a;
+
+    margin-bottom:15px;
 }
 
 .step p{
-font-size:15px;
-line-height:24px;
-color:#666;
+
+    color:#64748b;
+
+    line-height:28px;
 }
 
 .arrow{
-font-size:35px;
-color:#2563EB;
-font-weight:bold;
+    display:none;
 }
 
+/* Floating Animation */
+
+.step:nth-child(even){
+
+    animation:updown 4s infinite;
+}
+
+@keyframes updown{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/*====================================
+        STATISTICS
+====================================*/
 
 .statistics{
-padding:80px;
-background:#ffffff;
-text-align:center;
-}
-
-.statistics h2{
-font-size:42px;
-color:#0F172A;
-margin-bottom:15px;
-}
-
-.statistics-text{
-font-size:18px;
-color:#666;
-margin-bottom:50px;
+    background:#ffffff;
 }
 
 .statistics-container{
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-gap:25px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    margin-top:50px;
 }
 
 .stat-card{
-width:220px;
-background:#F8FAFC;
-padding:30px;
-border-radius:18px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-transition:.3s;
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    border:1px solid #edf2f7;
 }
 
 .stat-card:hover{
-background:#2563EB;
-color:white;
-transform:translateY(-10px);
+
+    transform:translateY(-12px);
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:#fff;
 }
 
 .stat-card img{
-width:65px;
-height:65px;
-margin-bottom:20px;
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    margin-bottom:20px;
 }
 
 .stat-card h3{
-font-size:34px;
-margin-bottom:10px;
-color:#2563EB;
+
+    font-size:38px;
+
+    color:#2563eb;
+
+    margin-bottom:10px;
+
+    transition:.3s;
+}
+
+.stat-card p{
+
+    color:#64748b;
+
+    transition:.3s;
 }
 
 .stat-card:hover h3,
 .stat-card:hover p{
-color:white;
+
+    color:#fff;
 }
 
-.stat-card p{
-font-size:16px;
-color:#555;
-}
-
+/*====================================
+        FAQ
+====================================*/
 
 .faq{
-padding:80px;
-background:#F8FAFC;
-text-align:center;
-}
 
-.faq h2{
-font-size:42px;
-color:#0F172A;
-margin-bottom:15px;
-}
-
-.faq-text{
-font-size:18px;
-color:#666;
-margin-bottom:40px;
+    background:#f8fbff;
 }
 
 .faq-container{
-width:80%;
-margin:auto;
+
+    width:85%;
+
+    margin:auto;
 }
 
 details{
-background:white;
-margin-bottom:18px;
-padding:18px 25px;
-border-radius:12px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-text-align:left;
+
+    background:#fff;
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.06);
+
+    overflow:hidden;
+
+    transition:.3s;
+}
+
+details:hover{
+
+    transform:translateY(-4px);
 }
 
 summary{
-font-size:18px;
-font-weight:bold;
-cursor:pointer;
-color:#2563EB;
+
+    padding:20px 25px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#2563eb;
+
+    list-style:none;
+}
+
+summary::-webkit-details-marker{
+
+    display:none;
 }
 
 details p{
-margin-top:15px;
-line-height:28px;
-color:#555;
+
+    padding:0 25px 25px;
+
+    line-height:30px;
+
+    color:#64748b;
 }
 
+/*====================================
+        TESTIMONIAL
+====================================*/
 
+.testimonial{
 
-.testimonial,
-.newsletter,
-.contact{
-padding:80px;
-text-align:center;
+    background:#ffffff;
 }
 
 .testimonial-container{
-display:flex;
-justify-content:center;
-gap:25px;
-flex-wrap:wrap;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:35px;
 }
 
 .testimonial-card{
-width:300px;
-padding:25px;
-background:white;
-border-radius:15px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(37,99,235,.18);
 }
 
 .testimonial-card img{
-width:90px;
-height:90px;
-border-radius:50%;
-margin-bottom:15px;
+
+    width:110px;
+
+    height:110px;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    border:5px solid #2563eb;
+
+    margin-bottom:20px;
+}
+
+.testimonial-card h3{
+
+    color:#0f172a;
+
+    margin-bottom:8px;
+}
+
+.testimonial-card h4{
+
+    color:#2563eb;
+
+    margin-bottom:18px;
+}
+
+.testimonial-card p{
+
+    color:#64748b;
+
+    line-height:30px;
+
+    font-style:italic;
+}
+
+/*====================================
+        NEWSLETTER
+====================================*/
+
+.newsletter{
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:#fff;
+
+    border-radius:30px;
+
+    width:90%;
+
+    margin:70px auto;
+}
+
+.newsletter h2{
+
+    color:#fff;
 }
 
 .newsletter input{
-width:350px;
-padding:15px;
-border:1px solid #ccc;
-border-radius:8px;
+
+    width:380px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:50px;
+
+    outline:none;
+
+    font-size:16px;
 }
 
 .newsletter button{
-padding:15px 25px;
-background:#2563EB;
-color:white;
-border:none;
-border-radius:8px;
-margin-left:10px;
-cursor:pointer;
+
+    padding:18px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#fff;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    margin-left:10px;
+
+    transition:.3s;
+}
+
+.newsletter button:hover{
+
+    transform:scale(1.05);
+}
+
+/*====================================
+        CONTACT
+====================================*/
+
+.contact{
+
+    background:#f8fbff;
 }
 
 .contact-box{
-display:flex;
-justify-content:space-around;
-flex-wrap:wrap;
-margin-top:40px;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    margin-top:40px;
 }
 
-.contact form input,
-.contact form textarea{
-width:350px;
-padding:12px;
-margin-bottom:15px;
-border:1px solid #ccc;
-border-radius:8px;
-display:block;
+.contact form{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
 }
 
-.contact form textarea{
-height:120px;
-resize:none;
+.contact input,
+.contact textarea{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-bottom:20px;
+
+    border:1px solid #dbe4ef;
+
+    border-radius:12px;
+
+    outline:none;
+
+    transition:.3s;
+
+    font-size:16px;
+}
+
+.contact input:focus,
+.contact textarea:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+}
+
+.contact textarea{
+
+    height:150px;
+
+    resize:none;
 }
 
 .contact button{
-padding:12px 25px;
-background:#2563EB;
-color:white;
-border:none;
-border-radius:8px;
-cursor:pointer;
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:#fff;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.35s;
 }
 
+.contact button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.30);
+}
+/*====================================
+        PREMIUM FOOTER
+====================================*/
+
 footer{
-background:#0F172A;
-color:white;
-padding:50px;
-margin-top:50px;
+
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+
+    color:#ffffff;
+
+    padding:80px 8% 30px;
 }
 
 .footer-container{
-display:flex;
-justify-content:space-around;
-flex-wrap:wrap;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:50px;
+
+    margin-bottom:40px;
+}
+
+.footer-container h2,
+.footer-container h3{
+
+    margin-bottom:20px;
+
+    color:#ffffff;
+}
+
+.footer-container p{
+
+    color:#cbd5e1;
+
+    line-height:28px;
 }
 
 .footer-container a{
-display:block;
-color:white;
-text-decoration:none;
-margin-top:10px;
+
+    display:block;
+
+    color:#cbd5e1;
+
+    text-decoration:none;
+
+    margin-bottom:12px;
+
+    transition:.3s;
 }
 
+.footer-container a:hover{
+
+    color:#60a5fa;
+
+    transform:translateX(8px);
+}
+
+/*====================================
+        SOCIAL ICONS
+====================================*/
+
+.social{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:25px;
+}
+
+.social a{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,255,255,.08);
+
+    color:#fff;
+
+    font-size:20px;
+
+    transition:.35s;
+}
+
+.social a:hover{
+
+    background:#2563eb;
+
+    transform:translateY(-6px) rotate(360deg);
+}
+
+/*====================================
+        COPYRIGHT
+====================================*/
+
 .copy{
-text-align:center;
-margin-top:20px;
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+    margin-top:30px;
+
+    padding-top:25px;
+
+    text-align:center;
+
+    color:#cbd5e1;
+
+    font-size:15px;
+}
+
+/*====================================
+        SCROLL TO TOP
+====================================*/
+
+.top-btn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    box-shadow:0 12px 30px rgba(37,99,235,.35);
+
+    transition:.35s;
+
+    z-index:999;
+}
+
+.top-btn:hover{
+
+    transform:translateY(-8px);
+
+    background:#1d4ed8;
+}
+
+/*====================================
+        FADE ANIMATION
+====================================*/
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+.card,
+.career-card,
+.company-card,
+.blog-card,
+.step,
+.stat-card,
+.testimonial-card,
+.info{
+
+    animation:fadeUp .8s ease;
+}
+
+/*====================================
+        RESPONSIVE
+====================================*/
+
+@media(max-width:992px){
+
+header{
+
+    flex-direction:column;
+
+    padding:20px;
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:20px;
+}
+
+.hero{
+
+    flex-direction:column;
+
+    text-align:center;
+}
+
+.left,
+.right{
+
+    width:100%;
+}
+
+.left h1{
+
+    font-size:50px;
+}
+
+.search-box{
+
+    width:100%;
+}
+
+.why{
+
+    grid-template-columns:1fr;
+}
+
+.contact-box{
+
+    grid-template-columns:1fr;
+}
+
+.newsletter input{
+
+    width:100%;
+
+    margin-bottom:15px;
+}
+
+.newsletter button{
+
+    width:100%;
+
+    margin-left:0;
+}
+
+.box1,
+.box2,
+.box3{
+
+    display:none;
+}
+
+}
+
+@media(max-width:768px){
+
+section{
+
+    padding:70px 20px;
+}
+
+section h2{
+
+    font-size:34px;
+}
+
+.left h1{
+
+    font-size:40px;
+}
+
+.left p{
+
+    font-size:16px;
+}
+
+.search-box{
+
+    flex-direction:column;
+
+    border-radius:20px;
+}
+
+.search-box input{
+
+    width:100%;
+
+    text-align:center;
+}
+
+.search-box button{
+
+    width:100%;
+}
+
+.arrow{
+
+    display:none;
+}
+
+}
+
+@media(max-width:576px){
+
+.logo h2{
+
+    font-size:24px;
+}
+
+.logo p{
+
+    font-size:12px;
+}
+
+.hero{
+
+    padding-top:150px;
+}
+
+.hero-btn a{
+
+    display:block;
+
+    margin:15px auto;
+
+    width:220px;
+
+    text-align:center;
+}
+
+.newsletter{
+
+    width:95%;
+}
+
+.footer-container{
+
+    text-align:center;
+}
+
+.social{
+
+    justify-content:center;
+}
+
+}
+
+/*====================================
+        HOVER EFFECTS
+====================================*/
+
+img{
+
+    transition:.4s;
+}
+
+img:hover{
+
+    transform:scale(1.03);
+}
+
+button{
+
+    transition:.35s;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+}
+
+html{
+
+    scroll-behavior:smooth;
 }
 </style>
 
@@ -836,7 +1901,7 @@ margin-top:20px;
 
 </div>
 
-<nav>
+<nav style="text-decoration:none;">
 
 <ul>
 
@@ -844,13 +1909,13 @@ margin-top:20px;
 
 <li><a href="career.php">Career</a></li>
 
-<li><a href="#">Company</a></li>
+<li><a href="company.php">Company</a></li>
 
-<li><a href="#">Resume Builder</a></li>
+<li><a href="resume-builder.php">Resume Builder</a></li>
 
-<li><a href="#">Interview Practice</a></li>
+<li><a href="interview.php">Interview Practice</a></li>
 
-<li><a href="#">Feedback</a></li>
+<li><a href="feedback.php">Feedback</a></li>
 
 </ul>
 
@@ -880,9 +1945,6 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <div class="hero-btn">
 
-<a href="#">Explore Career</a>
-
-<a href="#">Resume Builder</a>
 
 </div>
 
@@ -890,7 +1952,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <div class="right">
 
-<img src="image/main.png" alt="Career">
+<img src="image/logo.jpeg" alt="Career">
 
 <div class="box1">
 <h3>500+</h3>
@@ -925,7 +1987,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <h3>Career Guidance</h3>
 
-<p>Choose the best career according to your skills.</p>
+<p>Choose the best career </p>
 
 </div>
 
@@ -935,7 +1997,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <h3>Top Companies</h3>
 
-<p>Explore company details, salary and eligibility.</p>
+<p>Explore company details.</p>
 
 </div>
 
@@ -945,7 +2007,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <h3>Resume Builder</h3>
 
-<p>Create a professional ATS friendly resume.</p>
+<p>Create a professional friendly </p>
 
 </div>
 
@@ -955,7 +2017,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <h3>Interview Practice</h3>
 
-<p>Practice HR and Technical interview questions.</p>
+<p>Practice interview questions.</p>
 
 </div>
 
@@ -965,7 +2027,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <h3>Career Roadmap</h3>
 
-<p>Follow step-by-step roadmap to achieve your goal.</p>
+<p>Follow step-by-step roadmap.</p>
 
 </div>
 
@@ -975,7 +2037,7 @@ prepare for interviews and explore top companies with NEXT STEP.
 
 <h3>Skill Development</h3>
 
-<p>Improve technical and soft skills.</p>
+<p>Improve technical skills.</p>
 
 </div>
 
@@ -1076,7 +2138,7 @@ Choose your dream career and explore detailed guidance.
 
 <p>Become a Full Stack, Frontend or Backend Developer.</p>
 
-<a href="#">Know More</a>
+<a href="career.php">Know More</a>
 
 </div>
 
@@ -1088,7 +2150,7 @@ Choose your dream career and explore detailed guidance.
 
 <p>Learn AI, Machine Learning and Deep Learning.</p>
 
-<a href="#">Know More</a>
+<a href="career.php">Know More</a>
 
 </div>
 
@@ -1100,7 +2162,7 @@ Choose your dream career and explore detailed guidance.
 
 <p>Protect systems and networks from cyber attacks.</p>
 
-<a href="#">Know More</a>
+<a href="career.php">Know More</a>
 
 </div>
 
@@ -1112,31 +2174,31 @@ Choose your dream career and explore detailed guidance.
 
 <p>Analyze data and build intelligent solutions.</p>
 
-<a href="#">Know More</a>
+<a href="career.php">Know More</a>
 
 </div>
 
 <div class="career-card">
 
-<img src="image/Cloud Computing.jpg">
+<img src="image/Cloud.jpg">
 
 <h3>Cloud Computing</h3>
 
 <p>Learn AWS, Azure and Google Cloud.</p>
 
-<a href="#">Know More</a>
+<a href="career.php">Know More</a>
 
 </div>
 
 <div class="career-card">
 
-<img src="image/Mechanical Engineering.jpg">
+<img src="image/Mechanical Engineering.png">
 
 <h3>Mechanical Engineering</h3>
 
 <p>Design and develop mechanical systems.</p>
 
-<a href="#">Know More</a>
+<a href="career.php">Know More</a>
 
 </div>
 
@@ -1148,7 +2210,7 @@ Choose your dream career and explore detailed guidance.
 
 <p>Plan and construct buildings and infrastructure.</p>
 
-<a href="#">Know More</a>
+<a href="career.php">Know More</a>
 
 </div>
 
@@ -1160,7 +2222,7 @@ Choose your dream career and explore detailed guidance.
 
 <p>Prepare for UPSC, MPSC, SSC and Banking exams.</p>
 
-<a href="#">Know More</a>
+<a href="career.php">Know More</a>
 
 </div>
 
@@ -1188,13 +2250,13 @@ Explore top companies and prepare for your dream job.
 
 <h4>₹18 LPA</h4>
 
-<a href="#">View Details</a>
+<a href="company.php">View Details</a>
 
 </div>
 
 <div class="company-card">
 
-<img src="image/Microsoft.png">
+<img src="image/microsoft.jpg">
 
 <h3>Microsoft</h3>
 
@@ -1202,7 +2264,7 @@ Explore top companies and prepare for your dream job.
 
 <h4>₹16 LPA</h4>
 
-<a href="#">View Details</a>
+<a href="company.php">View Details</a>
 
 </div>
 
@@ -1216,7 +2278,7 @@ Explore top companies and prepare for your dream job.
 
 <h4>₹15 LPA</h4>
 
-<a href="#">View Details</a>
+<a href="company.php">View Details</a>
 
 </div>
 
@@ -1230,7 +2292,7 @@ Explore top companies and prepare for your dream job.
 
 <h4>₹4 LPA</h4>
 
-<a href="#">View Details</a>
+<a href="company.php">View Details</a>
 
 </div>
 
@@ -1244,7 +2306,7 @@ Explore top companies and prepare for your dream job.
 
 <h4>₹4.5 LPA</h4>
 
-<a href="#">View Details</a>
+<a href="company.php">View Details</a>
 
 </div>
 
@@ -1258,7 +2320,7 @@ Explore top companies and prepare for your dream job.
 
 <h4>₹4.2 LPA</h4>
 
-<a href="#">View Details</a>
+<a href="company.php">View Details</a>
 
 </div>
 
@@ -1272,7 +2334,7 @@ Explore top companies and prepare for your dream job.
 
 <h4>₹5.5 LPA</h4>
 
-<a href="#">View Details</a>
+<a href="company.php">View Details</a>
 
 </div>
 
@@ -1286,7 +2348,7 @@ Explore top companies and prepare for your dream job.
 
 <h4>₹6 LPA</h4>
 
-<a href="#">View Details</a>
+<a href="company.php">View Details</a>
 
 </div>
 
@@ -1314,7 +2376,7 @@ Read career guidance articles and improve your placement preparation.
 Learn how to answer HR questions confidently and make a great first impression.
 </p>
 
-<a href="#">Read More</a>
+<a href="career.php">Read More</a>
 
 </div>
 
@@ -1327,14 +2389,14 @@ Learn how to answer HR questions confidently and make a great first impression.
 <p>
 Create a resume that increases your chances of getting shortlisted.
 </p>
+<a href="resume.php">Read More</a>
 
-<a href="#">Read More</a>
 
 </div>
 
 <div class="blog-card">
 
-<img src="image/Top 10 In-Demand IT Skills.jpg">
+<img src="image/top comapnies.webp">
 
 <h3>Top 10 In-Demand IT Skills</h3>
 
@@ -1342,7 +2404,7 @@ Create a resume that increases your chances of getting shortlisted.
 Explore the latest technical skills required by top companies.
 </p>
 
-<a href="#">Read More</a>
+<a href="company.php">Read More</a>
 
 </div>
 
@@ -1421,7 +2483,7 @@ Helping students build successful careers with guidance and opportunities.
 
 <div class="stat-card">
 
-<img src="icons/student.png">
+<img src="image/graduated.png">
 
 <h3>10,000+</h3>
 
@@ -1431,7 +2493,7 @@ Helping students build successful careers with guidance and opportunities.
 
 <div class="stat-card">
 
-<img src="icons/company.png">
+<img src="image/workplace.png">
 
 <h3>500+</h3>
 
@@ -1441,7 +2503,7 @@ Helping students build successful careers with guidance and opportunities.
 
 <div class="stat-card">
 
-<img src="icons/resume.png">
+<img src="image/human-resources.png">
 
 <h3>8,000+</h3>
 
@@ -1451,7 +2513,7 @@ Helping students build successful careers with guidance and opportunities.
 
 <div class="stat-card">
 
-<img src="icons/job.png">
+<img src="image/job-search.png">
 
 <h3>2,500+</h3>
 
@@ -1461,7 +2523,7 @@ Helping students build successful careers with guidance and opportunities.
 
 <div class="stat-card">
 
-<img src="icons/star.png">
+<img src="image/study.png">
 
 <h3>95%</h3>
 
@@ -1531,7 +2593,8 @@ Yes. All career guidance features are available free for students.
 
 <div class="testimonial-card">
 
-<img src="images/student1.jpg">
+<img src="image/human.png">
+
 
 <h3>Prajwali Kamble</h3>
 
@@ -1545,7 +2608,8 @@ Yes. All career guidance features are available free for students.
 
 <div class="testimonial-card">
 
-<img src="images/student2.jpg">
+<img src="image/human.png">
+
 
 <h3>Gautami Pharane</h3>
 
@@ -1559,7 +2623,7 @@ Yes. All career guidance features are available free for students.
 
 <div class="testimonial-card">
 
-<img src="images/student3.jpg">
+<img src="image/human.png">
 
 <h3>Arju jamadhar</h3>
 
@@ -1575,12 +2639,15 @@ Yes. All career guidance features are available free for students.
 
 </section>
 
+<center>
+<section style="<div style="width:350px; background:#fff; padding:30px; margin:20px auto; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.2); text-align:center; font-family:Arial,sans-serif;">
+    <h2 style="color:#003b73; margin-bottom:15px;"> Stay Updated </h2>
+    <p style="color:#555; line-height:1.6;">
+       
+    </p>
+</div>
 
-<section class="newsletter">
-
-<h2>Stay Updated</h2>
-
-<p>Get Career Tips and Job Updates.</p>
+<p>Get Career Tips and Job Updates.</p><br>
 
 <input type="email" placeholder="Enter Your Email">
 
@@ -1591,11 +2658,10 @@ Yes. All career guidance features are available free for students.
 
 <section class="contact">
 
-<h2>Contact Us</h2>
+<h2 align="center">Contact Us</h2>
 
-<div class="contact-box">
-
-<div>
+<table colspan="20" cellspacing=50 align="center"><tr><th>
+<div class="testimonial-card" align="center">
 
 <h3>Address</h3>
 
@@ -1609,7 +2675,7 @@ Yes. All career guidance features are available free for students.
 
 <p>+91 9876543210</p>
 
-</div>
+</div></th><th>
 
 <div>
 
@@ -1625,9 +2691,8 @@ Yes. All career guidance features are available free for students.
 
 </form>
 
-</div>
+</div></th></tr></table>
 
-</div>
 
 </section>
 
@@ -1646,21 +2711,21 @@ Your Journey to a Successful Career Starts Here.
 
 </div>
 
-<div>
+<div align="left">
 
 <h3>Quick Links</h3>
 
-<a href="#">Home</a>
+<a href="index.php">Home</a>
 
-<a href="#">Career</a>
+<a href="career.php">Career</a>
 
-<a href="#">Company</a>
+<a href="company.php">Company</a>
 
-<a href="#">Resume Builder</a>
+<a href="resume-builder.php">Resume Builder</a>
 
-<a href="#">Interview Practice</a>
+<a href="interview.php">Interview Practice</a>
 
-<a href="#">Feedback</a>
+<a href="feedback.php">Feedback</a>
 
 </div>
 
@@ -1670,7 +2735,7 @@ Your Journey to a Successful Career Starts Here.
 
 <p>Email : nextstep@gmail.com</p>
 
-<p>Phone : +91 9876543210</p>
+
 
 <p>Kolhapur, Maharashtra</p>
 

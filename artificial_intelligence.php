@@ -130,7 +130,8 @@ width:100%;
 <header>
 
 <div class="logo">
-<span>N</span> NextStep
+    <img src="image/logo.jpeg" alt="Logo" style="height:45px; vertical-align:middle;">
+    <span>Next</span>Step
 </div>
 
 <nav>
@@ -138,10 +139,16 @@ width:100%;
 <ul>
 
 <li><a href="index.php">Home</a></li>
+
 <li><a href="career.php">Career</a></li>
-<li><a href="#">Courses</a></li>
-<li><a href="#">Roadmap</a></li>
-<li><a href="#">Contact</a></li>
+
+<li><a href="company.php">Company</a></li>
+
+<li><a href="resume-builder.php">Resume Builder</a></li>
+
+<li><a href="interview.php">Interview Practice</a></li>
+
+<li><a href="feedback.php">Feedback</a></li>li>
 
 </ul>
 
@@ -180,7 +187,7 @@ Start Learning
 
 <div class="right">
 
-<img src="images/ai-banner.png" alt="Artificial Intelligence">
+<img src="image/Artificial Intelligence.jpg" alt="Artificial Intelligence">
 
 </div>
 
@@ -297,7 +304,7 @@ Deep Learning and Neural Networks to automate tasks and make better decisions.
 
 <div class="about-image">
 
-<img src="images/ai-about.png" alt="Artificial Intelligence">
+<img src="image/ai.webp" alt="Artificial Intelligence">
 
 </div>
 

@@ -44,26 +44,6 @@ color:#fff;
 color:#2563EB;
 }
 
-nav ul{
-display:flex;
-list-style:none;
-}
-
-nav ul li{
-margin-left:30px;
-}
-
-nav ul li a{
-text-decoration:none;
-color:#fff;
-font-size:17px;
-transition:.3s;
-}
-
-nav ul li a:hover{
-color:#60A5FA;
-}
-
 .login{
 background:#2563EB;
 padding:12px 28px;
@@ -135,17 +115,7 @@ width:100%;
     <span>Next</span>Step
 </div>
 
-<nav>
 
-<ul>
-<li><a href="index.php">Home</a></li>
-<li><a href="career.php">Career</a></li>
-<li><a href="#">Courses</a></li>
-<li><a href="#">Roadmap</a></li>
-<li><a href="#">Contact</a></li>
-</ul>
-
-</nav>
 
 <a href="#" class="login">Login</a>
 
@@ -169,11 +139,6 @@ Learn AWS, Microsoft Azure, Google Cloud Platform, Docker and Kubernetes to buil
 
 </p>
 
-<a href="#" class="btn">
-
-Start Learning
-
-</a>
 
 </div>
 
@@ -296,7 +261,7 @@ platforms like AWS, Microsoft Azure and Google Cloud Platform.
 
 <div class="about-image">
 
-<img src="image/cloud.jpeg" alt="Cloud Computing">
+<img src="image/cloud.jpg" alt="Cloud Computing">
 
 </div>
 

@@ -57,7 +57,6 @@ nav ul li a{
 text-decoration:none;
 color:#fff;
 font-size:17px;
-transition:.3s;
 }
 
 nav ul li a:hover{
@@ -66,11 +65,12 @@ color:#60A5FA;
 
 .login{
 background:#2563EB;
-padding:12px 28px;
+padding:12px 30px;
 border-radius:8px;
-color:#fff;
 text-decoration:none;
+color:#fff;
 }
+
 
 .hero{
 width:90%;
@@ -123,36 +123,76 @@ width:100%;
 max-height:450px;
 object-fit:contain;
 }
+.back-btn{
+    width:90%;
+    margin:20px auto 0;
+}
 
+.back-btn a{
+    display:inline-block;
+    text-decoration:none;
+    background:#2563EB;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:8px;
+    font-size:16px;
+    transition:.3s;
+}
+
+.back-btn a:hover{
+    background:#1D4ED8;
+}
+footer{
+background:#0F172A;
+color:#fff;
+text-align:center;
+padding:30px;
+margin-top:80px;
+}
 </style>
 
 </head>
 
 <body>
-
 <header>
-
 <div class="logo">
     <img src="image/logo.jpeg" alt="Logo" style="height:45px; vertical-align:middle;">
     <span>Next</span>Step
 </div>
 
-<nav>
+<h2>NEXT STEP</h2>
+
+
+</div>
+
+</div>
+
+<nav style="text-decoration:none;">
 
 <ul>
+
 <li><a href="index.php">Home</a></li>
+
 <li><a href="career.php">Career</a></li>
-<li><a href="#">Courses</a></li>
-<li><a href="#">Roadmap</a></li>
-<li><a href="#">Contact</a></li>
+
+<li><a href="company.php">Company</a></li>
+
+<li><a href="resume-builder.php">Resume Builder</a></li>
+
+<li><a href="interview.php">Interview Practice</a></li>
+
+<li><a href="feedback.php">Feedback</a></li>
+
 </ul>
 
 </nav>
 
-<a href="#" class="login">Login</a>
-
 </header>
-
+<div class="back-btn">
+    <a href="career.php">
+        <i class="fa-solid fa-arrow-left"></i> Back
+    </a>
+</div>
 <section class="hero">
 
 <div class="left">
@@ -172,17 +212,11 @@ Automobile Engineering and Industrial Automation to build a successful engineeri
 
 </p>
 
-<a href="#" class="btn">
-
-Start Learning
-
-</a>
-
 </div>
 
 <div class="right">
 
-<img src="image/Mechanical Engineering.jpg" alt="Mechanical Engineering">
+<img src="image/Mechanical Engineering.png" alt="Mechanical Engineering">
 
 </div>
 

@@ -140,11 +140,13 @@ width:100%;
 
 <li><a href="career.php">Career</a></li>
 
-<li><a href="#">Courses</a></li>
+<li><a href="company.php">Company</a></li>
 
-<li><a href="#">Roadmap</a></li>
+<li><a href="resume-builder.php">Resume Builder</a></li>
 
-<li><a href="#">Contact</a></li>
+<li><a href="interview.php">Interview Practice</a></li>
+
+<li><a href="feedback.php">Feedback</a></li>
 
 </ul>
 

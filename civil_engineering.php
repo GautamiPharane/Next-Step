@@ -57,7 +57,6 @@ nav ul li a{
 text-decoration:none;
 color:#fff;
 font-size:17px;
-transition:.3s;
 }
 
 nav ul li a:hover{
@@ -66,10 +65,10 @@ color:#60A5FA;
 
 .login{
 background:#2563EB;
-padding:12px 28px;
+padding:12px 30px;
 border-radius:8px;
-color:#fff;
 text-decoration:none;
+color:#fff;
 }
 
 .hero{
@@ -131,24 +130,37 @@ object-fit:contain;
 <body>
 
 <header>
-
 <div class="logo">
     <img src="image/logo.jpeg" alt="Logo" style="height:45px; vertical-align:middle;">
     <span>Next</span>Step
 </div>
-<nav>
+
+<h2>NEXT STEP</h2>
+
+
+</div>
+
+</div>
+
+<nav style="text-decoration:none;">
 
 <ul>
+
 <li><a href="index.php">Home</a></li>
+
 <li><a href="career.php">Career</a></li>
-<li><a href="#">Courses</a></li>
-<li><a href="#">Roadmap</a></li>
-<li><a href="#">Contact</a></li>
+
+<li><a href="company.php">Company</a></li>
+
+<li><a href="resume-builder.php">Resume Builder</a></li>
+
+<li><a href="interview.php">Interview Practice</a></li>
+
+<li><a href="feedback.php">Feedback</a></li>
+
 </ul>
 
 </nav>
-
-<a href="#" class="login">Login</a>
 
 </header>
 
@@ -176,7 +188,7 @@ bridges, buildings and smart infrastructure.
 
 <div class="right">
 
-<img src="images/civil eng.jpg" alt="Civil Engineering">
+<img src="image/civil eng.jpg" alt="Civil Engineering">
 
 </div>
 
@@ -293,7 +305,7 @@ environment-friendly while meeting the needs of modern society.
 
 <div class="about-image">
 
-<img src="image/civil.jpeg" alt="Civil Engineering">
+<img src="image/civil.jpg" alt="Civil Engineering">
 
 </div>
 
@@ -641,11 +653,11 @@ border-radius:10px;
 }
 
 footer{
-margin-top:80px;
 background:#0F172A;
 color:#fff;
-padding:35px;
 text-align:center;
+padding:30px;
+margin-top:80px;
 }
 
 </style>
