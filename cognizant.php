@@ -1,256 +1,526 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
 <head>
 
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<img src="https://icons.iconarchive.com/icons/simpleicons-team/simple/128/cognizant-icon.png" alt="Cognizant Logo">
+<title>Cognizant Company | NEXT STEP</title>
 
-<title>Cognizant Company</title>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
 <style>
 
-/* Universal */
-
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI",sans-serif;
+scroll-behavior:smooth;
 }
-
-
-/* Body */
 
 body{
-    background:#eef6ff;
-    color:#333;
+background:#f4f8fc;
+padding-top:90px;
+color:#333;
 }
 
-
-/* Header */
+/*================ HEADER =================*/
 
 header{
-    background:#003b73;
-    color:white;
-    text-align:center;
-    padding:30px;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:90px;
+background:#000;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 70px;
+z-index:9999;
+box-shadow:0 5px 20px rgba(0,0,0,.4);
 }
 
-header h1{
-    font-size:40px;
+.logo{
+display:flex;
+align-items:center;
 }
 
-header p{
-    margin-top:10px;
-    font-size:18px;
+.logo img{
+width:70px;
+height:70px;
+border-radius:50%;
+margin-right:15px;
+object-fit:cover;
 }
 
-
-/* Main Container */
-
-.container{
-    width:90%;
-    max-width:1100px;
-    margin:30px auto;
+.logo h2{
+color:#fff;
+font-size:30px;
 }
 
-
-/* Company Header */
-
-.company-header{
-    background:white;
-    text-align:center;
-    padding:30px;
-    border-radius:15px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.15);
-    margin-bottom:25px;
+.logo p{
+color:#d1d5db;
+font-size:14px;
 }
 
-.company-header img{
-    width:150px;
-    height:130px;
-    object-fit:contain;
+nav ul{
+display:flex;
+list-style:none;
 }
 
-.company-header h2{
-    color:#003b73;
-    margin-top:15px;
-    font-size:30px;
+nav ul li{
+margin-left:35px;
 }
 
-.company-header p{
-    margin-top:10px;
+nav ul li a{
+text-decoration:none;
+color:#fff;
+font-size:17px;
+font-weight:600;
+transition:.3s;
+padding-bottom:5px;
 }
 
-
-/* Information Cards */
-
-.info-card{
-    background:white;
-    padding:25px;
-    margin-bottom:25px;
-    border-radius:15px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+nav ul li a:hover{
+color:#0056b3;
+border-bottom:2px solid #0056b3;
 }
 
-.info-card h2{
-    color:#003b73;
-    margin-bottom:15px;
-    border-bottom:3px solid #0074cc;
-    padding-bottom:10px;
+/*================ HERO =================*/
+
+.hero{
+height:90vh;
+background:
+linear-gradient(rgba(0,70,140,.75),
+rgba(0,70,140,.75)),
+url("image/Cognizant company.jpeg");
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
 }
 
-.info-card p{
-    line-height:1.7;
+.hero-content{
+max-width:900px;
+color:#fff;
 }
 
-
-/* Founder */
-
-.owner{
-    display:flex;
-    align-items:center;
-    gap:25px;
+.hero img{
+width:120px;
+height:120px;
+background:white;
+padding:20px;
+border-radius:50%;
+margin-bottom:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.4);
 }
 
-.owner img{
-    width:120px;
-    height:120px;
-    object-fit:contain;
-    border-radius:50%;
-    background:#eef6ff;
-    padding:10px;
+.hero h1{
+font-size:65px;
+margin-bottom:15px;
 }
 
-.owner h3{
-    color:#003b73;
-    margin-bottom:10px;
+.hero h1 span{
+color:#66c2ff;
 }
 
+.hero p{
+font-size:22px;
+line-height:38px;
+margin-bottom:35px;
+}
 
-/* Details */
+.hero-btn{
+display:inline-block;
+padding:16px 42px;
+background:#0056b3;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-size:18px;
+font-weight:bold;
+transition:.3s;
+margin:10px;
+}
+
+.hero-btn:hover{
+background:#003d80;
+transform:translateY(-5px);
+}
+
+/*================ SECTION TITLE =================*/
+
+.section-title{
+font-size:40px;
+color:#0056b3;
+text-align:center;
+margin:80px 0 40px;
+}
+
+/*================ ABOUT =================*/
+
+.about-container{
+width:90%;
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 2fr;
+gap:50px;
+align-items:center;
+}
+
+.about-image img{
+width:260px;
+display:block;
+margin:auto;
+}
+
+.about-content{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.about-content h3{
+font-size:35px;
+color:#0056b3;
+margin-bottom:20px;
+}
+
+.about-content p{
+line-height:34px;
+font-size:18px;
+margin-bottom:18px;
+}
+
+/*================ FOUNDER =================*/
+
+.founder{
+width:90%;
+max-width:1200px;
+margin:80px auto;
+}
+
+.founder-card{
+display:flex;
+gap:35px;
+align-items:center;
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.founder-card img{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.founder-card h3{
+font-size:34px;
+color:#0056b3;
+}
+
+.founder-card h4{
+color:#0077cc;
+margin:12px 0;
+}
+
+.founder-card p{
+line-height:32px;
+}
+/*================ STATS =================*/
+
+.stats{
+width:90%;
+max-width:1200px;
+margin:70px auto;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.stat-box{
+background:#0056b3;
+color:white;
+padding:35px;
+text-align:center;
+border-radius:20px;
+transition:.3s;
+}
+
+.stat-box:hover{
+transform:translateY(-10px);
+}
+
+.stat-box h2{
+font-size:42px;
+}
+
+/*================ DETAILS =================*/
 
 .details{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:20px;
+width:90%;
+max-width:1200px;
+margin:80px auto;
 }
 
-.detail-box{
-    background:#eef6ff;
-    padding:20px;
-    border-radius:10px;
+.details-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
 }
 
-.detail-box h3{
-    color:#003b73;
-    margin-bottom:8px;
+.detail-card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+transition:.3s;
 }
 
-
-/* Branches and Services */
-
-.branch-list{
-    line-height:2;
-    padding-left:25px;
+.detail-card:hover{
+transform:translateY(-8px);
 }
 
-
-/* Salary Table */
-
-table{
-    width:100%;
-    border-collapse:collapse;
+.detail-card h3{
+color:#0056b3;
+margin-bottom:12px;
 }
 
-table th{
-    background:#003b73;
-    color:white;
-    padding:15px;
+/*================ SERVICES =================*/
+
+.services{
+width:90%;
+max-width:1200px;
+margin:80px auto;
 }
 
-table td{
-    padding:15px;
-    border:1px solid #ddd;
-    text-align:center;
+.service-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
 }
 
-table tr:nth-child(even){
-    background:#eef6ff;
+.service-card{
+background:white;
+padding:35px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+transition:.3s;
 }
 
+.service-card:hover{
+background:#0056b3;
+color:white;
+transform:translateY(-10px);
+}
 
-/* Interview */
+.service-card i{
+font-size:45px;
+color:#0056b3;
+margin-bottom:18px;
+}
+
+.service-card:hover i{
+color:white;
+}
+
+/*================ BRANCHES =================*/
+
+.branches{
+width:90%;
+max-width:1200px;
+margin:80px auto;
+}
+
+.branch-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.branch-grid div{
+background:white;
+padding:25px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+font-size:18px;
+font-weight:bold;
+transition:.3s;
+}
+
+.branch-grid div:hover{
+background:#0056b3;
+color:white;
+transform:translateY(-8px);
+}
+
+/*================ SALARY =================*/
+
+.salary{
+width:90%;
+max-width:1200px;
+margin:80px auto;
+}
+
+.salary table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.salary th{
+background:#0056b3;
+color:white;
+padding:18px;
+}
+
+.salary td{
+padding:16px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+.salary tr:nth-child(even){
+background:#eef6ff;
+}
+/*================ INTERVIEW =================*/
 
 .interview{
-    text-align:center;
-    margin:30px 0;
+width:90%;
+max-width:1200px;
+margin:80px auto;
+text-align:center;
 }
 
 .interview p{
-    margin-top:10px;
+font-size:20px;
+line-height:35px;
 }
 
-.interview a{
-    display:inline-block;
-    background:#0074cc;
-    color:white;
-    text-decoration:none;
-    padding:15px 30px;
-    border-radius:30px;
-    font-size:18px;
-    font-weight:bold;
-    margin-top:10px;
+/*================ FOOTER =================*/
+
+footer{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+padding:80px 8% 30px;
+margin-top:80px;
 }
 
-.interview a:hover{
-    background:#003b73;
+.footer-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
 }
 
-
-/* Back Button */
-
-.back{
-    text-align:center;
-    margin-bottom:40px;
+.footer-container h2,
+.footer-container h3{
+margin-bottom:20px;
 }
 
-.back a{
-    text-decoration:none;
-    color:#003b73;
-    font-weight:bold;
-    font-size:18px;
+.footer-container p{
+color:#cbd5e1;
+line-height:30px;
+margin-bottom:12px;
 }
 
+.footer-container a{
+display:block;
+color:#cbd5e1;
+text-decoration:none;
+margin-bottom:12px;
+transition:.3s;
+}
 
-/* Mobile Responsive */
+.footer-container a:hover{
+color:#66c2ff;
+padding-left:8px;
+}
 
-@media(max-width:700px){
+.copy{
+border-top:1px solid rgba(255,255,255,.2);
+margin-top:35px;
+padding-top:25px;
+text-align:center;
+color:#cbd5e1;
+}
 
-    header h1{
-        font-size:30px;
-    }
+/*================ SCROLL BUTTON =================*/
 
-    .details{
-        grid-template-columns:1fr;
-    }
+#topBtn{
+position:fixed;
+bottom:25px;
+right:25px;
+width:55px;
+height:55px;
+background:#0056b3;
+color:white;
+border:none;
+border-radius:50%;
+font-size:22px;
+cursor:pointer;
+display:none;
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+transition:.3s;
+}
 
-    .owner{
-        flex-direction:column;
-        text-align:center;
-    }
+#topBtn:hover{
+background:#0077cc;
+transform:translateY(-5px);
+}
 
-    table{
-        font-size:13px;
-    }
+/*================ MOBILE =================*/
 
-    table th,
-    table td{
-        padding:10px;
-    }
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+height:auto;
+padding:20px;
+}
+
+nav ul{
+flex-direction:column;
+text-align:center;
+}
+
+.about-container,
+.founder-card{
+display:flex;
+flex-direction:column;
+}
+
+.stats,
+.details-grid,
+.service-grid,
+.branch-grid,
+.footer-container{
+grid-template-columns:1fr;
+}
+
+.salary table{
+display:block;
+overflow-x:auto;
+}
+
+.hero h1{
+font-size:42px;
+}
 
 }
 
@@ -260,297 +530,504 @@ table tr:nth-child(even){
 
 <body>
 
-<!-- Header -->
+<!--================ HEADER =================-->
 
 <header>
 
-<h1>Cognizant</h1>
+<div class="logo">
 
-<p>Company Information & Career Guide</p>
-
-</header>
-
-<!-- Main Container -->
-
-<div class="container">
-
-<!-- Company Logo -->
-
-<div class="company-header">
-
-<h2>Cognizant Technology Solutions</h2>
-
-<p>
-Information Technology • Consulting • Digital Transformation • Artificial Intelligence
-</p>
-
-</div>
-
-<!-- Company History -->
-
-<div class="info-card">
-
-<h2>📖 Company History</h2>
-
-<p>
-
-Cognizant Technology Solutions is a leading multinational
-information technology and consulting company.
-
-Cognizant was established in 1994 and provides technology
-and business services to organizations around the world.
-
-The company provides services in software development,
-cloud computing, artificial intelligence, data analytics,
-cyber security and digital transformation.
-
-</p>
-
-</div>
-
-<!-- Founder / CEO -->
-
-<div class="info-card">
-
-<h2>👤 Founder / Leadership</h2>
-
-<div class="owner">
-
-<img src="https://icons.iconarchive.com/icons/simpleicons-team/simple/128/cognizant-icon.png" alt="Cognizant Logo">
+<img src="image/logo.jpeg" alt="NEXT STEP Logo">
 
 <div>
 
-<h3>Ravi Kumar S</h3>
+<h2>NEXT STEP</h2>
+
+<p>Your Journey to a Successful Career</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.php">Home</a></li>
+<li><a href="career.php">Career</a></li>
+<li><a href="company.php">Company</a></li>
+<li><a href="resume-builder.php">Resume Builder</a></li>
+<li><a href="interview.php">Interview Practice</a></li>
+<li><a href="feedback.php">Feedback</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!--================ HERO =================-->
+
+<section class="hero">
+
+<div class="hero-content">
+
+
+
+<h1>Cognizant <span>Company</span></h1>
 
 <p>
-Chief Executive Officer of Cognizant
+
+Explore Cognizant company profile,
+history, salary packages,
+hiring process, career opportunities
+and interview questions.
+
+</p>
+
+<a href="#about" class="hero-btn">
+
+Explore Company
+
+</a>
+
+<a href="interview_questions.php" class="hero-btn">
+
+Interview Questions
+
+</a>
+
+</div>
+
+</section>
+<!--================ ABOUT COGNIZANT =================-->
+
+<section id="about">
+
+<h2 class="section-title">About Cognizant</h2>
+
+<div class="about-container">
+
+<div class="about-image">
+
+<img src="image/cognizant.webp" alt="Cognizant Logo">
+
+</div>
+
+<div class="about-content">
+
+<h3>Cognizant Technology Solutions</h3>
+
+<p>
+
+Cognizant is an American multinational Information Technology
+services and consulting company. It provides Digital Engineering,
+Cloud Computing, Artificial Intelligence, Data Analytics,
+Cyber Security and IT Consulting solutions.
+
 </p>
 
 <p>
-Cognizant is a global IT services and consulting company
-serving clients across different industries.
+
+Founded in 1994, Cognizant serves clients across more than
+40 countries and is one of the world's leading IT services
+companies helping businesses accelerate digital transformation.
+
 </p>
 
 </div>
 
 </div>
 
+</section>
+
+<!--================ FOUNDER =================-->
+
+<section class="founder">
+
+<h2 class="section-title">Founder</h2>
+
+<div class="founder-card">
+
+<img src="image/Kumar Mahadeva.jpeg" alt="Kumar Mahadeva">
+
+<div>
+
+<h3>Kumar Mahadeva</h3>
+
+<h4>Founder & Former CEO</h4>
+
+<p>
+
+Kumar Mahadeva played an important role in building
+Cognizant into a leading global technology and consulting
+company. Today Cognizant is recognized for innovation,
+digital transformation and IT services worldwide.
+
+</p>
+
 </div>
 
-<!-- Company Details -->
+</div>
 
-<div class="info-card">
+</section>
 
-<h2>🏢 Company Details</h2>
+<!--================ COMPANY STATS =================-->
 
-<div class="details">
+<section class="stats">
 
-<div class="detail-box">
+<div class="stat-box">
 
-<h3>📅 Established Date</h3>
+<h2>1994</h2>
 
-<p>1994</p>
+<p>Founded</p>
 
 </div>
 
-<div class="detail-box">
+<div class="stat-box">
 
-<h3>👥 Employees</h3>
+<h2>336K+</h2>
 
-<p>More than 350,000 employees worldwide</p>
+<p>Employees</p>
 
 </div>
 
-<div class="detail-box">
+<div class="stat-box">
 
-<h3>🌍 Headquarters</h3>
+<h2>40+</h2>
+
+<p>Countries</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>2000+</h2>
+
+<p>Clients</p>
+
+</div>
+
+</section>
+
+<!--================ COMPANY DETAILS =================-->
+
+<section class="details">
+
+<h2 class="section-title">
+
+Company Details
+
+</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<h3>Established</h3>
+
+<p>26 January 1994</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>CEO</h3>
+
+<p>Ravi Kumar S</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Headquarters</h3>
 
 <p>Teaneck, New Jersey, USA</p>
 
 </div>
 
-<div class="detail-box">
+<div class="detail-card">
 
-<h3>💻 Industry</h3>
+<h3>Industry</h3>
 
 <p>Information Technology & Consulting</p>
 
 </div>
 
+<div class="detail-card">
+
+<h3>Employees</h3>
+
+<p>336,000+ Worldwide</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Website</h3>
+
+<p>www.cognizant.com</p>
+
 </div>
 
 </div>
 
-<!-- Branches -->
+</section>
+<!--================ SERVICES =================-->
 
-<div class="info-card">
+<section class="services">
 
-<h2>🌍 Branches & Offices</h2>
+<h2 class="section-title">
+Cognizant Products & Services
+</h2>
 
-<p>
-Cognizant has offices and delivery centers in many countries.
-</p>
+<div class="service-grid">
 
-<ul class="branch-list">
+<div class="service-card">
+<i class="fas fa-laptop-code"></i>
+<h3>Software Development</h3>
+</div>
 
-<li>🇺🇸 United States</li>
+<div class="service-card">
+<i class="fas fa-cloud"></i>
+<h3>Cloud Computing</h3>
+</div>
 
-<li>🇮🇳 India</li>
+<div class="service-card">
+<i class="fas fa-brain"></i>
+<h3>Artificial Intelligence</h3>
+</div>
 
-<li>🇬🇧 United Kingdom</li>
+<div class="service-card">
+<i class="fas fa-shield-alt"></i>
+<h3>Cyber Security</h3>
+</div>
 
-<li>🇨🇦 Canada</li>
+<div class="service-card">
+<i class="fas fa-chart-line"></i>
+<h3>Data Analytics</h3>
+</div>
 
-<li>🇦🇺 Australia</li>
-
-<li>🇸🇬 Singapore</li>
-
-<li>🇯🇵 Japan</li>
-
-</ul>
+<div class="service-card">
+<i class="fas fa-users"></i>
+<h3>IT Consulting</h3>
+</div>
 
 </div>
 
-<!-- Major Services -->
+</section>
 
-<div class="info-card">
+<!--================ GLOBAL OFFICES =================-->
 
-<h2>💼 Major Services</h2>
+<section class="branches">
 
-<ul class="branch-list">
+<h2 class="section-title">
+Global Offices
+</h2>
 
-<li>Software Development</li>
+<div class="branch-grid">
 
-<li>Cloud Computing</li>
-
-<li>Artificial Intelligence</li>
-
-<li>Data Analytics</li>
-
-<li>Cyber Security</li>
-
-<li>Digital Transformation</li>
-
-<li>IT Consulting</li>
-
-</ul>
+<div>🇮🇳 India</div>
+<div>🇺🇸 United States</div>
+<div>🇬🇧 United Kingdom</div>
+<div>🇨🇦 Canada</div>
+<div>🇦🇺 Australia</div>
+<div>🇩🇪 Germany</div>
+<div>🇯🇵 Japan</div>
+<div>🇸🇬 Singapore</div>
 
 </div>
 
-<!-- Salary -->
+</section>
 
-<div class="info-card">
+<!--================ SALARY =================-->
 
-<h2>💰 Job Profile Wise Salary</h2>
+<section class="salary">
+
+<h2 class="section-title">
+Job Profile Wise Salary
+</h2>
 
 <table>
 
 <tr>
-
 <th>Job Profile</th>
-
 <th>Experience</th>
-
 <th>Average Salary</th>
-
 </tr>
 
 <tr>
-
-<td>Programmer Analyst</td>
-
+<td>Software Engineer</td>
 <td>0-2 Years</td>
-
-<td>₹3 - ₹6 LPA</td>
-
-</tr>
-
-<tr>
-
-<td>Software Developer</td>
-
-<td>0-2 Years</td>
-
 <td>₹4 - ₹8 LPA</td>
-
 </tr>
 
 <tr>
-
 <td>Web Developer</td>
-
 <td>0-2 Years</td>
-
-<td>₹3 - ₹7 LPA</td>
-
+<td>₹4 - ₹7 LPA</td>
 </tr>
 
 <tr>
-
-<td>Data Analyst</td>
-
-<td>0-2 Years</td>
-
-<td>₹4 - ₹8 LPA</td>
-
-</tr>
-
-<tr>
-
-<td>Software Tester</td>
-
-<td>0-2 Years</td>
-
-<td>₹3 - ₹7 LPA</td>
-
-</tr>
-
-<tr>
-
-<td>Cloud Engineer</td>
-
+<td>Java Developer</td>
 <td>1-3 Years</td>
+<td>₹5 - ₹9 LPA</td>
+</tr>
 
-<td>₹5 - ₹12 LPA</td>
+<tr>
+<td>Python Developer</td>
+<td>1-3 Years</td>
+<td>₹5 - ₹10 LPA</td>
+</tr>
 
+<tr>
+<td>Data Analyst</td>
+<td>1-3 Years</td>
+<td>₹5 - ₹9 LPA</td>
+</tr>
+
+<tr>
+<td>Cloud Engineer</td>
+<td>2-5 Years</td>
+<td>₹8 - ₹15 LPA</td>
+</tr>
+
+<tr>
+<td>AI / ML Engineer</td>
+<td>2-5 Years</td>
+<td>₹10 - ₹18 LPA</td>
+</tr>
+
+<tr>
+<td>Cyber Security Engineer</td>
+<td>2-5 Years</td>
+<td>₹8 - ₹16 LPA</td>
 </tr>
 
 </table>
 
-</div>
+</section>
 
-<!-- Interview Questions -->
+<!--================ INTERVIEW =================-->
 
-<div class="info-card interview">
+<section class="interview">
 
-<h2>🎯 Frequently Asked Interview Questions</h2>
+<h2 class="section-title">
+Top 50 Interview Questions
+</h2>
 
-<p>
-Prepare for your Cognizant interview with our
-Top 50 Important Interview Questions.
+<p style="font-size:20px;line-height:35px;">
+
+Prepare for Cognizant interviews with our
+Top 50 Frequently Asked Interview Questions.
+
 </p>
 
-<a href="interview_questions.php">
+<br>
 
-View Top 50 Interview Questions →
+<div style="text-align:center;">
 
+<a href="interview_questions.php" class="hero-btn">
+View Interview Questions
 </a>
 
 </div>
 
-<!-- Back Button -->
+</section>
 
-<div class="back">
+<!--================ BACK BUTTON =================-->
 
-<a href="companies.php">
+<div style="text-align:center;margin:60px 0;">
 
-← Back to All Companies
-
+<a href="company.php" class="hero-btn">
+← Back to Companies
 </a>
 
 </div>
 
+<!--================ FOOTER =================-->
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+
+<h2>NEXT STEP</h2>
+
+<p>
+Your Journey to a Successful Career Starts Here.
+</p>
+
 </div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="index.php">Home</a>
+<a href="career.php">Career</a>
+<a href="company.php">Company</a>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p><i class="fa-solid fa-envelope"></i> nextstep@gmail.com</p>
+
+<p><i class="fa-solid fa-location-dot"></i> Kolhapur, Maharashtra</p>
+
+<p><i class="fa-solid fa-phone"></i> +91 7499794215</p>
+
+</div>
+
+</div>
+
+<div class="copy">
+Copyright © 2026 NEXT STEP | All Rights Reserved.
+</div>
+
+</footer>
+
+<!--================ SCROLL TO TOP =================-->
+
+<button id="topBtn">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<script>
+
+let topBtn = document.getElementById("topBtn");
+
+window.onscroll = function(){
+
+if(document.documentElement.scrollTop > 250){
+
+topBtn.style.display = "block";
+
+}else{
+
+topBtn.style.display = "none";
+
+}
+
+}
+
+topBtn.onclick = function(){
+
+window.scrollTo({
+
+top:0,
+behavior:"smooth"
+
+});
+
+}
+
+</script>
 
 </body>
 
