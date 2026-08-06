@@ -9,6 +9,11 @@
 
 <title>Data Analyst Interview Questions</title>
 
+<!-- Font Awesome -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
 <style>
 
 *{
@@ -28,6 +33,11 @@ header{
     color:white;
     text-align:center;
     padding:35px 20px;
+}
+
+header .icon{
+    font-size:45px;
+    margin-bottom:10px;
 }
 
 header h1{
@@ -53,9 +63,20 @@ header p{
     box-shadow:0 5px 15px rgba(0,0,0,0.12);
 }
 
+.title .data-icon{
+    font-size:55px;
+    color:#0074cc;
+    margin-bottom:15px;
+}
+
 .title h2{
     color:#003b73;
     margin-bottom:10px;
+}
+
+.title p{
+    line-height:1.6;
+    color:#555;
 }
 
 .question{
@@ -69,11 +90,21 @@ header p{
 .question h3{
     color:#0074cc;
     margin-bottom:10px;
+    font-size:19px;
+}
+
+.question h3 i{
+    margin-right:10px;
 }
 
 .question p{
     line-height:1.6;
     color:#555;
+}
+
+.question p i{
+    color:#f39c12;
+    margin-right:5px;
 }
 
 .back{
@@ -88,10 +119,23 @@ header p{
     text-decoration:none;
     padding:12px 25px;
     border-radius:25px;
+    font-weight:bold;
 }
 
 .back a:hover{
     background:#0074cc;
+}
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:27px;
+    }
+
+    .question h3{
+        font-size:17px;
+    }
+
 }
 
 </style>
@@ -101,9 +145,17 @@ header p{
 <body>
 
 
+<!-- Header -->
+
 <header>
 
-<h1>ðŸ“Š Data Analyst Interview</h1>
+<div class="icon">
+
+<i class="fa-solid fa-chart-column"></i>
+
+</div>
+
+<h1>Data Analyst Interview</h1>
 
 <p>Top 50 Important Interview Questions</p>
 
@@ -113,12 +165,20 @@ header p{
 <div class="container">
 
 
+<!-- Title -->
+
 <div class="title">
+
+<div class="data-icon">
+
+<i class="fa-solid fa-chart-line"></i>
+
+</div>
 
 <h2>Top 50 Data Analyst Interview Questions</h2>
 
 <p>
-Important questions for Freshers and Experienced Candidates
+Important Data Analyst questions for Freshers and Experienced Candidates
 </p>
 
 </div>
@@ -218,4 +278,72 @@ $questions = [
 
 "What is Tableau?",
 
-"What
+"What is a Dashboard?",
+
+"What is KPI?",
+
+"What is Data Reporting?",
+
+"What is Data Storytelling?",
+
+"How do you explain your Data Analysis project in an interview?"
+
+];
+
+
+$i = 1;
+
+foreach($questions as $q){
+
+?>
+
+<div class="question">
+
+<h3>
+
+<i class="fa-solid fa-circle-question"></i>
+
+Q<?php echo $i; ?>. <?php echo $q; ?>
+
+</h3>
+
+<p>
+
+<i class="fa-solid fa-lightbulb"></i>
+
+Explain the concept clearly with a suitable example and mention its practical use in Data Analysis.
+
+</p>
+
+</div>
+
+<?php
+
+$i++;
+
+}
+
+?>
+
+
+</div>
+
+
+<!-- Back Button -->
+
+<div class="back">
+
+<a href="interview_questions.php">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Back to Job Profiles
+
+</a>
+
+</div>
+
+
+</body>
+
+</html>

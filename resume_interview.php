@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Resume Interview | NEXT STEP</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f8ff;
+overflow-x:hidden;
+padding-top:90px;
+}
+
+/*================ HEADER ================*/
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:90px;
+background:#000;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 70px;
+z-index:9999;
+box-shadow:0 5px 20px rgba(0,0,0,.4);
+}
+
+.logo{
+display:flex;
+align-items:center;
+}
+
+.logo img{
+width:75px;
+height:75px;
+border-radius:50%;
+margin-right:15px;
+}
+
+.logo h2{
+color:#fff;
+font-size:32px;
+font-weight:bold;
+}
+
+.logo p{
+color:#d1d5db;
+font-size:14px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:35px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#fff;
+font-size:17px;
+font-weight:600;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#3b82f6;
+border-bottom:2px solid #3b82f6;
+padding-bottom:5px;
+}
+
+/*================ HERO SECTION ================*/
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:120px 8%;
+background:linear-gradient(rgba(8,20,45,.85),rgba(8,20,45,.85));
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.tag{
+display:inline-block;
+padding:10px 25px;
+background:rgba(255,255,255,.15);
+border-radius:40px;
+color:#fff;
+font-size:15px;
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:60px;
+color:#fff;
+margin-bottom:25px;
+}
+
+.hero p{
+font-size:22px;
+color:#dbeafe;
+line-height:36px;
+margin-bottom:40px;
+}
+
+.hero-btn{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn1{
+background:#2563eb;
+color:#fff;
+text-decoration:none;
+padding:16px 35px;
+border-radius:40px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn1:hover{
+background:#1d4ed8;
+transform:translateY(-5px);
+}
+
+.btn2{
+background:#fff;
+color:#111827;
+text-decoration:none;
+padding:16px 35px;
+border-radius:40px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn2:hover{
+background:#dbeafe;
+transform:translateY(-5px);
+}
+
+/*================ RESUME QUESTIONS ================*/
+
+.question-section{
+padding:90px 8%;
+background:#f8fbff;
+}
+
+.question-section h2{
+text-align:center;
+font-size:45px;
+color:#0B3D91;
+margin-bottom:50px;
+}
+
+.accordion{
+max-width:1000px;
+margin:auto;
+}
+
+.acc-item{
+background:#fff;
+margin-bottom:20px;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.10);
+transition:.3s;
+}
+
+.acc-item:hover{
+transform:translateY(-5px);
+}
+
+.acc-btn{
+width:100%;
+background:#fff;
+border:none;
+padding:22px 25px;
+font-size:18px;
+font-weight:bold;
+display:flex;
+justify-content:space-between;
+align-items:center;
+cursor:pointer;
+color:#0B3D91;
+transition:.3s;
+}
+
+.acc-btn:hover{
+background:#eef5ff;
+}
+
+.acc-btn i{
+font-size:20px;
+color:#2563eb;
+}
+
+.acc-content{
+display:none;
+padding:20px 25px;
+background:#f8fbff;
+border-top:1px solid #ddd;
+font-size:16px;
+line-height:28px;
+color:#555;
+}
+
+/*================ RESUME TIPS ================*/
+
+.tips{
+padding:90px 8%;
+background:#eef5ff;
+}
+
+.tips h2{
+text-align:center;
+font-size:42px;
+color:#0B3D91;
+margin-bottom:50px;
+}
+
+.tips-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.tip{
+background:#fff;
+padding:30px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.10);
+transition:.3s;
+}
+
+.tip:hover{
+transform:translateY(-10px);
+}
+
+.tip i{
+font-size:45px;
+color:#2563eb;
+margin-bottom:20px;
+}
+
+.tip h3{
+margin-bottom:15px;
+color:#0B3D91;
+}
+
+.tip p{
+color:#555;
+line-height:28px;
+}
+
+/*================ FOOTER ================*/
+
+footer{
+background:#0f172a;
+color:#fff;
+padding:70px 8% 30px;
+}
+
+.footer-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.footer-container h2,
+.footer-container h3{
+margin-bottom:18px;
+}
+
+.footer-container p,
+.footer-container a{
+color:#cbd5e1;
+text-decoration:none;
+line-height:28px;
+}
+
+.footer-container a{
+display:block;
+margin-bottom:10px;
+transition:.3s;
+}
+
+.footer-container a:hover{
+color:#60a5fa;
+padding-left:8px;
+}
+
+.copy{
+text-align:center;
+margin-top:30px;
+padding-top:20px;
+border-top:1px solid rgba(255,255,255,.2);
+color:#cbd5e1;
+}/*================ ANIMATION ================*/
+
+@keyframes fadeUp{
+
+0%{
+opacity:0;
+transform:translateY(50px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.hero-content{
+animation:fadeUp 1s ease-in-out;
+}
+
+.question-section,
+.tips,
+footer{
+animation:fadeUp 1.2s ease-in-out;
+}
+
+/*================ SCROLLBAR ================*/
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-track{
+background:#eef5ff;
+}
+
+::-webkit-scrollbar-thumb{
+background:#2563eb;
+border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+background:#0B3D91;
+}
+
+/*================ TEXT SELECTION ================*/
+
+::selection{
+background:#2563eb;
+color:#fff;
+}
+
+/*================ BUTTON EFFECT ================*/
+
+.btn1,
+.btn2,
+.acc-btn{
+transition:.3s ease;
+}
+
+.btn1:hover,
+.btn2:hover{
+box-shadow:0 10px 25px rgba(37,99,235,.35);
+}
+
+.acc-item:hover{
+border-left:5px solid #2563eb;
+}
+
+/*================ TIP EFFECT ================*/
+
+.tip{
+position:relative;
+overflow:hidden;
+}
+
+.tip::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:-100%;
+
+width:100%;
+height:5px;
+
+background:#2563eb;
+
+transition:.5s;
+
+}
+
+.tip:hover::before{
+left:0;
+}
+
+/*================ FOOTER EFFECT ================*/
+
+.footer-container a::before{
+
+color:#60a5fa;
+}
+
+/*================ RESPONSIVE ================*/
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+height:auto;
+padding:15px;
+}
+
+body{
+padding-top:140px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:15px;
+}
+
+nav ul li{
+margin:10px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:18px;
+line-height:30px;
+}
+
+.search-box{
+flex-direction:column;
+border-radius:15px;
+}
+
+.search-box button{
+width:100%;
+height:60px;
+}
+
+.tips-box{
+grid-template-columns:1fr;
+}
+
+}
+
+/*================ END CSS ================*/
+
+</style>
+
+</head><body>
+
+<!--================ HEADER ================-->
+
+<header>
+
+<div class="logo">
+
+<img src="image/logo.jpeg" alt="Logo">
+
+<div>
+<h2>NEXT STEP</h2>
+<p>Your Journey to a Successful Career</p>
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.php">Home</a></li>
+<li><a href="career.php">Career</a></li>
+<li><a href="company.php">Company</a></li>
+<li><a href="resume-builder.php">Resume Builder</a></li>
+<li><a href="interview.php">Interview</a></li>
+<li><a href="feedback.php">Feedback</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!--================ HERO SECTION ================-->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<span class="tag">
+📄 NEXT STEP RESUME INTERVIEW
+</span>
+
+<h1>Resume Interview Preparation</h1>
+
+<p>
+Master professional resume interview questions and confidently explain your skills, projects, achievements and experience.
+</p>
+
+<div class="hero-btn">
+
+<a href="#questions" class="btn1">
+<i class="fa-solid fa-play"></i>
+Start Learning
+</a>
+
+<a href="#tips" class="btn2">
+<i class="fa-solid fa-lightbulb"></i>
+Resume Tips
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!--================ RESUME QUESTIONS ================-->
+
+<section class="question-section" id="questions">
+
+<h2>Top Resume Interview Questions</h2>
+
+<div class="accordion">
+
+<div class="acc-item">
+<button class="acc-btn">
+1. Walk me through your resume.
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Explain your education, technical skills, certifications, internships, projects and achievements in a structured manner.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+2. Explain your Final Year Project and your contribution.
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Describe the project objective, technologies used, your role, challenges and final outcome.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+3. Which project are you most proud of and why?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Choose your strongest project and explain its impact and learning experience.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+4. Explain a technical problem you solved during your project.
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Describe the problem, your approach, solution and final result.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+5. Which programming languages and technologies are you comfortable with?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Mention languages, frameworks, databases and tools with confidence.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+6. Tell us about your internship or industrial training.
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Explain your responsibilities, technologies used and key learning.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+7. What is your biggest achievement?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Talk about an academic, technical or leadership achievement.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+8. Which certification has helped you the most?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Explain how the certification improved your knowledge and skills.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+9. Which technical skill is your strongest?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Discuss your strongest technical skill with practical examples.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+10. How have you improved your skills outside academics?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Mention self-learning, online courses, coding practice and personal projects.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+11. Explain any gap or weakness in your resume.
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Answer honestly and explain how you utilized that time productively.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+12. Why should we shortlist your resume?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Highlight your strengths, technical knowledge and willingness to learn.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+13. How does your resume match this job role?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Connect your skills, projects and experience with the job requirements.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+14. What improvements would you make to your resume today?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Discuss additional skills, certifications or projects you plan to add.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-btn">
+15. Is there anything on your resume that you would like to explain further?
+<i class="fa-solid fa-plus"></i>
+</button>
+<div class="acc-content">
+Use this opportunity to highlight your strongest qualifications and achievements.
+</div>
+</div>
+
+</div>
+
+</section><!--================ RESUME INTERVIEW TIPS ================-->
+
+<section class="tips" id="tips">
+
+<h2>Professional Resume Tips</h2>
+
+<div class="tips-box">
+
+<div class="tip">
+<i class="fa-solid fa-file-lines"></i>
+<h3>Keep Your Resume Clear</h3>
+<p>Use a clean, professional format with accurate information and relevant skills.</p>
+</div>
+
+<div class="tip">
+<i class="fa-solid fa-diagram-project"></i>
+<h3>Know Every Project</h3>
+<p>Be prepared to explain every project, technology and achievement mentioned in your resume.</p>
+</div>
+
+<div class="tip">
+<i class="fa-solid fa-user-tie"></i>
+<h3>Highlight Your Strengths</h3>
+<p>Confidently explain your technical skills, certifications and accomplishments.</p>
+</div>
+
+<div class="tip">
+<i class="fa-solid fa-comments"></i>
+<h3>Communicate Confidently</h3>
+<p>Maintain eye contact, answer professionally and support your answers with examples.</p>
+</div>
+
+</div>
+
+</section>
+
+<!--================ FOOTER ================-->
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+
+<h2>NEXT STEP</h2>
+
+<p>
+Your Journey to a Successful Career Starts Here.
+Build a strong resume, prepare confidently and achieve your dream job.
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="index.php">Home</a>
+<a href="career.php">Career</a>
+<a href="company.php">Company</a>
+<a href="resume-builder.php">Resume Builder</a>
+<a href="interview.php">Interview</a>
+<a href="feedback.php">Feedback</a>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>Email : nextstep@gmail.com</p>
+
+<p>Kolhapur, Maharashtra</p>
+
+</div>
+
+</div>
+
+<p class="copy">
+© 2026 NEXT STEP | All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+const buttons = document.querySelectorAll(".acc-btn");
+
+buttons.forEach(button => {
+
+button.addEventListener("click", function(){
+
+const content = this.nextElementSibling;
+const icon = this.querySelector("i");
+
+document.querySelectorAll(".acc-content").forEach(item => {
+
+if(item !== content){
+item.style.display = "none";
+}
+
+});
+
+document.querySelectorAll(".acc-btn i").forEach(i => {
+
+if(i !== icon){
+i.classList.remove("fa-minus");
+i.classList.add("fa-plus");
+}
+
+});
+
+if(content.style.display === "block"){
+
+content.style.display = "none";
+icon.classList.remove("fa-minus");
+icon.classList.add("fa-plus");
+
+}
+else{
+
+content.style.display = "block";
+icon.classList.remove("fa-plus");
+icon.classList.add("fa-minus");
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+
+</html>

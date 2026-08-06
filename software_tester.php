@@ -9,188 +9,133 @@
 
 <title>Software Tester Interview Questions</title>
 
+<!-- Font Awesome -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
 <style>
 
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+    font-family:Arial,sans-serif;
 }
 
 body{
-    background:linear-gradient(135deg,#edf4ff,#dbeafe,#f8fbff);
-    color:#1e293b;
-    min-height:100vh;
+    background:#eef6ff;
+    color:#333;
 }
 
-/* Header */
-
 header{
-    background:linear-gradient(135deg,#0f172a,#1d4ed8,#2563eb);
-    color:#fff;
+    background:#003b73;
+    color:white;
     text-align:center;
-    padding:60px 20px;
-    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    padding:35px 20px;
+}
+
+header .icon{
+    font-size:45px;
+    margin-bottom:10px;
 }
 
 header h1{
-    font-size:42px;
-    font-weight:700;
-    letter-spacing:1px;
-    margin-bottom:12px;
+    font-size:35px;
 }
 
 header p{
-    font-size:17px;
-    opacity:.9;
+    margin-top:10px;
 }
-
-/* Main */
 
 .container{
     width:90%;
-    max-width:1300px;
-    margin:60px auto;
+    max-width:1000px;
+    margin:35px auto;
 }
 
-.container h2{
+.title{
+    background:white;
+    padding:25px;
     text-align:center;
-    font-size:34px;
-    color:#0f172a;
-    margin-bottom:45px;
-    position:relative;
-}
-
-.container h2::after{
-    content:"";
-    width:80px;
-    height:4px;
-    background:#2563eb;
-    display:block;
-    margin:12px auto;
-    border-radius:20px;
-}
-
-/* Company Cards */
-
-.company-container{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:30px;
-}
-
-.company-card{
-    background:rgba(255,255,255,.85);
-    backdrop-filter:blur(15px);
-    border-radius:20px;
-    padding:35px 25px;
-    text-align:center;
-    border:1px solid rgba(255,255,255,.5);
-    box-shadow:0 15px 35px rgba(0,0,0,.08);
-    transition:.4s ease;
-    overflow:hidden;
-    position:relative;
-}
-
-.company-card::before{
-    content:"";
-    position:absolute;
-    top:0;
-    left:0;
-    width:100%;
-    height:5px;
-    background:linear-gradient(90deg,#2563eb,#38bdf8);
-}
-
-.company-card:hover{
-    transform:translateY(-12px);
-    box-shadow:0 25px 45px rgba(37,99,235,.25);
-}
-
-.company-card img{
-    width:100px;
-    height:100px;
-    object-fit:contain;
-    margin-bottom:20px;
-    transition:.4s;
-}
-
-.company-card:hover img{
-    transform:scale(1.08);
-}
-
-.company-card h3{
-    font-size:24px;
-    color:#0f172a;
-    margin-bottom:12px;
-}
-
-.company-card p{
-    font-size:15px;
-    color:#64748b;
-    line-height:1.7;
+    border-radius:15px;
     margin-bottom:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
 }
 
-/* Button */
+.title .test-icon{
+    font-size:55px;
+    color:#0074cc;
+    margin-bottom:15px;
+}
 
-.btn{
+.title h2{
+    color:#003b73;
+    margin-bottom:10px;
+}
+
+.title p{
+    line-height:1.6;
+    color:#555;
+}
+
+.question{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.10);
+}
+
+.question h3{
+    color:#0074cc;
+    margin-bottom:10px;
+    font-size:19px;
+}
+
+.question h3 i{
+    margin-right:10px;
+}
+
+.question p{
+    line-height:1.6;
+    color:#555;
+}
+
+.question p i{
+    color:#f39c12;
+    margin-right:5px;
+}
+
+.back{
+    text-align:center;
+    margin:40px 0;
+}
+
+.back a{
     display:inline-block;
+    background:#003b73;
+    color:white;
     text-decoration:none;
-    background:linear-gradient(135deg,#2563eb,#1d4ed8);
-    color:#fff;
-    padding:12px 28px;
-    border-radius:50px;
-    font-size:15px;
-    font-weight:600;
-    transition:.3s;
-    box-shadow:0 8px 20px rgba(37,99,235,.3);
+    padding:12px 25px;
+    border-radius:25px;
+    font-weight:bold;
 }
 
-.btn:hover{
-    background:linear-gradient(135deg,#1e40af,#1d4ed8);
-    transform:translateY(-3px);
-    box-shadow:0 12px 25px rgba(37,99,235,.45);
+.back a:hover{
+    background:#0074cc;
 }
 
-/* Responsive */
-
-@media(max-width:992px){
-    header h1{
-        font-size:34px;
-    }
-
-    .container h2{
-        font-size:30px;
-    }
-}
-
-@media(max-width:576px){
-
-    header{
-        padding:45px 15px;
-    }
+@media(max-width:600px){
 
     header h1{
-        font-size:28px;
+        font-size:27px;
     }
 
-    header p{
-        font-size:15px;
+    .question h3{
+        font-size:17px;
     }
 
-    .company-card{
-        padding:28px 20px;
-    }
-
-    .company-card h3{
-        font-size:22px;
-    }
-
-    .btn{
-        width:100%;
-    }
 }
 
 </style>
@@ -200,9 +145,17 @@ header p{
 <body>
 
 
+<!-- Header -->
+
 <header>
 
-<h1>ðŸ§ª Software Tester Interview</h1>
+<div class="icon">
+
+<i class="fa-solid fa-vial"></i>
+
+</div>
+
+<h1>Software Tester Interview</h1>
 
 <p>Top 50 Important Interview Questions</p>
 
@@ -212,7 +165,15 @@ header p{
 <div class="container">
 
 
+<!-- Title -->
+
 <div class="title">
+
+<div class="test-icon">
+
+<i class="fa-solid fa-bug"></i>
+
+</div>
 
 <h2>Top 50 Software Testing Interview Questions</h2>
 
@@ -239,4 +200,152 @@ $questions = [
 
 "What is Quality Assurance (QA)?",
 
-"What
+"What is Quality Control (QC)?",
+
+"What is the Software Testing Life Cycle (STLC)?",
+
+"What is the Software Development Life Cycle (SDLC)?",
+
+"What is a Test Case?",
+
+"What is a Test Scenario?",
+
+"What is a Test Plan?",
+
+"What is a Test Strategy?",
+
+"What is a Test Script?",
+
+"What is a Test Data?",
+
+"What is a Bug?",
+
+"What is a Defect?",
+
+"What is an Error?",
+
+"What is a Failure?",
+
+"What is the Bug Life Cycle?",
+
+"What is Bug Severity?",
+
+"What is Bug Priority?",
+
+"What is the difference between Severity and Priority?",
+
+"What is Functional Testing?",
+
+"What is Non-Functional Testing?",
+
+"What is Manual Testing?",
+
+"What is Automation Testing?",
+
+"What is Unit Testing?",
+
+"What is Integration Testing?",
+
+"What is System Testing?",
+
+"What is Acceptance Testing?",
+
+"What is User Acceptance Testing (UAT)?",
+
+"What is Smoke Testing?",
+
+"What is Sanity Testing?",
+
+"What is Regression Testing?",
+
+"What is Retesting?",
+
+"What is Exploratory Testing?",
+
+"What is Ad-Hoc Testing?",
+
+"What is Performance Testing?",
+
+"What is Load Testing?",
+
+"What is Stress Testing?",
+
+"What is Security Testing?",
+
+"What is Compatibility Testing?",
+
+"What is Usability Testing?",
+
+"What is Boundary Value Analysis?",
+
+"What is Equivalence Partitioning?",
+
+"What is White Box Testing?",
+
+"What is Black Box Testing?",
+
+"What is Grey Box Testing?",
+
+"What is Selenium?",
+
+"How do you explain your Software Testing project in an interview?"
+
+];
+
+
+$i = 1;
+
+foreach($questions as $q){
+
+?>
+
+<div class="question">
+
+<h3>
+
+<i class="fa-solid fa-circle-question"></i>
+
+Q<?php echo $i; ?>. <?php echo $q; ?>
+
+</h3>
+
+<p>
+
+<i class="fa-solid fa-lightbulb"></i>
+
+Explain the concept clearly with a suitable example and mention its practical use in Software Testing.
+
+</p>
+
+</div>
+
+<?php
+
+$i++;
+
+}
+
+?>
+
+
+</div>
+
+
+<!-- Back Button -->
+
+<div class="back">
+
+<a href="interview_questions.php">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Back to Job Profiles
+
+</a>
+
+</div>
+
+
+</body>
+
+</html>

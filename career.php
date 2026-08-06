@@ -43,7 +43,7 @@ header{
     box-shadow:0 5px 20px rgba(0,0,0,.5);
 }
 
-/* Body ला Header खाली Space */
+/* Body 
 body{
     padding-top:90px;
 }
@@ -56,7 +56,7 @@ body{
 }
 
 .logo img{
-    width:80px;          /* Logo मोठा */
+    width:80px;        
     height:80px;
     border-radius:50%;
     margin-right:15px;

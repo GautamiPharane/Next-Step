@@ -178,105 +178,56 @@ Important Java questions for Freshers and Experienced Candidates
 
 $questions = [
 
-"Why is Java considered an object-oriented programming language?",
-
-"What are the four pillars of OOP in Java?",
-
-"What is the difference between Object and Instance?",
-
-"Can we create an object without using the new keyword?",
-
-"What is a Reference Variable in Java?",
-
-"What is the difference between primitive and non-primitive data types?",
-
-"What are the eight primitive data types in Java?",
-
-"What is the default value of an int variable?",
-
-"What is Type Promotion in Java?",
-
-"What is Type Conversion in Java?",
-
-"What is a Local Variable in Java?",
-
-"What is an Instance Variable in Java?",
-
-"What is a Static Variable in Java?",
-
-"What is a Static Method in Java?",
-
-"Can we override a static method in Java?",
-
-"Can we overload the main() method in Java?",
-
-"Can we have multiple classes in one Java file?",
-
-"What is the difference between class and interface?",
-
-"Can an interface contain variables in Java?",
-
-"Can an interface have methods with implementation?",
-
-"What is a Functional Interface?",
-
-"What is the @FunctionalInterface annotation?",
-
-"What is a Marker Interface?",
-
-"What is the Cloneable interface?",
-
-"What is the Comparable interface?",
-
-"What is the Comparator interface?",
-
-"What is the difference between Comparable and Comparator?",
-
-"What is an Iterator in Java?",
-
-"What is List in Java?",
-
-"What is Set in Java?",
-
-"What is Map in Java?",
-
-"What is Queue in Java?",
-
-"What is Deque in Java?",
-
-"What is PriorityQueue in Java?",
-
-"What is TreeSet in Java?",
-
-"What is TreeMap in Java?",
-
-"What is LinkedHashMap in Java?",
-
-"What is LinkedHashSet in Java?",
-
-"What is ConcurrentHashMap?",
-
-"What is the difference between HashMap and Hashtable?",
-
-"What is Thread Pool?",
-
-"What is ExecutorService in Java?",
-
-"What is Callable in Java?",
-
-"What is Future in Java?",
-
-"What is Deadlock in Java?",
-
-"What is Race Condition?",
-
-"What is Thread Safety?",
-
-"What is volatile keyword in Java?",
-
-"What is AtomicInteger in Java?",
-
-"What is the difference between process and thread?"
+"What happens internally when a Java program starts execution?",
+"Explain JVM Memory Structure in detail.",
+"What is Metaspace in Java 8?",
+"What is the difference between Heap, Stack and Metaspace?",
+"Explain Java Memory Leak with a real example.",
+"What are Strong, Weak, Soft and Phantom References?",
+"What is Escape Analysis in JVM?",
+"What is Just-In-Time (JIT) Compiler?",
+"What is Bytecode Verification?",
+"What is Class Loading Process in Java?",
+"What are Bootstrap, Extension and Application Class Loaders?",
+"What is Dynamic Class Loading?",
+"What is Reflection API? Explain its advantages and disadvantages.",
+"What is Java Agent?",
+"What is Instrumentation API?",
+"What is JNI (Java Native Interface)?",
+"What is NIO in Java?",
+"What is the difference between IO and NIO?",
+"What is Java Socket Programming?",
+"What is Blocking and Non-Blocking IO?",
+"What is ForkJoin Framework?",
+"What is ForkJoinPool?",
+"What is Parallel Stream?",
+"What is CompletableFuture with examples?",
+"What is CountDownLatch?",
+"What is CyclicBarrier?",
+"What is Semaphore in Java?",
+"What is ReentrantLock?",
+"What is ReadWriteLock?",
+"What is StampedLock?",
+"What is wait(), notify() and notifyAll()?",
+"What is Thread Starvation?",
+"What is Livelock?",
+"What is Fail-Fast Iterator?",
+"What is Fail-Safe Iterator?",
+"What is CopyOnWriteArrayList?",
+"What is BlockingQueue?",
+"What is ConcurrentLinkedQueue?",
+"What is Producer-Consumer Problem?",
+"What is Double Checked Locking?",
+"What is Serialization Vulnerability?",
+"What is Externalization?",
+"What is Object Cloning?",
+"What is Deep Copy and Shallow Copy?",
+"What is Java Module System (JPMS)?",
+"What are Records in Java?",
+"What are Sealed Classes in Java?",
+"What are Virtual Threads (Project Loom)?",
+"What are Java Flight Recorder (JFR) and JMC?",
+"Explain your most challenging Java project and how you solved the problem."
 
 ];
 
