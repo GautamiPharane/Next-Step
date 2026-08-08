@@ -899,6 +899,8 @@ Digital Streaming and Smart Devices.
 </section>
 
 <!--================ PRODUCTS & SERVICES =================-->
+<h2 class="section-title">Product & Services </h2>
+
 
 <section class="service-grid">
 
@@ -964,7 +966,7 @@ Smart voice assistant powered by Artificial Intelligence.
 
 <div class="service-card">
 
-<h3>📚 Kindle</h3>
+<h3> Kindle</h3>
 
 <p>
 
@@ -976,23 +978,47 @@ Digital books and e-reader ecosystem.
 
 </section><!--================ GLOBAL OFFICES =================-->
 
-<section class="info-section">
+<section>
 
-<h2 class="section-title"> Global Offices</h2>
+<h2 class="section-title">Global Offices</h2>
 
-<div class="details-grid">
+<div class="service-grid">
 
-<div class="detail-card"><h3>🇺🇸 USA</h3><p>Seattle (Headquarters), New York, California</p></div>
+    <div class="service-card">
+        <img src="icon/united-states.png" alt="USA" width="50">
+        <h3>United States</h3>
+        <p>Seattle (Headquarters), New York, California</p>
+    </div>
 
-<div class="detail-card"><h3>🇮🇳 India</h3><p>Hyderabad, Bengaluru, Chennai, Pune, Mumbai</p></div>
+    <div class="service-card">
+        <img src="icon/flag.png" alt="India" width="50">
+        <h3>India</h3>
+        <p>Hyderabad, Bengaluru, Chennai, Pune, Mumbai</p>
+    </div>
 
-<div class="detail-card"><h3>🇬🇧 UK</h3><p>London</p></div>
+    <div class="service-card">
+        <img src="icon/united-kingdom.png" alt="UK" width="50">
+        <h3>United Kingdom</h3>
+        <p>London</p>
+    </div>
 
-<div class="detail-card"><h3>🇨🇦 Canada</h3><p>Toronto & Vancouver</p></div>
+    <div class="service-card">
+        <img src="icon/canada.png" alt="Canada" width="50">
+        <h3>Canada</h3>
+        <p>Toronto, Vancouver</p>
+    </div>
 
-<div class="detail-card"><h3>🇩🇪 Germany</h3><p>Berlin & Munich</p></div>
+    <div class="service-card">
+        <img src="icon/Germany.png" alt="Germany" width="50">
+        <h3>Germany</h3>
+        <p>Berlin, Munich</p>
+    </div>
 
-<div class="detail-card"><h3>🇯🇵 Japan</h3><p>Tokyo</p></div>
+    <div class="service-card">
+        <img src="icon/japan.png" alt="Japan" width="50">
+        <h3>Japan</h3>
+        <p>Tokyo</p>
+    </div>
 
 </div>
 
@@ -1020,9 +1046,9 @@ Digital books and e-reader ecosystem.
 
 <td>Software Development Engineer</td>
 
-<td>0–2 Years</td>
+<td>0-2 Years</td>
 
-<td>₹12 – ₹22 LPA</td>
+<td>12-22 LPA</td>
 
 </tr>
 
@@ -1030,9 +1056,9 @@ Digital books and e-reader ecosystem.
 
 <td>Web Developer</td>
 
-<td>0–2 Years</td>
+<td>0-2 Years</td>
 
-<td>₹6 – ₹12 LPA</td>
+<td>6-12 LPA</td>
 
 </tr>
 
@@ -1040,9 +1066,9 @@ Digital books and e-reader ecosystem.
 
 <td>Data Analyst</td>
 
-<td>0–2 Years</td>
+<td>0-2 Years</td>
 
-<td>₹7 – ₹14 LPA</td>
+<td>7-14 LPA</td>
 
 </tr>
 
@@ -1050,9 +1076,9 @@ Digital books and e-reader ecosystem.
 
 <td>Cloud Engineer (AWS)</td>
 
-<td>1–3 Years</td>
+<td>1-3 Years</td>
 
-<td>₹10 – ₹20 LPA</td>
+<td>10- 20 LPA</td>
 
 </tr>
 
@@ -1060,9 +1086,9 @@ Digital books and e-reader ecosystem.
 
 <td>Data Scientist</td>
 
-<td>1–3 Years</td>
+<td>1-3 Years</td>
 
-<td>₹12 – ₹25 LPA</td>
+<td>12-25 LPA</td>
 
 </tr>
 
@@ -1070,9 +1096,9 @@ Digital books and e-reader ecosystem.
 
 <td>DevOps Engineer</td>
 
-<td>1–3 Years</td>
+<td>1-3 Years</td>
 
-<td>₹10 – ₹18 LPA</td>
+<td>10-18 LPA</td>
 
 </tr>
 
@@ -1095,7 +1121,7 @@ Top 50 Important Interview Questions and placement preparation.
 
 <a href="interview_questions.php" class="hero-btn">
 
-View Top 50 Interview Questions →
+View Top 50 Interview Questions ?
 
 </a>
 
@@ -1107,7 +1133,7 @@ View Top 50 Interview Questions →
 
 <a href="company.php" class="hero-btn">
 
-← Back to All Companies
+? Back to All Companies
 
 </a>
 
@@ -1170,7 +1196,7 @@ Your Journey to a Successful Career Starts Here.
 
 <div class="copy">
 
-Copyright © 2026 NEXT STEP |
+Copyright � 2026 NEXT STEP |
 All Rights Reserved.
 
 </div>

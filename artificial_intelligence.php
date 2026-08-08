@@ -154,7 +154,6 @@ width:100%;
 
 </nav>
 
-<a href="#" class="login">Login</a>
 
 </header>
 
@@ -317,25 +316,25 @@ Deep Learning and Neural Networks to automate tasks and make better decisions.
 <div class="skill-grid">
 
 <div class="skill-card">
-<i class="fa-brands fa-python"></i>
+<img src="icon/python.png" width="50">
 <h3>Python</h3>
 <p>Most popular programming language for AI and Machine Learning.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-brain"></i>
+<img src="icon/machine-learning.png" width="50">
 <h3>Machine Learning</h3>
 <p>Build intelligent models that learn from data.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-microchip"></i>
+<img src="icon/ai.png" width="50">
 <h3>Deep Learning</h3>
 <p>Create neural networks for image, speech and text processing.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-database"></i>
+<img src="icon/database.png" width="50">
 <h3>Data Analysis</h3>
 <p>Collect, clean and analyze data for AI applications.</p>
 </div>
@@ -462,25 +461,25 @@ box-shadow:0 8px 20px rgba(0,0,0,.08);
 <div class="roadmap-grid">
 
 <div class="road-card">
-<i class="fa-brands fa-python"></i>
+<img src="icon/python.png" width="50">
 <h3>Step 1</h3>
 <p>Learn Python Programming.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-chart-line"></i>
+<img src="icon/bar-graph.png" width="50">
 <h3>Step 2</h3>
 <p>Learn Mathematics, Statistics and Machine Learning.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-brain"></i>
+<img src="icon/machine-learning.png" width="50">
 <h3>Step 3</h3>
 <p>Master Deep Learning, NLP and Computer Vision.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-robot"></i>
+<img src="icon/ai-assistant.png" width="50">
 <h3>Step 4</h3>
 <p>Build AI Projects and apply for AI Engineer jobs.</p>
 </div>
@@ -699,25 +698,25 @@ margin-top:80px;
 <div class="tools-grid">
 
 <div class="tool-card">
-<i class="fa-brands fa-python"></i>
+<img src="icon/python.png" width="50">
 <h3>Python</h3>
 <p>Primary programming language for AI.</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-brain"></i>
+<img src="icon/machine-learning.png" width="50">
 <h3>TensorFlow</h3>
 <p>Build and train deep learning models.</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-microchip"></i>
+<img src="icon/ai.png" width="50">
 <h3>PyTorch</h3>
 <p>Popular AI and deep learning framework.</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-chart-column"></i>
+<img src="icon/bar-graph.png" width="50">
 <h3>Pandas</h3>
 <p>Data analysis and preprocessing library.</p>
 </div>

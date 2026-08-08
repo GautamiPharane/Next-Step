@@ -1,470 +1,400 @@
 <?php
 
-
-
 require 'dompdf/autoload.inc.php';
-
 use Dompdf\Dompdf;
 
-include "connection.php";
+include("connection.php");
 
-$sql="SELECT * FROM personal_info ORDER BY id DESC LIMIT 1";
-$result=mysqli_query($conn,$sql);
-$row=mysqli_fetch_assoc($result);
+$sql = "SELECT * FROM personal_info ORDER BY id DESC LIMIT 1";
+$result = mysqli_query($conn, $sql);
 
-$html='
+if(mysqli_num_rows($result) == 0){
+    die("No Resume Data Found!");
+}
 
-<h1 style="text-align:center;color:#0B3D91;">Resume</h1>
+$row = mysqli_fetch_assoc($result);
 
-<hr><?php
+$html = '
 
-require 'dompdf/autoload.inc.php';
-
-use Dompdf\Dompdf;
-
-include "connection.php";
-
-$sql="SELECT * FROM personal_info ORDER BY id DESC LIMIT 1";
-$result=mysqli_query($conn,$sql);
-$row=mysqli_fetch_assoc($result);
-
-$html='
-
-<h1 style="text-align:center;color:#0B3D91;">Resume</h1>
-
-<hr>
-
-<h2>'.$row['full_name'].'</h2>
-
-<p><b>Email :</b> '.$row['email'].'</p>
-
-<p><b>Mobile :</b> '.$row['mobile'].'</p>
-
-<p><b>Address :</b> '.$row['address'].'</p>
-
-<h3>Career Objective</h3>
-
-<p>'.$row['objective'].'</p>
-
-<h3>Education</h3>
-
-<p>'.$row['college'].'</p>
-
-<p>'.$row['course'].'</p>
-
-<p>'.$row['branch'].'</p>
-
-<p>'.$row['passing_year'].'</p>
-
-<p>'.$row['percentage'].'</p>
-
-<h3>Skills</h3>
-
-<p>'.$row['technical_skills'].'</p>
-
-<p>'.$row['soft_skills'].'</p>
-
-<h3>Projects</h3>
-
-<p>'.$row['project_title'].'</p>
-
-<p>'.$row['technology'].'</p>
-
-<p>'.$row['project_description'].'</p>
-
-<h3>Experience</h3>
-
-<p>'.$row['company'].'</p>
-
-<p>'.$row['job_role'].'</p>
-
-<p>'.$row['duration'].'</p>
-
-<p>'.$row['experience'].'</p>
-
-<h3>Certificates</h3>
-
-<p>'.$row['certificate_name'].'</p>
-
-<h3>Achievements</h3>
-
-<p>'.$row['achievement'].'</p>
-
-<h3>Languages</h3>
-
-<p>'.$row['language'].'</p>
-
-<h3>Hobbies</h3>
-
-<p>'.$row['hobbies'].'</p>
-
-';
-
-$dompdf=new Dompdf();
-
-$dompdf->loadHtml($html);
-
-$dompdf->setPaper('A4','portrait');
-
-$dompdf->render();
-
-$dompdf->stream("Resume.pdf",array("Attachment"=>1));
-
-?>
+<!DOCTYPE html>
 <html>
+
+<head>
+
+<meta charset="UTF-8">
+
 <style>
-/*==============================
-        HEADER
-==============================*/
 
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
 }
 
 body{
-    padding-top:90px;
+    font-family: DejaVu Sans, sans-serif;
+    font-size:14px;
+    color:#333;
+    line-height:1.6;
+    margin:25px;
+    background:#ffffff;
 }
 
-/* Header */
+/*==========================
+        HEADER
+==========================*/
 
-header{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    height:90px;
-    background:#000;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:0 70px;
-    z-index:1000;
-    box-shadow:0 5px 20px rgba(0,0,0,.5);
-}
-
-/* Logo */
-
-.logo{
-    display:flex;
-    align-items:center;
-}
-
-.logo img{
-    width:70px;
-    height:70px;
-    border-radius:50%;
-    margin-right:15px;
-    object-fit:cover;
-    border:2px solid #3b82f6;
-}
-
-.logo h2{
+.resume-header{
+    background:#0B3D91;
     color:#fff;
-    font-size:30px;
-    margin-bottom:5px;
+    text-align:center;
+    padding:25px;
+    border-radius:8px;
 }
 
-.logo p{
-    color:#d1d5db;
+.resume-header h1{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.resume-header p{
     font-size:14px;
 }
 
-/* Navigation */
+/*==========================
+        SECTION
+==========================*/
 
-nav ul{
-    display:flex;
-    list-style:none;
+.section{
+    margin-top:25px;
 }
 
-nav ul li{
-    margin-left:35px;
-}
-
-nav ul li a{
+.section-title{
+    background:#0B3D91;
     color:#fff;
-    text-decoration:none;
-    font-size:16px;
-    font-weight:600;
-    position:relative;
-    transition:.3s;
+    padding:8px 15px;
+    font-size:18px;
+    border-radius:5px;
+    margin-bottom:12px;
 }
 
-nav ul li a::after{
-    content:"";
-    position:absolute;
-    left:0;
-    bottom:-6px;
-    width:0;
-    height:2px;
-    background:#3b82f6;
-    transition:.3s;
-}
+/*==========================
+        TABLE
+==========================*/
 
-nav ul li a:hover,
-nav ul li a.active{
-    color:#3b82f6;
-}
-
-nav ul li a:hover::after,
-nav ul li a.active::after{
+.info-table{
     width:100%;
+    border-collapse:collapse;
 }
 
-/*==============================
-        FOOTER
-==============================*/
-
-footer{
-    background:#000;
-    color:#fff;
-    padding:70px 8% 25px;
+.info-table td{
+    border:1px solid #ddd;
+    padding:10px;
 }
 
-.footer-container{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:40px;
-    margin-bottom:30px;
+.label{
+    width:180px;
+    font-weight:bold;
+    background:#f1f5f9;
 }
 
-.footer-box h2{
-    color:#3b82f6;
-    margin-bottom:15px;
-}
+/*==========================
+        TEXT
+==========================*/
 
-.footer-box h3{
-    color:#fff;
-    margin-bottom:15px;
-}
-
-.footer-box p{
-    color:#cbd5e1;
-    line-height:28px;
-}
-
-.footer-box a{
-    display:block;
-    color:#cbd5e1;
-    text-decoration:none;
+p{
     margin-bottom:10px;
-    transition:.3s;
 }
 
-.footer-box a:hover{
-    color:#3b82f6;
-    padding-left:8px;
-}
-
-footer hr{
-    border:none;
-    height:1px;
-    background:#333;
-    margin:25px 0;
-}
-
-.copy{
-    text-align:center;
-    color:#94a3b8;
-    font-size:15px;
-}
-
-/*==============================
-        RESPONSIVE
-==============================*/
-
-@media(max-width:992px){
-
-    header{
-        padding:0 25px;
-    }
-
-    nav ul li{
-        margin-left:18px;
-    }
-
-    .logo h2{
-        font-size:25px;
-    }
-
-}
-
-@media(max-width:768px){
-
-    header{
-        position:relative;
-        height:auto;
-        flex-direction:column;
-        padding:20px;
-    }
-
-    body{
-        padding-top:0;
-    }
-
-    nav ul{
-        flex-wrap:wrap;
-        justify-content:center;
-        margin-top:20px;
-    }
-
-    nav ul li{
-        margin:10px;
-    }
-
-    .footer-container{
-        text-align:center;
-    }
-}
 </style>
+
+</head>
+
 <body>
-<header>
 
-    <div class="logo">
+<div class="resume-header">
 
-        <img src="image/logo.jpeg" alt="NEXT STEP Logo">
+<h1>'.$row['full_name'].'</h1>
 
-        <div>
-            <h2>NEXT STEP</h2>
-            <p>Your Journey to a Successful Career</p>
-        </div>
+<p>
+'.$row['email'].' |
+'.$row['mobile'].' |
+'.$row['address'].'
+</p>
 
-    </div>
+</div><!--==========================
+        CAREER OBJECTIVE
+===========================-->
 
-    <nav>
+<div class="section">
 
-        <ul>
+<h2 class="section-title">
+Career Objective
+</h2>
 
-            <li><a href="index.php" class="active">Home</a></li>
-            <li><a href="career.php">Career</a></li>
-            <li><a href="company.php">Company</a></li>
-            <li><a href="resume-builder.php">Resume Builder</a></li>
-            <li><a href="interview.php">Interview Practice</a></li>
-            <li><a href="feedback.php">Feedback</a></li>
+<p>
+'.$row['objective'].'
+</p>
 
-        </ul>
+</div>
 
-    </nav>
+<!--==========================
+    PERSONAL INFORMATION
+===========================-->
 
-</header>
-<footer>
+<div class="section">
 
-    <div class="footer-container">
+<h2 class="section-title">
+Personal Information
+</h2>
 
-        <div class="footer-box">
+<table class="info-table">
 
-            <h2>NEXT STEP</h2>
+<tr>
+<td class="label">Full Name</td>
+<td>'.$row['full_name'].'</td>
+</tr>
 
-            <p>
-                Your Journey to a Successful Career Starts Here.
-            </p>
+<tr>
+<td class="label">Email</td>
+<td>'.$row['email'].'</td>
+</tr>
 
-        </div>
+<tr>
+<td class="label">Mobile</td>
+<td>'.$row['mobile'].'</td>
+</tr>
 
-        <div class="footer-box">
+<tr>
+<td class="label">Address</td>
+<td>'.$row['address'].'</td>
+</tr>
 
-            <h3>Quick Links</h3>
+</table>
 
-            <a href="index.php">Home</a>
-            <a href="career.php">Career</a>
-            <a href="company.php">Company</a>
-            <a href="resume-builder.php">Resume Builder</a>
-            <a href="interview.php">Interview Practice</a>
-            <a href="feedback.php">Feedback</a>
+</div>
 
-        </div>
+<!--==========================
+        EDUCATION
+===========================-->
 
-        <div class="footer-box">
+<div class="section">
 
-            <h3>Contact</h3>
+<h2 class="section-title">
+Education
+</h2>
 
-            <p>Email : nextstep@gmail.com</p>
+<table class="info-table">
 
-            <p>Kolhapur, Maharashtra</p>
+<tr>
+<td class="label">College</td>
+<td>'.$row['college'].'</td>
+</tr>
 
-        </div>
+<tr>
+<td class="label">Course</td>
+<td>'.$row['course'].'</td>
+</tr>
 
-    </div>
+<tr>
+<td class="label">Branch</td>
+<td>'.$row['branch'].'</td>
+</tr>
 
-    <hr>
+<tr>
+<td class="label">Passing Year</td>
+<td>'.$row['passing_year'].'</td>
+</tr>
 
-    <p class="copy">
-        Copyright © 2026 NEXT STEP | All Rights Reserved.
-    </p>
+<tr>
+<td class="label">Percentage / CGPA</td>
+<td>'.$row['percentage'].'</td>
+</tr>
 
-</footer>
+</table>
+
+</div><!--==========================
+            SKILLS
+===========================-->
+
+<div class="section">
+
+<h2 class="section-title">
+Skills
+</h2>
+
+<table class="info-table">
+
+<tr>
+<td class="label">Technical Skills</td>
+<td>'.$row['technical_skills'].'</td>
+</tr>
+
+<tr>
+<td class="label">Soft Skills</td>
+<td>'.$row['soft_skills'].'</td>
+</tr>
+
+</table>
+
+</div>
+
+<!--==========================
+            PROJECTS
+===========================-->
+
+<div class="section">
+
+<h2 class="section-title">
+Projects
+</h2>
+
+<table class="info-table">
+
+<tr>
+<td class="label">Project Title</td>
+<td>'.$row['project_title'].'</td>
+</tr>
+
+<tr>
+<td class="label">Technology</td>
+<td>'.$row['technology'].'</td>
+</tr>
+
+<tr>
+<td class="label">Project Description</td>
+<td>'.$row['project_description'].'</td>
+</tr>
+
+</table>
+
+</div>
+
+<!--==========================
+          EXPERIENCE
+===========================-->
+
+<div class="section">
+
+<h2 class="section-title">
+Experience
+</h2>
+
+<table class="info-table">
+
+<tr>
+<td class="label">Company</td>
+<td>'.$row['company'].'</td>
+</tr>
+
+<tr>
+<td class="label">Job Role</td>
+<td>'.$row['job_role'].'</td>
+</tr>
+
+<tr>
+<td class="label">Duration</td>
+<td>'.$row['duration'].'</td>
+</tr>
+
+<tr>
+<td class="label">Experience Details</td>
+<td>'.$row['experience'].'</td>
+</tr>
+
+</table>
+
+</div><!--==========================
+        CERTIFICATES
+===========================-->
+
+<div class="section">
+
+<h2 class="section-title">
+Certificates
+</h2>
+
+<table class="info-table">
+
+<tr>
+<td class="label">Certificate Name</td>
+<td>'.$row['certificate_name'].'</td>
+</tr>
+
+</table>
+
+</div>
+
+<!--==========================
+        ACHIEVEMENTS
+===========================-->
+
+<div class="section">
+
+<h2 class="section-title">
+Achievements
+</h2>
+
+<table class="info-table">
+
+<tr>
+<td class="label">Achievements</td>
+<td>'.$row['achievement'].'</td>
+</tr>
+
+</table>
+
+</div>
+
+<!--==========================
+        LANGUAGES
+===========================-->
+
+<div class="section">
+
+<h2 class="section-title">
+Languages
+</h2>
+
+<table class="info-table">
+
+<tr>
+<td class="label">Languages Known</td>
+<td>'.$row['language'].'</td>
+</tr>
+
+</table>
+
+</div>
+
+<!--==========================
+        HOBBIES
+===========================-->
+
+<div class="section">
+
+<h2 class="section-title">
+Hobbies
+</h2>
+
+<table class="info-table">
+
+<tr>
+<td class="label">Hobbies</td>
+<td>'.$row['hobbies'].'</td>
+</tr>
+
+</table>
+
+</div>
+
 </body>
+
 </html>
-
-<h2>'.$row['full_name'].'</h2>
-
-<p><b>Email :</b> '.$row['email'].'</p>
-
-<p><b>Mobile :</b> '.$row['mobile'].'</p>
-
-<p><b>Address :</b> '.$row['address'].'</p>
-
-<h3>Career Objective</h3>
-
-<p>'.$row['objective'].'</p>
-
-<h3>Education</h3>
-
-<p>'.$row['college'].'</p>
-
-<p>'.$row['course'].'</p>
-
-<p>'.$row['branch'].'</p>
-
-<p>'.$row['passing_year'].'</p>
-
-<p>'.$row['percentage'].'</p>
-
-<h3>Skills</h3>
-
-<p>'.$row['technical_skills'].'</p>
-
-<p>'.$row['soft_skills'].'</p>
-
-<h3>Projects</h3>
-
-<p>'.$row['project_title'].'</p>
-
-<p>'.$row['technology'].'</p>
-
-<p>'.$row['project_description'].'</p>
-
-<h3>Experience</h3>
-
-<p>'.$row['company'].'</p>
-
-<p>'.$row['job_role'].'</p>
-
-<p>'.$row['duration'].'</p>
-
-<p>'.$row['experience'].'</p>
-
-<h3>Certificates</h3>
-
-<p>'.$row['certificate_name'].'</p>
-
-<h3>Achievements</h3>
-
-<p>'.$row['achievement'].'</p>
-
-<h3>Languages</h3>
-
-<p>'.$row['language'].'</p>
-
-<h3>Hobbies</h3>
-
-<p>'.$row['hobbies'].'</p>
 
 ';
 
-$dompdf=new Dompdf();
+$dompdf = new Dompdf();
 
 $dompdf->loadHtml($html);
 
@@ -472,6 +402,8 @@ $dompdf->setPaper('A4','portrait');
 
 $dompdf->render();
 
-$dompdf->stream("Resume.pdf",array("Attachment"=>1));
+$dompdf->stream("Resume.pdf", array("Attachment" => true));
+
+exit;
 
 ?>

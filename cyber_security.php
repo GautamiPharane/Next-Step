@@ -20,50 +20,45 @@ font-family:Arial,sans-serif;
 }
 
 body{
-background:#F8FAFC;
+background:#eef4ff;
+padding-top:90px;
 }
-
 
 header{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    height:90px;
-    background:#000;      /* Black Header */
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:0 70px;
-    z-index:9999;
-    box-shadow:0 5px 20px rgba(0,0,0,.5);
-}
-
-/* Body ला Header खाली Space */
-body{
-    padding-top:90px;
-}
-
-/* Logo */
-
-header{
+position:fixed;
+top:0;
+left:0;
 width:100%;
-height:85px;
-background:#0F172A;
+height:90px;
+background:#000;
 display:flex;
 justify-content:space-between;
 align-items:center;
 padding:0 70px;
+box-shadow:0 5px 20px rgba(0,0,0,.4);
+z-index:9999;
 }
 
 .logo{
-font-size:32px;
-font-weight:bold;
-color:#fff;
+display:flex;
+align-items:center;
 }
 
-.logo span{
-color:#2563EB;
+.logo img{
+width:75px;
+height:75px;
+border-radius:50%;
+margin-right:15px;
+}
+
+.logo h2{
+color:#fff;
+font-size:32px;
+}
+
+.logo p{
+color:#d1d5db;
+font-size:14px;
 }
 
 nav ul{
@@ -72,27 +67,30 @@ list-style:none;
 }
 
 nav ul li{
-margin-left:30px;
+margin-left:35px;
 }
 
 nav ul li a{
 text-decoration:none;
 color:#fff;
 font-size:17px;
+font-weight:bold;
+transition:.3s;
+padding-bottom:5px;
 }
 
 nav ul li a:hover{
-color:#60A5FA;
+color:#3b82f6;
+border-bottom:2px solid #3b82f6;
 }
 
 .login{
 background:#2563EB;
-padding:12px 30px;
+padding:12px 28px;
 border-radius:8px;
-text-decoration:none;
 color:#fff;
+text-decoration:none;
 }
-
 
 .hero{
 width:90%;
@@ -144,33 +142,29 @@ width:45%;
 width:100%;
 }
 
-footer{
-background:#0F172A;
-color:#fff;
-text-align:center;
-padding:30px;
-margin-top:80px;
-}
-
 </style>
 
 </head>
 
 <body>
+
 <header>
+
 <div class="logo">
-    <img src="image/logo.jpeg" alt="Logo" style="height:45px; vertical-align:middle;">
-    <span>Next</span>Step
-</div>
+
+<img src="image/logo.jpeg" alt="Logo">
+
+<div>
 
 <h2>NEXT STEP</h2>
 
+<p>Your Journey to a Successful Career</p>
 
 </div>
 
 </div>
 
-<nav style="text-decoration:none;">
+<nav>
 
 <ul>
 
@@ -191,6 +185,7 @@ margin-top:80px;
 </nav>
 
 </header>
+
 <section class="hero">
 
 <div class="left">
@@ -210,17 +205,13 @@ Learn Ethical Hacking, Network Security, Digital Forensics and become an industr
 
 </p>
 
-<a href="#" class="btn">
 
-Start Learning
-
-</a>
 
 </div>
 
 <div class="right">
 
-<img src="image/Cyber Security.jpg" alt="Cyber Security">
+<img src="image/Cyber Security.jpg" alt="Cyber Security"  style="width:100%; border-radius:25px; padding:8px; background:#fff; box-shadow:0 15px 40px rgba(0,0,0,0.15);">
 
 </div>
 
@@ -336,7 +327,7 @@ systems and help organizations keep their sensitive information safe.
 
 <div class="about-image">
 
-<img src="image/cyber.jpeg" alt="Cyber Security">
+<img src="image/cyber.jpeg" alt="Cyber Security"   style="width:100%; border-radius:25px; padding:8px; background:#fff; box-shadow:0 15px 40px rgba(0,0,0,0.15);">
 
 </div>
 
@@ -349,25 +340,25 @@ systems and help organizations keep their sensitive information safe.
 <div class="skill-grid">
 
 <div class="skill-card">
-<i class="fa-solid fa-shield-halved"></i>
+<img src="icon/security-audit.png" width="50">
 <h3>Network Security</h3>
 <p>Secure networks and prevent unauthorized access.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-user-secret"></i>
+<img src="icon/ethical-hacking.png" width="50">
 <h3>Ethical Hacking</h3>
 <p>Find and fix security vulnerabilities legally.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-lock"></i>
+<img src="icon/briefcase.png" width="50">
 <h3>Cryptography</h3>
 <p>Protect sensitive data using encryption techniques.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-bug"></i>
+<img src="icon/virus-scan.png" width="50">
 <h3>Threat Analysis</h3>
 <p>Detect malware, cyber attacks and security threats.</p>
 </div>
@@ -494,25 +485,25 @@ box-shadow:0 8px 20px rgba(0,0,0,.08);
 <div class="roadmap-grid">
 
 <div class="road-card">
-<i class="fa-solid fa-network-wired"></i>
+<img src="icon/computer.png" width="50">
 <h3>Step 1</h3>
 <p>Learn Networking, Linux and Operating Systems.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-shield-halved"></i>
+<img src="icon/cyber-security.png" width="50">
 <h3>Step 2</h3>
 <p>Study Cyber Security Fundamentals and Security Concepts.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-user-secret"></i>
+<img src="icon/ethical-hacking.png" width="50">
 <h3>Step 3</h3>
 <p>Learn Ethical Hacking, Penetration Testing and Digital Forensics.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-briefcase"></i>
+<img src="icon/briefcase.png" width="50">
 <h3>Step 4</h3>
 <p>Earn certifications, build projects and apply for security jobs.</p>
 </div>
@@ -725,9 +716,230 @@ text-align:center;
 padding:30px;
 margin-top:80px;
 }
+/*==============================
+        HEADER
+==============================*/
 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    padding-top:90px;
+}
+
+/* Header */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:90px;
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 70px;
+    z-index:1000;
+    box-shadow:0 5px 20px rgba(0,0,0,.5);
+}
+
+/* Logo */
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    margin-right:15px;
+    object-fit:cover;
+    border:2px solid #3b82f6;
+}
+
+.logo h2{
+    color:#fff;
+    font-size:30px;
+    margin-bottom:5px;
+}
+
+.logo p{
+    color:#d1d5db;
+    font-size:14px;
+}
+
+/* Navigation */
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:35px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+    position:relative;
+    transition:.3s;
+}
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#3b82f6;
+    transition:.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#3b82f6;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after{
+    width:100%;
+}
+
+/*==============================
+        FOOTER
+==============================*/
+footer{
+background:linear-gradient(135deg,#131C2F,#1E3A8A,#0F172A);
+color:#fff;
+padding:60px 8% 25px;
+margin-top:60px;
+}
+
+.footer-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.footer-container h2,
+.footer-container h3{
+margin-bottom:20px;
+}
+
+.footer-container p{
+color:#d1d5db;
+line-height:28px;
+}
+
+.footer-container a{
+display:block;
+text-decoration:none;
+color:#d1d5db;
+margin-bottom:10px;
+transition:.3s;
+}
+
+.footer-container a:hover{
+color:#60a5fa;
+padding-left:8px;
+}
+
+footer hr{
+margin:30px 0 20px;
+border:1px solid rgba(255,255,255,.15);
+}
+
+.copy{
+text-align:center;
+color:#cbd5e1;
+font-size:15px;
+}
+/*==============================
+        RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    header{
+        padding:0 25px;
+    }
+
+    nav ul li{
+        margin-left:18px;
+    }
+
+    .logo h2{
+        font-size:25px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    header{
+        position:relative;
+        height:auto;
+        flex-direction:column;
+        padding:20px;
+    }
+
+    body{
+        padding-top:0;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:20px;
+    }
+
+    nav ul li{
+        margin:10px;
+    }
+
+    
+}
 </style>
+<header>
 
+    <div class="logo">
+
+        <img src="image/logo.jpeg" alt="NEXT STEP Logo">
+
+        <div>
+            <h2>NEXT STEP</h2>
+            <p>Your Journey to a Successful Career</p>
+        </div>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.php" class="active">Home</a></li>
+            <li><a href="career.php">Career</a></li>
+            <li><a href="company.php">Company</a></li>
+            <li><a href="resume-builder.php">Resume Builder</a></li>
+            <li><a href="interview.php">Interview Practice</a></li>
+            <li><a href="feedback.php">Feedback</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
 <section class="tools">
 
 <h2>Cyber Security Tools</h2>
@@ -735,25 +947,25 @@ margin-top:80px;
 <div class="tools-grid">
 
 <div class="tool-card">
-<i class="fa-solid fa-user-secret"></i>
+<img src="icon/ethical-hacking.png" width="50">
 <h3>Kali Linux</h3>
 <p>Popular operating system for ethical hacking.</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-network-wired"></i>
+<img src="icon/computer.png" width="50">
 <h3>Wireshark</h3>
 <p>Analyze and monitor network traffic.</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-bug"></i>
+<img src="icon/virus-scan.png" width="50">
 <h3>Metasploit</h3>
 <p>Security testing and penetration testing framework.</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-shield-halved"></i>
+<img src="icon/cyber-security.png" width="50">
 <h3>Nmap</h3>
 <p>Network scanning and vulnerability detection tool.</p>
 </div>
@@ -825,8 +1037,53 @@ margin-top:80px;
 
 <footer>
 
-<p>© 2026 NextStep | Software Development | All Rights Reserved.</p>
+<div class="footer-container">
+
+<div>
+
+<h2>NEXT STEP</h2>
+
+<p>Your Journey to a Successful Career Starts Here.</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="index.php">Home</a>
+
+<a href="career.php">Career</a>
+
+<a href="company.php">Company</a>
+
+<a href="resume-builder.php">Resume Builder</a>
+
+<a href="interview.php">Interview Practice</a>
+
+<a href="feedback.php">Feedback</a>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>Email : nextstep@gmail.com</p>
+
+<p>Kolhapur, Maharashtra</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copy">
+Copyright © 2026 NEXT STEP | All Rights Reserved.
+</p>
 
 </footer>
+
 </body>
 </html>

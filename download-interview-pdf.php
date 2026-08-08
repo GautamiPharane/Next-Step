@@ -1,6 +1,6 @@
 <?php
 
-require 'vendor/autoload.php';
+require 'dompdf/autoload.inc.php';
 
 use Dompdf\Dompdf;
 use Dompdf\Options;
@@ -9,7 +9,6 @@ $options = new Options();
 $options->set('isRemoteEnabled', true);
 
 $dompdf = new Dompdf($options);
-
 $html = '
 
 <!DOCTYPE html>
@@ -22,78 +21,91 @@ $html = '
 
 <style>
 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
 body{
-font-family:DejaVu Sans,sans-serif;
-margin:30px;
-color:#333;
-line-height:1.8;
+    font-family:DejaVu Sans,sans-serif;
+    color:#333;
+    font-size:14px;
+    line-height:1.8;
+    margin:30px;
 }
 
 .cover{
-text-align:center;
-padding-top:120px;
-page-break-after:always;
+    text-align:center;
+    padding-top:180px;
+    page-break-after:always;
 }
 
 .cover h1{
-font-size:40px;
-color:#0B3D91;
-margin-bottom:15px;
+    font-size:42px;
+    color:#0B3D91;
+    margin-bottom:15px;
 }
 
 .cover h2{
-font-size:26px;
-color:#2563EB;
-margin-bottom:20px;
+    font-size:28px;
+    color:#2563EB;
+    margin-bottom:20px;
 }
 
 .cover p{
-font-size:18px;
+    font-size:18px;
+    margin:10px 0;
 }
 
 h2{
-background:#0B3D91;
-color:#fff;
-padding:10px;
-margin-top:25px;
+    background:#0B3D91;
+    color:#fff;
+    padding:10px;
+    margin-top:30px;
+    border-radius:4px;
 }
 
 h3{
-color:#2563EB;
-margin-top:20px;
+    color:#2563EB;
+    margin-top:20px;
+    margin-bottom:10px;
 }
 
 table{
-width:100%;
-border-collapse:collapse;
-margin-top:15px;
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+    margin-bottom:20px;
 }
 
 table,th,td{
-border:1px solid #999;
+    border:1px solid #999;
 }
 
 th{
-background:#2563EB;
-color:#fff;
-padding:10px;
+    background:#2563EB;
+    color:#fff;
+    padding:10px;
 }
 
 td{
-padding:10px;
+    padding:10px;
 }
 
 ul{
-margin-left:20px;
+    margin-left:25px;
 }
 
 li{
-margin:8px 0;
+    margin:8px 0;
 }
 
-.check{
-color:green;
-font-weight:bold;
+.footer{
+    margin-top:50px;
+    text-align:center;
+    color:#666;
+    font-size:12px;
 }
 
 </style>
@@ -108,13 +120,9 @@ font-weight:bold;
 
 <h2>Ultimate Placement Preparation Guide</h2>
 
-<p>
-AI Career Guidance & Placement Preparation Portal
-</p>
+<p>AI Career Guidance & Placement Preparation Portal</p>
 
-<p>
-<b>Learn • Practice • Prepare • Get Placed</b>
-</p>
+<p><b>Learn • Practice • Prepare • Get Placed</b></p>
 
 </div>
 
@@ -183,7 +191,6 @@ AI Career Guidance & Placement Preparation Portal
 <li>Use ATS friendly keywords.</li>
 
 </ul>
-
 ';$html .= '
 
 <h2>HR Interview Preparation</h2>
@@ -202,7 +209,7 @@ AI Career Guidance & Placement Preparation Portal
 <tr><td>3</td><td>Why should we hire you?</td></tr>
 <tr><td>4</td><td>What are your strengths?</td></tr>
 <tr><td>5</td><td>What are your weaknesses?</td></tr>
-<tr><td>6</td><td>Where do you see yourself in five years?</td></tr>
+<tr><td>6</td><td>Where do you see yourself in 5 years?</td></tr>
 <tr><td>7</td><td>Tell us about your biggest achievement.</td></tr>
 <tr><td>8</td><td>How do you handle pressure?</td></tr>
 <tr><td>9</td><td>Describe a challenging situation you faced.</td></tr>
@@ -215,18 +222,11 @@ AI Career Guidance & Placement Preparation Portal
 <ul>
 
 <li>Dress professionally.</li>
-
 <li>Maintain eye contact.</li>
-
 <li>Speak confidently.</li>
-
-<li>Be honest in your answers.</li>
-
-<li>Research the company before interview.</li>
-
-<li>Listen carefully before answering.</li>
-
-<li>Keep your answers clear and concise.</li>
+<li>Be honest while answering.</li>
+<li>Research the company.</li>
+<li>Practice mock interviews.</li>
 
 </ul>
 
@@ -243,7 +243,7 @@ AI Career Guidance & Placement Preparation Portal
 
 <tr>
 <td>Programming</td>
-<td>C, C++, Java, PHP</td>
+<td>C, C++, Java, Python, PHP</td>
 </tr>
 
 <tr>
@@ -287,21 +287,13 @@ AI Career Guidance & Placement Preparation Portal
 
 <ul>
 
-<li>Revise core subjects regularly.</li>
-
-<li>Understand your final year project thoroughly.</li>
-
+<li>Revise programming concepts regularly.</li>
+<li>Understand your final year project.</li>
 <li>Practice SQL queries.</li>
-
-<li>Prepare programming concepts.</li>
-
+<li>Revise DBMS, OS and CN.</li>
 <li>Write clean and optimized code.</li>
 
-<li>Explain your solution step by step.</li>
-
 </ul>
-
-';$html .= '
 
 <h2>Coding Interview Preparation</h2>
 
@@ -323,7 +315,7 @@ AI Career Guidance & Placement Preparation Portal
 <tr><td>7</td><td>Sorting Algorithms</td></tr>
 <tr><td>8</td><td>Searching Algorithms</td></tr>
 <tr><td>9</td><td>Pattern Programs</td></tr>
-<tr><td>10</td><td>Basic SQL Queries</td></tr>
+<tr><td>10</td><td>SQL Queries</td></tr>
 
 </table>
 
@@ -332,18 +324,14 @@ AI Career Guidance & Placement Preparation Portal
 <ul>
 
 <li>Practice coding every day.</li>
-
-<li>Understand the logic before writing code.</li>
-
-<li>Write clean and readable code.</li>
-
+<li>Understand the logic first.</li>
+<li>Write clean code.</li>
 <li>Optimize your solution.</li>
-
-<li>Test your program with different inputs.</li>
-
 <li>Practice previous placement questions.</li>
 
 </ul>
+
+';$html .= '
 
 <h2>Aptitude Preparation</h2>
 
@@ -379,21 +367,12 @@ AI Career Guidance & Placement Preparation Portal
 <ul>
 
 <li>Remember important formulas.</li>
-
-<li>Improve your calculation speed.</li>
-
-<li>Practice at least 20 questions daily.</li>
-
-<li>Manage your time effectively.</li>
-
-<li>Solve previous year placement papers.</li>
-
-<li>Focus on accuracy first, then speed.</li>
+<li>Improve calculation speed.</li>
+<li>Practice daily.</li>
+<li>Manage time effectively.</li>
+<li>Solve previous placement papers.</li>
 
 </ul>
-
-';
-$html .= '
 
 <h2>Resume Interview Preparation</h2>
 
@@ -402,51 +381,33 @@ $html .= '
 <ul>
 
 <li>Walk me through your resume.</li>
-
 <li>Explain your Final Year Project.</li>
-
 <li>Describe your technical skills.</li>
-
-<li>Tell us about your internship experience.</li>
-
-<li>Which project are you most proud of and why?</li>
-
+<li>Tell us about your internship.</li>
+<li>Which project are you most proud of?</li>
 <li>What certifications have you completed?</li>
-
-<li>What challenges did you face in your project?</li>
-
+<li>What challenges did you face?</li>
 <li>How does your resume match this role?</li>
-
 <li>What is your biggest achievement?</li>
-
-<li>Why should we shortlist your resume?</li>
+<li>Why should we shortlist you?</li>
 
 </ul>
 
 <h2>Mock Interview Preparation</h2>
 
-<h3>Industry-Level Mock Interview Questions</h3>
+<h3>Industry Level Mock Interview Questions</h3>
 
 <ul>
 
 <li>Introduce yourself.</li>
-
 <li>Why do you want to join our company?</li>
-
-<li>What makes you different from other candidates?</li>
-
-<li>Tell me about a difficult situation you handled.</li>
-
-<li>Describe your leadership experience.</li>
-
+<li>Tell us about your strengths.</li>
+<li>Describe a difficult situation.</li>
+<li>Explain your leadership experience.</li>
 <li>How do you work in a team?</li>
-
 <li>How do you manage deadlines?</li>
-
 <li>Where do you see yourself in 5 years?</li>
-
 <li>What motivates you?</li>
-
 <li>Do you have any questions for us?</li>
 
 </ul>
@@ -456,14 +417,10 @@ $html .= '
 <ul>
 
 <li>Maintain eye contact.</li>
-
 <li>Speak confidently.</li>
-
-<li>Answer with real-life examples.</li>
-
-<li>Stay calm and positive.</li>
-
-<li>Listen carefully before answering.</li>
+<li>Answer with examples.</li>
+<li>Stay calm.</li>
+<li>Listen carefully.</li>
 
 </ul>
 
@@ -489,43 +446,32 @@ $html .= '
 
 </table>
 
-<h2>Interview Do''s</h2>
+';$html .= '
+
+<h2>Interview Do\'s</h2>
 
 <ul>
 
-<li class="check">✔ Dress professionally.</li>
-
-<li class="check">✔ Reach on time.</li>
-
-<li class="check">✔ Maintain eye contact.</li>
-
-<li class="check">✔ Speak confidently.</li>
-
-<li class="check">✔ Know your resume well.</li>
-
-<li class="check">✔ Be polite and respectful.</li>
-
-<li class="check">✔ Ask meaningful questions.</li>
+<li>Dress professionally.</li>
+<li>Reach the interview venue on time.</li>
+<li>Maintain eye contact.</li>
+<li>Speak confidently.</li>
+<li>Know your resume thoroughly.</li>
+<li>Be polite and respectful.</li>
+<li>Ask meaningful questions.</li>
 
 </ul>
 
-<h2>Interview Dos</h2>
-
-<h2>Interview Donts</h2>
+<h2>Interview Don\'ts</h2>
 
 <ul>
 
-<li>✘ Do not provide false information.</li>
-
-<li>✘ Do not interrupt the interviewer.</li>
-
-<li>✘ Do not criticize previous organizations.</li>
-
-<li>✘ Do not panic if you do not know an answer.</li>
-
-<li>✘ Do not use your mobile phone.</li>
-
-<li>✘ Do not give one-word answers.</li>
+<li>Do not provide false information.</li>
+<li>Do not interrupt the interviewer.</li>
+<li>Do not criticize previous organizations.</li>
+<li>Do not panic if you do not know an answer.</li>
+<li>Do not use your mobile phone during the interview.</li>
+<li>Do not give one-word answers.</li>
 
 </ul>
 
@@ -538,30 +484,25 @@ $html .= '
 <th>Status</th>
 </tr>
 
-<tr><td>Resume Updated</td><td>✔</td></tr>
-<tr><td>GitHub Projects Ready</td><td>✔</td></tr>
-<tr><td>LinkedIn Updated</td><td>✔</td></tr>
-<tr><td>Technical Concepts Revised</td><td>✔</td></tr>
-<tr><td>Coding Practice Completed</td><td>✔</td></tr>
-<tr><td>Aptitude Completed</td><td>✔</td></tr>
-<tr><td>HR Interview Ready</td><td>✔</td></tr>
-<tr><td>Mock Interview Completed</td><td>✔</td></tr>
-<tr><td>Company Research Done</td><td>✔</td></tr>
-<tr><td>Documents Ready</td><td>✔</td></tr>
+<tr><td>Resume Updated</td><td>Completed</td></tr>
+<tr><td>GitHub Projects Ready</td><td>Completed</td></tr>
+<tr><td>LinkedIn Updated</td><td>Completed</td></tr>
+<tr><td>Technical Concepts Revised</td><td>Completed</td></tr>
+<tr><td>Coding Practice Completed</td><td>Completed</td></tr>
+<tr><td>Aptitude Preparation Completed</td><td>Completed</td></tr>
+<tr><td>HR Interview Ready</td><td>Completed</td></tr>
+<tr><td>Mock Interview Completed</td><td>Completed</td></tr>
+<tr><td>Company Research Done</td><td>Completed</td></tr>
+<tr><td>Documents Ready</td><td>Completed</td></tr>
 
 </table>
 
-';
-$html .= '
-
 <br><br>
 
-<div style="text-align:center;">
+<div class="footer">
 
 <h2 style="background:none;color:#0B3D91;">
-
 Thank You
-
 </h2>
 
 <p>
@@ -588,15 +529,15 @@ Your Journey to a Successful Career Starts Here.
 
 $dompdf->loadHtml($html);
 
-$dompdf->setPaper('A4','portrait');
+$dompdf->setPaper("A4","portrait");
 
 $dompdf->render();
 
 $dompdf->stream(
-'NEXT_STEP_Ultimate_Placement_Preparation_Guide.pdf',
-array(
-'Attachment'=>true
-)
+    "NEXT_STEP_Ultimate_Placement_Preparation_Guide.pdf",
+    array(
+        "Attachment" => true
+    )
 );
 
 exit;

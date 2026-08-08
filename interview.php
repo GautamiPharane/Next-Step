@@ -438,7 +438,7 @@ Start Practice
 
 <a href="download-interview-pdf.php" class="btn2">
 
-<i class="fa-solid fa-file-pdf"></i>
+<img src="icon/pdf.png" width="50">
 
 Download PDF
 
@@ -723,7 +723,7 @@ font-size:15px;
 
 <div class="card">
 
-<i class="fa-solid fa-user-tie"></i>
+<img src="icon/interview.png" width="50">
 
 <h3>HR Interview</h3>
 
@@ -738,7 +738,7 @@ salary discussion, career goals and HR interview questions.
 
 <div class="card">
 
-<i class="fa-solid fa-laptop-code"></i>
+<img src="icon/technical.png" width="50">
 
 <h3>Technical Interview</h3>
 
@@ -754,8 +754,7 @@ and Computer Networks.
 
 <div class="card">
 
-<i class="fa-solid fa-code"></i>
-
+<img src="icon/code.png" width="50">
 <h3>Coding Practice</h3>
 
 <p>
@@ -769,7 +768,7 @@ and Hard level with answers and explanations.
 
 <div class="card">
 
-<i class="fa-solid fa-calculator"></i>
+<img src="icon/test.png" width="50">
 
 <h3>Aptitude Test</h3>
 
@@ -785,8 +784,7 @@ Time & Work, Profit & Loss and DI.
 
 <div class="card">
 
-<i class="fa-solid fa-file-lines"></i>
-
+<img src="icon/resume.png" width="50">
 <h3>Resume Interview</h3>
 
 <p>
@@ -800,7 +798,7 @@ resume screening process and recruiter tips.
 
 <div class="card">
 
-<i class="fa-solid fa-video"></i>
+<img src="icon/video-camera.png" width="50">
 
 <h3>Mock Interview</h3>
 
@@ -825,25 +823,25 @@ and evaluate your performance.
 <div class="tips-box">
 
 <div class="tip">
-<i class="fa-solid fa-user-check"></i>
+<img src="icon/interview.png" width="50">
 <h3>Be Confident</h3>
 <p>Answer confidently and maintain positive body language.</p>
 </div>
 
 <div class="tip">
-<i class="fa-solid fa-file-lines"></i>
+<img src="icon/resume.png" width="50">
 <h3>Know Your Resume</h3>
 <p>Know every project, internship and skill mentioned in your resume.</p>
 </div>
 
 <div class="tip">
-<i class="fa-solid fa-comments"></i>
+<img src="icon/chat.png" width="50">
 <h3>Communication</h3>
 <p>Speak clearly, listen carefully and explain your answers properly.</p>
 </div>
 
 <div class="tip">
-<i class="fa-solid fa-clock"></i>
+<img src="icon/timer.png" width="50">
 <h3>Practice Daily</h3>
 <p>Practice HR, Technical and Aptitude questions every day.</p>
 </div>

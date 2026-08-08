@@ -368,7 +368,33 @@ background:#5e17a6;
 color:white;
 transform:translateY(-8px);
 }
+.office-grid{
+    display:grid !important;
+    grid-template-columns:repeat(4,1fr) !important;
+    gap:25px;
+}
 
+.office-card{
+    background:#fff;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+.office-card:hover{
+    background:#003366;
+    color:white;
+    transform:translateY(-10px);
+}
+
+.office-card img{
+    margin-bottom:15px;
+}
+
+.office-card h3{
+    margin:15px 0 10px;
+}
 /*================ SALARY =================*/
 
 .salary{
@@ -787,32 +813,32 @@ Accenture Products & Services
 <div class="service-grid">
 
 <div class="service-card">
-<i class="fas fa-laptop-code"></i>
+<img src="icon/app-development.png" alt="app" width="50">
 <h3>Software Development</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-cloud"></i>
+<img src="icon/cloud-computing.png" alt="cloud" width="50">
 <h3>Cloud Computing</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-brain"></i>
+<img src="icon/artificial-intelligence.png" alt="ai" width="50">
 <h3>Artificial Intelligence</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-shield-alt"></i>
+<img src="icon/locked.png" alt="cyber" width="50">
 <h3>Cyber Security</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-chart-line"></i>
+<img src="icon/analysis.png" alt="data" width="50">
 <h3>Data Analytics</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-users"></i>
+<img src="icon/team.png" alt="team" width="50">
 <h3>IT Consulting</h3>
 </div>
 
@@ -822,25 +848,64 @@ Accenture Products & Services
 
 <!--================ GLOBAL OFFICES =================-->
 
-<section class="branches">
+<section>
 
-<h2 class="section-title">Global Offices</h2>
+    <h2 class="section-title">Global Offices</h2>
 
-<div class="branch-grid">
+    <div class="office-grid">
 
-<div>🇮🇳 India</div>
-<div>🇺🇸 United States</div>
-<div>🇬🇧 United Kingdom</div>
-<div>🇨🇦 Canada</div>
-<div>🇦🇺 Australia</div>
-<div>🇩🇪 Germany</div>
-<div>🇯🇵 Japan</div>
-<div>🇸🇬 Singapore</div>
+        <div class="office-card">
+            <img src="icon/flag.png" alt="India" width="50">
+            <h3>India</h3>
+            <p>Hyderabad, Bengaluru, Chennai, Pune, Mumbai</p>
+        </div>
 
-</div>
+        <div class="office-card">
+            <img src="icon/united-states.png" alt="United States" width="50">
+            <h3>United States</h3>
+            <p>Seattle (Headquarters), New York, California</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/united-kingdom.png" alt="United Kingdom" width="50">
+            <h3>United Kingdom</h3>
+            <p>London</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/canada.png" alt="Canada" width="50">
+            <h3>Canada</h3>
+            <p>Toronto, Vancouver</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/australia.png" alt="Australia" width="50">
+            <h3>Australia</h3>
+            <p>Sydney, Melbourne</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/Germany.png" alt="Germany" width="50">
+            <h3>Germany</h3>
+            <p>Berlin, Munich</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/japan.png" alt="Japan" width="50">
+            <h3>Japan</h3>
+            <p>Tokyo</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/singapore.png" alt="Singapore" width="50">
+            <h3>Singapore</h3>
+            <p>Singapore</p>
+        </div>
+
+    </div>
 
 </section>
-
+<!--===========
 <!--================ SALARY =================-->
 
 <section class="salary">
@@ -860,49 +925,49 @@ Job Profile Wise Salary
 <tr>
 <td>Software Engineer</td>
 <td>0-2 Years</td>
-<td>₹4 - ₹8 LPA</td>
+<td>?4 - ?8 LPA</td>
 </tr>
 
 <tr>
 <td>Web Developer</td>
 <td>0-2 Years</td>
-<td>₹4 - ₹7 LPA</td>
+<td>?4 - ?7 LPA</td>
 </tr>
 
 <tr>
 <td>Java Developer</td>
 <td>1-3 Years</td>
-<td>₹5 - ₹10 LPA</td>
+<td>?5 - ?10 LPA</td>
 </tr>
 
 <tr>
 <td>Python Developer</td>
 <td>1-3 Years</td>
-<td>₹5 - ₹10 LPA</td>
+<td>?5 - ?10 LPA</td>
 </tr>
 
 <tr>
 <td>Data Analyst</td>
 <td>1-3 Years</td>
-<td>₹5 - ₹9 LPA</td>
+<td>?5 - ?9 LPA</td>
 </tr>
 
 <tr>
 <td>Cloud Engineer</td>
 <td>2-5 Years</td>
-<td>₹8 - ₹16 LPA</td>
+<td>?8 - ?16 LPA</td>
 </tr>
 
 <tr>
 <td>AI / ML Engineer</td>
 <td>2-5 Years</td>
-<td>₹10 - ₹18 LPA</td>
+<td>?10 - ?18 LPA</td>
 </tr>
 
 <tr>
 <td>Cyber Security Engineer</td>
 <td>2-5 Years</td>
-<td>₹8 - ₹16 LPA</td>
+<td>?8 - ?16 LPA</td>
 </tr>
 
 </table>
@@ -941,7 +1006,7 @@ View Interview Questions
 <div style="text-align:center;margin:60px 0;">
 
 <a href="company.php" class="hero-btn">
-← Back to Companies
+? Back to Companies
 </a>
 
 </div>
@@ -987,7 +1052,7 @@ Your Journey to a Successful Career Starts Here.
 </div>
 
 <div class="copy">
-Copyright © 2026 NEXT STEP | All Rights Reserved.
+Copyright � 2026 NEXT STEP | All Rights Reserved.
 </div>
 
 </footer>

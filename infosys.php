@@ -297,42 +297,70 @@ margin-bottom:12px;
 /*================ SERVICES =================*/
 
 .services{
-width:90%;
-max-width:1200px;
-margin:80px auto;
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
 }
 
 .service-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:25px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
 }
 
 .service-card{
-background:white;
-padding:35px;
-text-align:center;
-border-radius:20px;
-box-shadow:0 8px 20px rgba(0,0,0,.1);
-transition:.3s;
+    background:white;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.3s;
 }
 
 .service-card:hover{
-background:#003366;
-color:white;
-transform:translateY(-10px);
+    background:#003366;
+    color:white;
+    transform:translateY(-10px);
 }
 
 .service-card i{
-font-size:45px;
-color:#007cc3;
-margin-bottom:18px;
+    font-size:45px;
+    color:#007cc3;
+    margin-bottom:18px;
 }
 
 .service-card:hover i{
-color:white;
+    color:white;
+}
+/*================ GLOBAL OFFICES =================*/
+
+.office-grid{
+    display:grid !important;
+    grid-template-columns:repeat(4,1fr) !important;
+    gap:25px;
 }
 
+.office-card{
+    background:#fff;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+.office-card:hover{
+    background:#003366;
+    color:white;
+    transform:translateY(-10px);
+}
+
+.office-card img{
+    margin-bottom:15px;
+}
+
+.office-card h3{
+    margin:15px 0 10px;
+}
 /*================ BRANCHES =================*/
 
 .branches{
@@ -364,6 +392,11 @@ color:white;
 transform:translateY(-8px);
 }
 
+.office-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
 /*================ SALARY =================*/
 
 .salary{
@@ -790,57 +823,97 @@ Infosys Products & Services
 <div class="service-grid">
 
 <div class="service-card">
-<i class="fas fa-laptop-code"></i>
+<img src="icon/app-development.png" alt="app" width="50">
 <h3>Software Development</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-cloud"></i>
+<img src="icon/cloud-computing.png" alt="cloud" width="50">
 <h3>Cloud Computing</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-brain"></i>
+<img src="icon/artificial-intelligence.png" alt="ai" width="50">
 <h3>Artificial Intelligence</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-shield-alt"></i>
+<img src="icon/locked.png" alt="cyber" width="50">
 <h3>Cyber Security</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-chart-line"></i>
+<img src="icon/analysis.png" alt="analysis" width="50">
 <h3>Data Analytics</h3>
 </div>
 
 <div class="service-card">
-<i class="fas fa-users"></i>
+<img src="icon/team.png" alt="team" width="50">
 <h3>IT Consulting</h3>
 </div>
 
 </div>
 
+
 </section>
 
 <!--================ GLOBAL OFFICES =================-->
 
-<section class="branches">
+<section>
 
-<h2 class="section-title">Global Offices</h2>
+    <h2 class="section-title">Global Offices</h2>
 
-<div class="branch-grid">
+    <div class="office-grid">
 
-<div>🇮🇳 India</div>
-<div>🇺🇸 United States</div>
-<div>🇬🇧 United Kingdom</div>
-<div>🇨🇦 Canada</div>
-<div>🇦🇺 Australia</div>
-<div>🇩🇪 Germany</div>
-<div>🇯🇵 Japan</div>
-<div>🇸🇬 Singapore</div>
+        <div class="office-card">
+            <img src="icon/flag.png" alt="India" width="50">
+            <h3>India</h3>
+            <p>Hyderabad, Bengaluru, Chennai, Pune, Mumbai</p>
+        </div>
 
-</div>
+        <div class="office-card">
+            <img src="icon/united-states.png" alt="United States" width="50">
+            <h3>United States</h3>
+            <p>Seattle (Headquarters), New York, California</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/united-kingdom.png" alt="United Kingdom" width="50">
+            <h3>United Kingdom</h3>
+            <p>London</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/canada.png" alt="Canada" width="50">
+            <h3>Canada</h3>
+            <p>Toronto, Vancouver</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/australia.png" alt="Australia" width="50">
+            <h3>Australia</h3>
+            <p>Sydney, Melbourne</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/Germany.png" alt="Germany" width="50">
+            <h3>Germany</h3>
+            <p>Berlin, Munich</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/japan.png" alt="Japan" width="50">
+            <h3>Japan</h3>
+            <p>Tokyo</p>
+        </div>
+
+        <div class="office-card">
+            <img src="icon/singapore.png" alt="Singapore" width="50">
+            <h3>Singapore</h3>
+            <p>Singapore</p>
+        </div>
+
+    </div>
 
 </section>
 

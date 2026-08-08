@@ -918,7 +918,7 @@ Google Products & Services
 
 <div class="service-card">
 
-<i class="fab fa-google"></i>
+<img src="icon/google.png" alt="comapny" width="50">
 
 <h3>Google Search</h3>
 
@@ -926,7 +926,7 @@ Google Products & Services
 
 <div class="service-card">
 
-<i class="fab fa-youtube"></i>
+<img src="icon/youtube.png" alt="comapny" width="50">
 
 <h3>YouTube</h3>
 
@@ -934,7 +934,7 @@ Google Products & Services
 
 <div class="service-card">
 
-<i class="fab fa-android"></i>
+<img src="icon/android.png" alt="comapny" width="50">
 
 <h3>Android</h3>
 
@@ -942,15 +942,14 @@ Google Products & Services
 
 <div class="service-card">
 
-<i class="fas fa-cloud"></i>
-
+<img src="icon/cloud-computing.png" alt="comapny" width="50">
 <h3>Google Cloud</h3>
 
 </div>
 
 <div class="service-card">
 
-<i class="fas fa-map-marker-alt"></i>
+<img src="icon/google-maps.png" alt="comapny" width="50">
 
 <h3>Google Maps</h3>
 
@@ -958,7 +957,7 @@ Google Products & Services
 
 <div class="service-card">
 
-<i class="fas fa-robot"></i>
+<img src="icon/artificial-intelligence.png" alt="comapny" width="50">
 
 <h3>Artificial Intelligence</h3>
 
@@ -974,14 +973,14 @@ Google Products & Services
 
 <div class="branch-grid">
 
-<div>🇺🇸 United States</div>
-<div>🇮🇳 India</div>
-<div>🇬🇧 United Kingdom</div>
-<div>🇨🇦 Canada</div>
-<div>🇦🇺 Australia</div>
-<div>🇸🇬 Singapore</div>
-<div>🇯🇵 Japan</div>
-<div>🇩🇪 Germany</div>
+<div><img src="icon/united-states.png" alt="comapny" width="50"> United States</div>
+<div><img src="icon/flag.png" alt="comapny" width="50"> India</div>
+<div><img src="icon/united-kingdom.png" alt="comapny" width="50"> United Kingdom</div>
+<div><img src="icon/canada.png" alt="comapny" width="50"> Canada</div>
+<div><img src="icon/australia.png" alt="comapny" width="50"> Australia</div>
+<div><img src="icon/singapore.png" alt="comapny" width="50">Singapore</div>
+<div><img src="icon/japan.png" alt="comapny" width="50">Japan</div>
+<div><img src="icon/Germany.png" alt="company" width="50">Germay</div>
 
 </div>
 

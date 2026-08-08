@@ -1,204 +1,865 @@
 <?php
-include "connection.php";
 
-if(isset($_POST['submit']))
+include("connection.php");
+
+$success = "";
+$error = "";
+
+$name = "";
+$email = "";
+$message = "";
+
+
+/* ==========================================
+   SEND MESSAGE
+========================================== */
+
+if (isset($_POST['send_message']))
 {
-$name=$_POST['name'];
-$email=$_POST['email'];
-$subject=$_POST['subject'];
-$message=$_POST['message'];
+    $name = trim($_POST['name']);
+    $email = trim($_POST['email']);
+    $message = trim($_POST['message']);
 
-$sql="INSERT INTO feedback(name,email,subject,message)
-VALUES('$name','$email','$subject','$message')";
 
-if(mysqli_query($conn,$sql))
-{
-echo "<script>alert('Message Sent Successfully');</script>";
+    /* CHECK EMPTY FIELDS */
+
+    if ($name == "" || $email == "" || $message == "")
+    {
+        $error = "Please fill all fields.";
+    }
+
+
+    /* CHECK EMAIL */
+
+    elseif (!filter_var($email, FILTER_VALIDATE_EMAIL))
+    {
+        $error = "Please enter a valid email address.";
+    }
+
+
+    /* INSERT INTO DATABASE */
+
+    else
+    {
+        $sql = "INSERT INTO contact_messages
+                (name, email, message)
+                VALUES (?, ?, ?)";
+
+        $stmt = mysqli_prepare($conn, $sql);
+
+
+        if ($stmt)
+        {
+            mysqli_stmt_bind_param(
+                $stmt,
+                "sss",
+                $name,
+                $email,
+                $message
+            );
+
+
+            if (mysqli_stmt_execute($stmt))
+            {
+                $success = "Your message has been sent successfully!";
+
+                $name = "";
+                $email = "";
+                $message = "";
+            }
+            else
+            {
+                $error = "Database Error: " . mysqli_stmt_error($stmt);
+            }
+
+
+            mysqli_stmt_close($stmt);
+        }
+        else
+        {
+            $error = "SQL Error: " . mysqli_error($conn);
+        }
+    }
 }
-}
+
 ?>
 
+
 <!DOCTYPE html>
-<html>
+
+<html lang="en">
 
 <head>
 
-<title>Contact Us</title>
+<meta charset="UTF-8">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us - Next Step</title>
+
 
 <style>
 
+/* ==========================================
+   RESET
+========================================== */
+
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
+
+
+/* ==========================================
+   BODY
+========================================== */
 
 body{
-background:#eef5ff;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f8ff;
+    color:#0f172a;
 }
+
+
+/* ==========================================
+   HEADER
+========================================== */
 
 header{
-background:#0B3D91;
-color:white;
-padding:20px;
-text-align:center;
+    width:100%;
+    background:#0f172a;
+
+    padding:18px 7%;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
 }
 
-.container{
-width:90%;
-margin:50px auto;
-display:flex;
-justify-content:space-between;
-gap:40px;
+
+/* LOGO */
+
+.logo{
+    text-decoration:none;
+    color:white;
+
+    font-size:28px;
+    font-weight:800;
 }
 
-.left{
-width:45%;
-background:white;
-padding:30px;
-border-radius:15px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
+.logo span{
+    color:#2563eb;
 }
 
-.right{
-width:55%;
-background:white;
-padding:30px;
-border-radius:15px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+/* NAVIGATION */
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:25px;
 }
 
-h2{
-color:#0B3D91;
-margin-bottom:20px;
+nav a{
+    text-decoration:none;
+    color:white;
+
+    font-size:15px;
+    font-weight:600;
+
+    transition:0.3s;
 }
 
-input,textarea{
-width:100%;
-padding:12px;
-margin-bottom:15px;
-border:1px solid #ccc;
-border-radius:8px;
-font-size:16px;
+nav a:hover{
+    color:#60a5fa;
 }
 
-textarea{
-height:120px;
-resize:none;
+
+/* ==========================================
+   PAGE TITLE
+========================================== */
+
+.page-title{
+    text-align:center;
+
+    padding:55px 20px 35px;
 }
 
-button{
-background:#0B3D91;
-color:white;
-padding:12px 30px;
-border:none;
-border-radius:8px;
-cursor:pointer;
-font-size:16px;
+.page-title h1{
+    font-size:46px;
+    font-weight:800;
+
+    color:#0f172a;
 }
 
-button:hover{
-background:#1257d6;
+.page-title p{
+    margin-top:10px;
+
+    font-size:17px;
+
+    color:#64748b;
 }
 
-.info{
-margin:20px 0;
-font-size:17px;
+
+/* ==========================================
+   CONTACT SECTION
+========================================== */
+
+.contact-section{
+
+    width:90%;
+    max-width:1100px;
+
+    margin:0 auto 70px;
+
+    display:grid;
+
+    grid-template-columns:0.8fr 1.2fr;
+
+    gap:30px;
 }
 
-.info i{
-color:#0B3D91;
-margin-right:10px;
+
+/* ==========================================
+   CONTACT INFORMATION
+========================================== */
+
+.contact-info{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    box-shadow:0 15px 40px rgba(15,23,42,0.08);
 }
 
-.social a{
-font-size:28px;
-margin-right:20px;
-color:#0B3D91;
-text-decoration:none;
+.contact-info h2{
+
+    font-size:30px;
+
+    margin-bottom:15px;
 }
 
-iframe{
-width:100%;
-height:250px;
-border:none;
-border-radius:10px;
-margin-top:20px;
+.contact-info > p{
+
+    color:#64748b;
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+}
+
+
+/* INFO BOX */
+
+.info-box{
+
+    margin-bottom:25px;
+}
+
+.info-box h3{
+
+    font-size:17px;
+
+    margin-bottom:7px;
+}
+
+.info-box p{
+
+    color:#64748b;
+
+    line-height:1.6;
+}
+
+
+/* ==========================================
+   CONTACT FORM
+========================================== */
+
+.contact-form{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    box-shadow:0 15px 40px rgba(15,23,42,0.08);
+}
+
+.contact-form h2{
+
+    font-size:30px;
+
+    margin-bottom:25px;
+}
+
+
+/* ==========================================
+   SUCCESS MESSAGE
+========================================== */
+
+.success{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+    border:1px solid #bbf7d0;
+
+    padding:14px 18px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+}
+
+
+/* ==========================================
+   ERROR MESSAGE
+========================================== */
+
+.error{
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+    border:1px solid #fecaca;
+
+    padding:14px 18px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+}
+
+
+/* ==========================================
+   INPUT BOX
+========================================== */
+
+.input-box{
+
+    width:100%;
+
+    margin-bottom:20px;
+}
+
+
+/* INPUT */
+
+.input-box input{
+
+    width:100%;
+
+    height:60px;
+
+    padding:0 18px;
+
+    border:1px solid #d7e0ec;
+
+    border-radius:14px;
+
+    outline:none;
+
+    font-size:16px;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    transition:0.3s;
+}
+
+
+/* TEXTAREA */
+
+.input-box textarea{
+
+    width:100%;
+
+    height:160px;
+
+    padding:18px;
+
+    border:1px solid #d7e0ec;
+
+    border-radius:14px;
+
+    outline:none;
+
+    resize:none;
+
+    font-size:16px;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    transition:0.3s;
+}
+
+
+/* FOCUS */
+
+.input-box input:focus,
+.input-box textarea:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,0.10);
+}
+
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.submit-area{
+
+    text-align:center;
+
+    margin-top:10px;
+}
+
+
+button[type="submit"]{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:16px 45px;
+
+    border-radius:40px;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    min-width:200px;
+
+    transition:0.3s;
+}
+
+
+button[type="submit"]:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(37,99,235,0.25);
+}
+
+
+button[type="submit"]:active{
+
+    transform:translateY(0);
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+
+    background:#0f172a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px 20px;
+}
+
+footer p{
+
+    color:#cbd5e1;
+
+    font-size:14px;
+}
+
+footer span{
+
+    color:#60a5fa;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media screen and (max-width:992px){
+
+    header{
+
+        padding:18px 4%;
+    }
+
+    nav{
+
+        gap:14px;
+    }
+
+    nav a{
+
+        font-size:13px;
+    }
+
+
+    .contact-section{
+
+        grid-template-columns:1fr;
+
+        width:90%;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media screen and (max-width:576px){
+
+    header{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        padding:18px 15px;
+    }
+
+
+    nav{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:10px;
+    }
+
+
+    nav a{
+
+        font-size:12px;
+    }
+
+
+    .page-title{
+
+        padding:40px 15px 25px;
+    }
+
+
+    .page-title h1{
+
+        font-size:36px;
+    }
+
+
+    .page-title p{
+
+        font-size:15px;
+    }
+
+
+    .contact-section{
+
+        width:92%;
+
+        gap:20px;
+    }
+
+
+    .contact-info{
+
+        padding:28px 22px;
+    }
+
+
+    .contact-form{
+
+        padding:28px 20px;
+    }
+
+
+    .contact-info h2,
+    .contact-form h2{
+
+        font-size:25px;
+    }
+
+
+    button[type="submit"]{
+
+        width:100%;
+    }
+
 }
 
 </style>
 
 </head>
 
+
 <body>
+
+
+<!-- ==========================================
+     HEADER
+========================================== -->
 
 <header>
 
-<h1>Contact Us</h1>
+    <a href="index.php" class="logo">
+        NEXT <span>STEP</span>
+    </a>
+
+
+    <nav>
+
+        <a href="index.php">Home</a>
+
+        <a href="career.php">Career</a>
+
+        <a href="company.php">Company</a>
+
+        <a href="Interview.php">Interview</a>
+
+        <a href="feedback.php">Feedback</a>
+
+    </nav>
 
 </header>
 
-<div class="container">
 
-<div class="left">
 
-<h2>Send Message</h2>
+<!-- ==========================================
+     PAGE TITLE
+========================================== -->
 
-<form method="post">
+<section class="page-title">
 
-<input type="text" name="name" placeholder="Full Name" required>
+    <h1>Contact Us</h1>
 
-<input type="email" name="email" placeholder="Email" required>
+    <p>
+        Have questions? We're here to help you take your next step.
+    </p>
 
-<input type="text" name="subject" placeholder="Subject" required>
+</section>
 
-<textarea name="message" placeholder="Message"></textarea>
 
-<button type="submit" name="submit">Send Message</button>
 
-</form>
+<!-- ==========================================
+     CONTACT SECTION
+========================================== -->
 
-</div>
+<section class="contact-section">
 
-<div class="right">
 
-<h2>Contact Information</h2>
+    <!-- LEFT SIDE -->
 
-<div class="info">
-<i class="fa-solid fa-location-dot"></i>
-Kolhapur, Maharashtra
-</div>
+    <div class="contact-info">
 
-<div class="info">
-<i class="fa-solid fa-phone"></i>
-+91 9876543210
-</div>
+        <h2>Get In Touch</h2>
 
-<div class="info">
-<i class="fa-solid fa-envelope"></i>
-nextstep@gmail.com
-</div>
+        <p>
+            Feel free to contact us for career guidance,
+            placement preparation and other queries.
+        </p>
 
-<div class="social">
 
-<a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <div class="info-box">
 
-<a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <h3>Address</h3>
 
-<a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <p>
+                Maharashtra, India
+            </p>
 
-<a href="#"><i class="fa-brands fa-github"></i></a>
+        </div>
 
-</div>
 
-<iframe src="https://maps.google.com/maps?q=Kolhapur&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+        <div class="info-box">
 
-</div>
+            <h3>Email</h3>
 
-</div>
+            <p>
+                nextstep@gmail.com
+            </p>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <h3>Phone</h3>
+
+            <p>
+                +91 7499794215
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- RIGHT SIDE FORM -->
+
+    <div class="contact-form">
+
+        <h2>Send Us a Message</h2>
+
+
+        <!-- SUCCESS -->
+
+        <?php
+
+        if ($success != "")
+        {
+
+        ?>
+
+            <div class="success">
+
+                <?php echo htmlspecialchars($success); ?>
+
+            </div>
+
+        <?php
+
+        }
+
+        ?>
+
+
+        <!-- ERROR -->
+
+        <?php
+
+        if ($error != "")
+        {
+
+        ?>
+
+            <div class="error">
+
+                <?php echo htmlspecialchars($error); ?>
+
+            </div>
+
+        <?php
+
+        }
+
+        ?>
+
+
+        <!-- FORM -->
+
+        <form method="POST" action="">
+
+
+            <!-- NAME -->
+
+            <div class="input-box">
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    value="<?php echo htmlspecialchars($name); ?>"
+                    required
+                >
+
+            </div>
+
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    value="<?php echo htmlspecialchars($email); ?>"
+                    required
+                >
+
+            </div>
+
+
+            <!-- MESSAGE -->
+
+            <div class="input-box">
+
+                <textarea
+                    name="message"
+                    placeholder="Message"
+                    required
+                ><?php echo htmlspecialchars($message); ?></textarea>
+
+            </div>
+
+
+            <!-- BUTTON -->
+
+            <div class="submit-area">
+
+                <button
+                    type="submit"
+                    name="send_message"
+                >
+                    Send Message
+                </button>
+
+            </div>
+
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer>
+
+    <p>
+        © 2026 <span>Next Step</span>.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
 
 </body>
+
 </html>

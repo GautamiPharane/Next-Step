@@ -21,26 +21,45 @@ font-family:Arial,sans-serif;
 }
 
 body{
-background:#F8FAFC;
+background:#eef4ff;
+padding-top:90px;
 }
+
 header{
+position:fixed;
+top:0;
+left:0;
 width:100%;
-height:85px;
-background:#0F172A;
+height:90px;
+background:#000;
 display:flex;
 justify-content:space-between;
 align-items:center;
 padding:0 70px;
+box-shadow:0 5px 20px rgba(0,0,0,.4);
+z-index:9999;
 }
 
 .logo{
-font-size:32px;
-font-weight:bold;
-color:#fff;
+display:flex;
+align-items:center;
 }
 
-.logo span{
-color:#2563EB;
+.logo img{
+width:75px;
+height:75px;
+border-radius:50%;
+margin-right:15px;
+}
+
+.logo h2{
+color:#fff;
+font-size:32px;
+}
+
+.logo p{
+color:#d1d5db;
+font-size:14px;
 }
 
 nav ul{
@@ -49,25 +68,29 @@ list-style:none;
 }
 
 nav ul li{
-margin-left:30px;
+margin-left:35px;
 }
 
 nav ul li a{
 text-decoration:none;
 color:#fff;
 font-size:17px;
+font-weight:bold;
+transition:.3s;
+padding-bottom:5px;
 }
 
 nav ul li a:hover{
-color:#60A5FA;
+color:#3b82f6;
+border-bottom:2px solid #3b82f6;
 }
 
 .login{
 background:#2563EB;
-padding:12px 30px;
+padding:12px 28px;
 border-radius:8px;
-text-decoration:none;
 color:#fff;
+text-decoration:none;
 }
 
 .hero{
@@ -128,20 +151,24 @@ object-fit:contain;
 
 <body>
 
+
 <header>
+
 <div class="logo">
-    <img src="image/logo.jpeg" alt="Logo" style="height:45px; vertical-align:middle;">
-    <span>Next</span>Step
-</div>
+
+<img src="image/logo.jpeg" alt="Logo">
+
+<div>
 
 <h2>NEXT STEP</h2>
 
+<p>Your Journey to a Successful Career</p>
 
 </div>
 
 </div>
 
-<nav style="text-decoration:none;">
+<nav>
 
 <ul>
 
@@ -162,7 +189,6 @@ object-fit:contain;
 </nav>
 
 </header>
-
 <section class="hero">
 
 <div class="left">
@@ -180,15 +206,13 @@ exam pattern, syllabus and preparation roadmap.
 
 </p>
 
-<a href="#" class="btn">
-Explore Jobs
-</a>
+
 
 </div>
 
 <div class="right">
 
-<img src="image/Government Jobs.jpg" alt="Government Jobs">
+<img src="image/Government Jobs.jpg" alt="Government Jobs"  style="width:100%; border-radius:25px; padding:8px; background:#fff; box-shadow:0 15px 40px rgba(0,0,0,0.15);">
 
 </div>
 
@@ -277,13 +301,7 @@ color:#0F172A;
 color:#64748B;
 line-height:26px;
 }
-footer{
-background:#0F172A;
-color:#fff;
-text-align:center;
-padding:30px;
-margin-top:80px;
-}
+
 </style>
 
 <section class="about">
@@ -311,7 +329,7 @@ qualification and career goals.
 
 <div class="about-image">
 
-<img src="image/government.png" alt="Government Jobs">
+<img src="image/government.png" alt="Government Jobs"    style="width:100%; border-radius:25px; padding:8px; background:#fff; box-shadow:0 15px 40px rgba(0,0,0,0.15);">
 
 </div>
 
@@ -324,49 +342,49 @@ qualification and career goals.
 <div class="job-grid">
 
 <div class="job-card">
-<i class="fa-solid fa-landmark"></i>
+<img src="icon/college.png" width="50">
 <h3>UPSC</h3>
 <p>IAS, IPS, IFS and other prestigious Civil Services careers.</p>
 </div>
 
 <div class="job-card">
-<i class="fa-solid fa-building-columns"></i>
+<img src="icon/clg.png" width="50">
 <h3>MPSC</h3>
 <p>Maharashtra State Government services through MPSC examinations.</p>
 </div>
 
 <div class="job-card">
-<i class="fa-solid fa-building"></i>
+<img src="icon/office building.png" width="50">
 <h3>SSC</h3>
 <p>SSC CGL, CHSL, MTS, GD and other central government jobs.</p>
 </div>
 
 <div class="job-card">
-<i class="fa-solid fa-building-columns"></i>
+<img src="icon/clg.png" width="50">
 <h3>Banking</h3>
 <p>IBPS, SBI, RBI and other public sector bank recruitment.</p>
 </div>
 
 <div class="job-card">
-<i class="fa-solid fa-train"></i>
+<img src="icon/railway station.png" width="50">
 <h3>Railways</h3>
 <p>RRB NTPC, Group D, JE and other Indian Railways jobs.</p>
 </div>
 
 <div class="job-card">
-<i class="fa-solid fa-shield-halved"></i>
+<img src="icon/shield.png" width="50">
 <h3>Defence</h3>
 <p>Indian Army, Navy, Air Force and Coast Guard opportunities.</p>
 </div>
 
 <div class="job-card">
-<i class="fa-solid fa-user-shield"></i>
+<img src="icon/policeman.png" width="50">
 <h3>Police</h3>
 <p>State Police, CAPF and other law enforcement recruitment.</p>
 </div>
 
 <div class="job-card">
-<i class="fa-solid fa-envelope"></i>
+<img src="icon/email.png" width="50">
 <h3>Post Office</h3>
 <p>India Post GDS, Postal Assistant and Mail Guard recruitment.</p>
 </div>
@@ -453,25 +471,25 @@ margin:80px auto;
 <div class="eligibility-grid">
 
 <div class="eligibility-card">
-<i class="fa-solid fa-user-graduate"></i>
+<img src="icon/graduating-student.png" width="50">
 <h3>10th Pass</h3>
 <p>Eligible for Group D, GDS, Police Constable and other entry-level posts.</p>
 </div>
 
 <div class="eligibility-card">
-<i class="fa-solid fa-school"></i>
+<img src="icon/skyscrapers.png" width="50">
 <h3>12th Pass</h3>
 <p>Apply for SSC CHSL, Banking Clerk, Defence and Railway jobs.</p>
 </div>
 
 <div class="eligibility-card">
-<i class="fa-solid fa-graduation-cap"></i>
+<img src="icon/graduation.png" width="50">
 <h3>Graduate</h3>
 <p>Eligible for UPSC, MPSC, SSC CGL, Banking PO and many more.</p>
 </div>
 
 <div class="eligibility-card">
-<i class="fa-solid fa-certificate"></i>
+<img src="icon/limited.png" width="50">
 <h3>Age Limit</h3>
 <p>Most exams require candidates between 18 and 32 years (varies by category).</p>
 </div>
@@ -487,25 +505,25 @@ margin:80px auto;
 <div class="salary-grid">
 
 <div class="salary-card">
-<i class="fa-solid fa-indian-rupee-sign"></i>
+<img src="icon/rupees.png" width="50">
 <h3>Entry Level</h3>
 <p>₹25,000 – ₹40,000 per month</p>
 </div>
 
 <div class="salary-card">
-<i class="fa-solid fa-wallet"></i>
+<img src="icon/office.png" width="50">
 <h3>Officer Level</h3>
 <p>₹50,000 – ₹80,000 per month</p>
 </div>
 
 <div class="salary-card">
-<i class="fa-solid fa-coins"></i>
+<img src="icon/senior database.png" width="50">
 <h3>Senior Officer</h3>
 <p>₹80,000 – ₹1,50,000+ per month</p>
 </div>
 
 <div class="salary-card">
-<i class="fa-solid fa-award"></i>
+<img src="icon/authenticity.png" width="50">
 <h3>Benefits</h3>
 <p>DA, HRA, Medical, Pension and Job Security.</p>
 </div>
@@ -521,19 +539,19 @@ margin:80px auto;
 <div class="exam-grid">
 
 <div class="exam-card">
-<i class="fa-solid fa-landmark"></i>
+<img src="icon/college.png" width="50">
 <h3>UPSC CSE</h3>
 <p>IAS, IPS, IFS and Central Civil Services.</p>
 </div>
 
 <div class="exam-card">
-<i class="fa-solid fa-building-columns"></i>
+<img src="icon/clg.png" width="50">
 <h3>MPSC</h3>
 <p>State Civil Services and Maharashtra Government posts.</p>
 </div>
 
 <div class="exam-card">
-<i class="fa-solid fa-building"></i>
+<img src="icon/university.png" width="50">
 <h3>SSC CGL</h3>
 <p>Central Government ministries and departments.</p>
 </div>
@@ -545,25 +563,25 @@ margin:80px auto;
 </div>
 
 <div class="exam-card">
-<i class="fa-solid fa-train"></i>
+<img src="icon/railway station.png" width="50">
 <h3>RRB</h3>
 <p>Railway NTPC, JE and Group D recruitment.</p>
 </div>
 
 <div class="exam-card">
-<i class="fa-solid fa-shield-halved"></i>
+<img src="icon/shield.png" width="50">
 <h3>NDA / CDS</h3>
 <p>Indian Army, Navy and Air Force officer entry.</p>
 </div>
 
 <div class="exam-card">
-<i class="fa-solid fa-user-shield"></i>
+<img src="icon/policeman.png" width="50">
 <h3>Police</h3>
 <p>State Police and CAPF recruitment examinations.</p>
 </div>
 
 <div class="exam-card">
-<i class="fa-solid fa-envelope"></i>
+<img src="icon/email.png" width="50">
 <h3>India Post</h3>
 <p>GDS, Postal Assistant and Mail Guard recruitment.</p>
 </div>
@@ -683,12 +701,184 @@ padding:35px;
 text-align:center;
 }
 
-footer p{
-font-size:16px;
+
+/*==============================
+        HEADER
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    padding-top:90px;
+}
+
+/* Header */
+
+
+
+/* Logo */
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    margin-right:15px;
+    object-fit:cover;
+    border:2px solid #3b82f6;
+}
+
+.logo h2{
+    color:#fff;
+    font-size:30px;
+    margin-bottom:5px;
+}
+
+.logo p{
+    color:#d1d5db;
+    font-size:14px;
+}
+
+/* Navigation */
+
+
+
+/*==============================
+        FOOTER
+==============================*/
+footer{
+background:linear-gradient(135deg,#131C2F,#1E3A8A,#0F172A);
+color:#fff;
+padding:60px 8% 25px;
+margin-top:60px;
+}
+
+.footer-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.footer-container h2,
+.footer-container h3{
+margin-bottom:20px;
+}
+
+.footer-container p{
+color:#d1d5db;
+line-height:28px;
+}
+
+.footer-container a{
+display:block;
+text-decoration:none;
+color:#d1d5db;
+margin-bottom:10px;
+transition:.3s;
+}
+
+.footer-container a:hover{
+color:#60a5fa;
+padding-left:8px;
+}
+
+footer hr{
+margin:30px 0 20px;
+border:1px solid rgba(255,255,255,.15);
+}
+
+.copy{
+text-align:center;
+color:#cbd5e1;
+font-size:15px;
+}
+/*==============================
+        RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    header{
+        padding:0 25px;
+    }
+
+    nav ul li{
+        margin-left:18px;
+    }
+
+    .logo h2{
+        font-size:25px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    header{
+        position:relative;
+        height:auto;
+        flex-direction:column;
+        padding:20px;
+    }
+
+    body{
+        padding-top:0;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:20px;
+    }
+
+    nav ul li{
+        margin:10px;
+    }
+
+    .footer-container{
+        text-align:center;
+    }
 }
 
 </style>
+<header>
 
+    <div class="logo">
+
+        <img src="image/logo.jpeg" alt="NEXT STEP Logo">
+
+        <div>
+            <h2>NEXT STEP</h2>
+            <p>Your Journey to a Successful Career</p>
+        </div>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.php" class="active">Home</a></li>
+            <li><a href="career.php">Career</a></li>
+            <li><a href="company.php">Company</a></li>
+            <li><a href="resume-builder.php">Resume Builder</a></li>
+            <li><a href="interview.php">Interview Practice</a></li>
+            <li><a href="feedback.php">Feedback</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
 <section class="preparation">
 
 <h2>Preparation Tips</h2>
@@ -696,25 +886,25 @@ font-size:16px;
 <div class="preparation-grid">
 
 <div class="preparation-card">
-<i class="fa-solid fa-book-open"></i>
+<img src="icon/open book.png" width="50">
 <h3>Study Daily</h3>
 <p>Create a daily study schedule and revise important topics regularly.</p>
 </div>
 
 <div class="preparation-card">
-<i class="fa-solid fa-file-pen"></i>
+<img src="icon/test.png" width="50">
 <h3>Mock Tests</h3>
 <p>Practice previous year papers and take online mock tests frequently.</p>
 </div>
 
 <div class="preparation-card">
-<i class="fa-solid fa-newspaper"></i>
+<img src="icon/newspaper.png" width="50">
 <h3>Current Affairs</h3>
 <p>Read newspapers and stay updated with national and international events.</p>
 </div>
 
 <div class="preparation-card">
-<i class="fa-solid fa-clock"></i>
+<img src="icon/time.png" width="50">
 <h3>Time Management</h3>
 <p>Improve speed and accuracy by solving questions within a fixed time.</p>
 </div>
@@ -756,9 +946,52 @@ font-size:16px;
 
 <footer>
 
-<p>© 2026 NextStep | Government Jobs Portal | All Rights Reserved.</p>
+<div class="footer-container">
+
+<div>
+
+<h2>NEXT STEP</h2>
+
+<p>Your Journey to a Successful Career Starts Here.</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="index.php">Home</a>
+
+<a href="career.php">Career</a>
+
+<a href="company.php">Company</a>
+
+<a href="resume-builder.php">Resume Builder</a>
+
+<a href="interview.php">Interview Practice</a>
+
+<a href="feedback.php">Feedback</a>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>Email : nextstep@gmail.com</p>
+
+<p>Kolhapur, Maharashtra</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copy">
+Copyright © 2026 NEXT STEP | All Rights Reserved.
+</p>
 
 </footer>
-
 </body>
 </html>

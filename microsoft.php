@@ -945,7 +945,7 @@ Microsoft Products & Services
 <div class="service-grid">
 
 <div class="service-card">
-
+<img src="icon/windows.png" alt="windows" width="50">
 <h3> Windows</h3>
 
 <p>World's most popular operating system.</p>
@@ -953,7 +953,7 @@ Microsoft Products & Services
 </div>
 
 <div class="service-card">
-
+<img src="icon/azure.png" alt="azure" width="50">
 <h3> Azure</h3>
 
 <p>Cloud computing platform for businesses.</p>
@@ -961,7 +961,7 @@ Microsoft Products & Services
 </div>
 
 <div class="service-card">
-
+<img src="icon/word.png" alt="word" width="50">
 <h3> Microsoft 365</h3>
 
 <p>Word, Excel, PowerPoint and Outlook.</p>
@@ -969,7 +969,7 @@ Microsoft Products & Services
 </div>
 
 <div class="service-card">
-
+<img src="icon/artificial-intelligence.png" alt="Ai" width="50">
 <h3> Copilot AI</h3>
 
 <p>AI assistant for productivity and coding.</p>
@@ -977,15 +977,14 @@ Microsoft Products & Services
 </div>
 
 <div class="service-card">
-
+<img src="icon/game.png" alt="game" width="50">
 <h3> Xbox</h3>
-
 <p>Gaming consoles and entertainment services.</p>
 
 </div>
 
 <div class="service-card">
-
+<img src="icon/github.png" alt="github" width="50">
 <h3> GitHub</h3>
 
 <p>World's largest developer platform owned by Microsoft.</p>
@@ -1002,35 +1001,41 @@ Microsoft Products & Services
 
 <div class="service-grid">
 
-<div class="service-card">
-<h3>🇺🇸 United States</h3>
-<p>Redmond, Seattle, New York</p>
-</div>
+    <div class="service-card">
+        <img src="icon/united-states.png" alt="" width="50">
+        <h3>United States</h3>
+        <p>Redmond, Seattle, New York</p>
+    </div>
 
-<div class="service-card">
-<h3>🇮🇳 India</h3>
-<p>Hyderabad, Bengaluru, Noida</p>
-</div>
+    <div class="service-card">
+        <img src="icon/flag.png" alt="" width="50">
+        <h3>India</h3>
+        <p>Hyderabad, Bengaluru, Noida</p>
+    </div>
 
-<div class="service-card">
-<h3>🇬🇧 United Kingdom</h3>
-<p>London</p>
-</div>
+    <div class="service-card">
+        <img src="icon/united-kingdom.png" alt="" width="50">
+        <h3>United Kingdom</h3>
+        <p>London</p>
+    </div>
 
-<div class="service-card">
-<h3>🇨🇦 Canada</h3>
-<p>Toronto, Vancouver</p>
-</div>
+    <div class="service-card">
+        <img src="icon/canada.png" alt="" width="50">
+        <h3>Canada</h3>
+        <p>Toronto, Vancouver</p>
+    </div>
 
-<div class="service-card">
-<h3>🇦🇺 Australia</h3>
-<p>Sydney, Melbourne</p>
-</div>
+    <div class="service-card">
+        <img src="icon/australia.png" alt="" width="50">
+        <h3>Australia</h3>
+        <p>Sydney, Melbourne</p>
+    </div>
 
-<div class="service-card">
-<h3>🇯🇵 Japan</h3>
-<p>Tokyo</p>
-</div>
+    <div class="service-card">
+        <img src="icon/japan.png" alt="" width="50">
+        <h3>Japan</h3>
+        <p>Tokyo</p>
+    </div>
 
 </div>
 

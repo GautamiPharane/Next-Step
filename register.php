@@ -11,7 +11,7 @@ if(isset($_POST['register']))
     $password=$_POST['password'];
     $role=$_POST['role'];
 
-    if($password==$cpassword)
+    if($password==$password)
     {
         $sql="INSERT INTO user(name,username,email,password,role)
         VALUES('$name','$username','$email','$password','$role')";
@@ -60,11 +60,14 @@ font-family:'Poppins',sans-serif;
 body{
     margin:0;
     padding-top:90px;
-	min-height:100vh;
     font-family:'Poppins',sans-serif;
-    background:linear-gradient(135deg,#2563eb,#4f46e5,#06b6d4);
-    background-size:400% 400%;
-    min-height:100vh;
+   background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url("image/register.jpg");
+	background-size:cover;
+	background-position:center;
+	background-repeat:no-repeat;
+	bacground-attachment:fixed;
+	min-height:100vh;
+	
 }
 header{
 
@@ -171,7 +174,7 @@ color:#3b82f6;
     width:1000px;
     margin:60px auto;
     display:flex;
-    background:#fff;
+    background:(255,255,255,0.92);
     border-radius:20px;
     overflow:hidden;
     box-shadow:0 20px 40px rgba(0,0,0,.25);
@@ -234,34 +237,88 @@ margin-bottom:15px;
 text-align:center;
 }
 
-.input-box{
-position:relative;
-margin-bottom:18px;
+/* ================================
+   INPUT BOX
+================================ */
+
+.input-box {
+    position: relative;
+    width: 100%;
+    margin-bottom: 18px;
 }
 
-.input-box i{
-position:absolute;
-left:15px;
-top:50%;
-transform:translateY(-50%);
-color:#2563eb;
+
+/* ================================
+   LEFT ICONS
+   User / Username / Email / Lock
+================================ */
+
+.input-box > i:first-child {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #2563eb;
+    font-size: 17px;
+    z-index: 2;
 }
+
+
+/* ================================
+   INPUT & SELECT
+================================ */
 
 .input-box input,
-.input-box select{
-width:100%;
-padding:14px 15px 14px 45px;
-border:1px solid #ddd;
-border-radius:10px;
-font-size:15px;
-outline:none;
-transition:.3s;
+.input-box select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 50px 14px 45px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+    background: #fff;
 }
 
+
+/* ================================
+   INPUT FOCUS
+================================ */
+
 .input-box input:focus,
-.input-box select:focus{
-border-color:#2563eb;
-box-shadow:0 0 8px rgba(37,99,235,.3);
+.input-box select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 8px rgba(37, 99, 235, 0.3);
+}
+
+
+/* ================================
+   PASSWORD EYE ICON
+   RIGHT SIDE
+================================ */
+
+.input-box > .fa-eye,
+.input-box > .fa-eye-slash {
+    position: absolute;
+    left: auto;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+
+/* ================================
+   EYE HOVER
+================================ */
+
+.input-box > .fa-eye:hover,
+.input-box > .fa-eye-slash:hover {
+    color: #2563eb;
 }
 
 .btn{
@@ -322,15 +379,18 @@ max-width:100%;
         HEADER
 ==============================*/
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
-}
 
 body{
+        margin:0;
     padding-top:90px;
+    font-family:'Poppins',sans-serif;
+    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url("image/register.jpg");
+	background-size:cover;
+	background-position:center;
+	background-repeat:no-repeat;
+	bacground-attachment:fixed;
+	min-height:100vh;
+
 }
 
 /* Header */
@@ -430,7 +490,7 @@ background:#000;
 color:#fff;
 
 padding:70px 8% 30px;
-margin-top:60ox;
+margin-top:60px;
 
 
 }
@@ -650,34 +710,107 @@ required>
 <input
 type="email"
 name="email"
-placeholder="Email"
-required>
+pattern="[a-zA-Z0-9.%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+placeholder="Enter your email"
+required 
+title="enter a vaild email address">				
 
 </div>
+
+<!-- PASSWORD -->
 
 <div class="input-box">
 
-<i class="fa fa-lock"></i>
+    <i class="fa fa-lock"></i>
+	
 
-<input
-type="password"
-name="password"
-placeholder="Password"
-required>
+    <input
+        type="password"
+        name="password"
+        id="password"
+        pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,}"
+        placeholder="Enter your Password"
+        required
+        title="Password must contain at least 8 characters, 1 uppercase letter, 1 lowercase letter and 1 number">
+
+    <i class="fa-solid fa-eye"
+       id="togglePassword"
+       onclick="togglePassword()"></i>
 
 </div>
+
+
+<!-- CONFIRM PASSWORD -->
 
 <div class="input-box">
 
-<i class="fa fa-lock"></i>
+    <i class="fa fa-lock"></i>
 
-<input
-type="password"
-name="cpassword"
-placeholder="Confirm Password"
-required>
+    <input
+        type="password"
+        name="cpassword"
+        id="cpassword"
+        placeholder="Enter your Confirm Password"
+        required
+        title="Please confirm your password">
+
+    <i class="fa-solid fa-eye"
+       id="togglecPassword"
+       onclick="togglecPassword()"></i>
 
 </div>
+
+
+<script>
+
+// PASSWORD EYE
+
+function togglePassword() {
+
+    const password = document.getElementById("password");
+    const eye = document.getElementById("togglePassword");
+
+    if (password.type === "password") {
+
+        password.type = "text";
+
+        eye.classList.remove("fa-eye");
+        eye.classList.add("fa-eye-slash");
+
+    } else {
+
+        password.type = "password";
+
+        eye.classList.remove("fa-eye-slash");
+        eye.classList.add("fa-eye");
+    }
+}
+
+
+// CONFIRM PASSWORD EYE
+
+function toggleCPassword() {
+
+    const password = document.getElementById("cpassword");
+    const eye = document.getElementById("toggleCPassword");
+
+    if (password.type === "password") {
+
+        password.type = "text";
+
+        eye.classList.remove("fa-eye");
+        eye.classList.add("fa-eye-slash");
+
+    } else {
+
+        password.type = "password";
+
+        eye.classList.remove("fa-eye-slash");
+        eye.classList.add("fa-eye");
+    }
+}
+
+</script>
 
 <div class="input-box">
 
@@ -706,7 +839,7 @@ Register
 
 Already have an account?
 
-<a href="login.php">
+<a href="index.php">
 
 Login
 
@@ -769,7 +902,7 @@ Your Journey to a Successful Career Starts Here.
 
 </div>
 
-<hr>
+
 
 <p class="copy">
 

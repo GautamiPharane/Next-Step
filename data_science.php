@@ -24,7 +24,6 @@ body{
 background:#F8FAFC;
 }
 
-
 header{
 width:100%;
 height:85px;
@@ -58,6 +57,7 @@ nav ul li a{
 text-decoration:none;
 color:#fff;
 font-size:17px;
+transition:.3s;
 }
 
 nav ul li a:hover{
@@ -66,14 +66,11 @@ color:#60A5FA;
 
 .login{
 background:#2563EB;
-padding:12px 30px;
+padding:12px 28px;
 border-radius:8px;
-text-decoration:none;
 color:#fff;
+text-decoration:none;
 }
-
-
-
 
 .hero{
 width:90%;
@@ -124,13 +121,6 @@ width:45%;
 .right img{
 width:100%;
 }
-footer{
-background:#0F172A;
-color:#fff;
-text-align:center;
-padding:30px;
-margin-top:80px;
-}
 
 </style>
 
@@ -139,37 +129,24 @@ margin-top:80px;
 <body>
 
 <header>
+
 <div class="logo">
     <img src="image/logo.jpeg" alt="Logo" style="height:45px; vertical-align:middle;">
     <span>Next</span>Step
 </div>
-
-<h2>NEXT STEP</h2>
-
-
-</div>
-
-</div>
-
-<nav style="text-decoration:none;">
+<nav>
 
 <ul>
-
 <li><a href="index.php">Home</a></li>
-
 <li><a href="career.php">Career</a></li>
-
 <li><a href="company.php">Company</a></li>
-
-<li><a href="resume-builder.php">Resume Builder</a></li>
-
-<li><a href="interview.php">Interview Practice</a></li>
-
-<li><a href="feedback.php">Feedback</a></li>
-
+<li><a href="feddback.php">feedback</a>
+<li><a href="#">Contact</a></li>
 </ul>
 
 </nav>
+
+
 
 </header>
 
@@ -195,7 +172,7 @@ Learn Data Science, Python, Statistics, Machine Learning and Data Visualization 
 
 <div class="right">
 
-<img src="image/Data science.jpg" alt="Data Science">
+<img src="image/Data science.jpg" alt="Data Science"   style="width:100%; border-radius:25px; padding:8px; background:#fff; box-shadow:0 15px 40px rgba(0,0,0,0.15);">
 
 </div>
 
@@ -324,19 +301,19 @@ visualization tools to discover insights from large datasets.
 <div class="skill-grid">
 
 <div class="skill-card">
-<i class="fa-brands fa-python"></i>
+<img src="icon/python.png" width="50">
 <h3>Python</h3>
 <p>Programming language used for data analysis and machine learning.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-chart-line"></i>
+<img src="icon/analysis.png" width="50">
 <h3>Statistics</h3>
 <p>Understand data patterns, probability and hypothesis testing.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-brain"></i>
+<img src="icon/machine-learning.png" width="50">
 <h3>Machine Learning</h3>
 <p>Create predictive models using modern ML algorithms.</p>
 </div>
@@ -474,25 +451,25 @@ transform:translateY(-8px);
 <div class="roadmap-grid">
 
 <div class="road-card">
-<i class="fa-brands fa-python"></i>
+<img src="icon/python.png" width="50">
 <h3>Step 1</h3>
 <p>Learn Python, SQL and basic programming concepts.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-chart-line"></i>
+<img src="icon/analysis.png" width="50">
 <h3>Step 2</h3>
 <p>Study Statistics, Data Analysis and Data Visualization.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-brain"></i>
+<img src="icon/machine-learning.png" width="50">
 <h3>Step 3</h3>
 <p>Master Machine Learning and build real-world projects.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-briefcase"></i>
+<img src="icon/briefcase.png" width="50">
 <h3>Step 4</h3>
 <p>Create a portfolio and apply for Data Science jobs.</p>
 </div>
@@ -705,9 +682,242 @@ text-align:center;
 padding:30px;
 margin-top:80px;
 }
+/*==============================
+        HEADER
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    padding-top:90px;
+}
+
+/* Header */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:90px;
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 70px;
+    z-index:1000;
+    box-shadow:0 5px 20px rgba(0,0,0,.5);
+}
+
+/* Logo */
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    margin-right:15px;
+    object-fit:cover;
+    border:2px solid #3b82f6;
+}
+
+.logo h2{
+    color:#fff;
+    font-size:30px;
+    margin-bottom:5px;
+}
+
+.logo p{
+    color:#d1d5db;
+    font-size:14px;
+}
+
+/* Navigation */
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:35px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+    position:relative;
+    transition:.3s;
+}
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#3b82f6;
+    transition:.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#3b82f6;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after{
+    width:100%;
+}
+
+/*==============================
+        FOOTER
+==============================*/
+
+footer{
+    background:#000;
+    color:#fff;
+    padding:70px 8% 25px;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+    margin-bottom:30px;
+}
+
+.footer-box h2{
+    color:#3b82f6;
+    margin-bottom:15px;
+}
+
+.footer-box h3{
+    color:#fff;
+    margin-bottom:15px;
+}
+
+.footer-box p{
+    color:#cbd5e1;
+    line-height:28px;
+}
+
+.footer-box a{
+    display:block;
+    color:#cbd5e1;
+    text-decoration:none;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.footer-box a:hover{
+    color:#3b82f6;
+    padding-left:8px;
+}
+
+footer hr{
+    border:none;
+    height:1px;
+    background:#333;
+    margin:25px 0;
+}
+
+.copy{
+    text-align:center;
+    color:#94a3b8;
+    font-size:15px;
+}
+
+/*==============================
+        RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    header{
+        padding:0 25px;
+    }
+
+    nav ul li{
+        margin-left:18px;
+    }
+
+    .logo h2{
+        font-size:25px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    header{
+        position:relative;
+        height:auto;
+        flex-direction:column;
+        padding:20px;
+    }
+
+    body{
+        padding-top:0;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:20px;
+    }
+
+    nav ul li{
+        margin:10px;
+    }
+
+    .footer-container{
+        text-align:center;
+    }
+}
 
 </style>
+<header>
 
+    <div class="logo">
+
+        <img src="image/logo.jpeg" alt="NEXT STEP Logo">
+
+        <div>
+            <h2>NEXT STEP</h2>
+            <p>Your Journey to a Successful Career</p>
+        </div>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.php" class="active">Home</a></li>
+            <li><a href="career.php">Career</a></li>
+            <li><a href="company.php">Company</a></li>
+            <li><a href="resume-builder.php">Resume Builder</a></li>
+            <li><a href="interview.php">Interview Practice</a></li>
+            <li><a href="feedback.php">Feedback</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
 <section class="tools">
 
 <h2>Data Science Tools</h2>
@@ -715,19 +925,19 @@ margin-top:80px;
 <div class="tools-grid">
 
 <div class="tool-card">
-<i class="fa-brands fa-python"></i>
+<img src="icon/python.png" width="50">
 <h3>Python</h3>
 <p>Programming language for data analysis and machine learning.</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-database"></i>
+<img src="icon/database.png" width="50">
 <h3>SQL</h3>
 <p>Store, retrieve and manage structured data.</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-chart-column"></i>
+<img src="icon/dashboard.png" width="50">
 <h3>Power BI</h3>
 <p>Create interactive dashboards and business reports.</p>
 </div>
@@ -802,12 +1012,53 @@ margin-top:80px;
 <a href="#">Start Learning</a>
 
 </section>
-
 <footer>
 
-<p>© 2026 NextStep | Data Science | All Rights Reserved.</p>
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h2>NEXT STEP</h2>
+
+            <p>
+                Your Journey to a Successful Career Starts Here.
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.php">Home</a>
+            <a href="career.php">Career</a>
+            <a href="company.php">Company</a>
+            <a href="resume-builder.php">Resume Builder</a>
+            <a href="interview.php">Interview Practice</a>
+            <a href="feedback.php">Feedback</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>Email : nextstep@gmail.com</p>
+
+            <p>Kolhapur, Maharashtra</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copy">
+        Copyright © 2026 NEXT STEP | All Rights Reserved.
+    </p>
 
 </footer>
+
 
 </body>
 </html>

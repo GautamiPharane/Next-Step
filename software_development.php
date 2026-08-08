@@ -20,27 +20,45 @@ font-family:Arial,sans-serif;
 }
 
 body{
-background:#F8FAFC;
+background:#eef4ff;
+padding-top:90px;
 }
 
 header{
+position:fixed;
+top:0;
+left:0;
 width:100%;
-height:85px;
-background:#0F172A;
+height:90px;
+background:#000;
 display:flex;
 justify-content:space-between;
 align-items:center;
 padding:0 70px;
+box-shadow:0 5px 20px rgba(0,0,0,.4);
+z-index:9999;
 }
 
 .logo{
-font-size:32px;
-font-weight:bold;
-color:#fff;
+display:flex;
+align-items:center;
 }
 
-.logo span{
-color:#2563EB;
+.logo img{
+width:75px;
+height:75px;
+border-radius:50%;
+margin-right:15px;
+}
+
+.logo h2{
+color:#fff;
+font-size:32px;
+}
+
+.logo p{
+color:#d1d5db;
+font-size:14px;
 }
 
 nav ul{
@@ -49,19 +67,22 @@ list-style:none;
 }
 
 nav ul li{
-margin-left:30px;
+margin-left:35px;
 }
 
 nav ul li a{
 text-decoration:none;
 color:#fff;
 font-size:17px;
+font-weight:bold;
+transition:.3s;
+padding-bottom:5px;
 }
 
 nav ul li a:hover{
-color:#60A5FA;
+color:#3b82f6;
+border-bottom:2px solid #3b82f6;
 }
-
 .login{
 background:#2563EB;
 padding:12px 30px;
@@ -119,7 +140,52 @@ width:45%;
 .right img{
 width:100%;
 }
+footer{
+background:linear-gradient(135deg,#131C2F,#1E3A8A,#0F172A);
+color:#fff;
+padding:60px 8% 25px;
+margin-top:60px;
+}
 
+.footer-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.footer-container h2,
+.footer-container h3{
+margin-bottom:20px;
+}
+
+.footer-container p{
+color:#d1d5db;
+line-height:28px;
+}
+
+.footer-container a{
+display:block;
+text-decoration:none;
+color:#d1d5db;
+margin-bottom:10px;
+transition:.3s;
+}
+
+.footer-container a:hover{
+color:#60a5fa;
+padding-left:8px;
+}
+
+footer hr{
+margin:30px 0 20px;
+border:1px solid rgba(255,255,255,.15);
+}
+
+.copy{
+text-align:center;
+color:#cbd5e1;
+font-size:15px;
+}
 </style>
 
 </head>
@@ -129,9 +195,19 @@ width:100%;
 <header>
 
 <div class="logo">
-    <img src="image/logo.jpeg" alt="Logo" style="height:45px; vertical-align:middle;">
-    <span>Next</span>Step
+
+<img src="image/logo.jpeg" alt="Logo">
+
+<div>
+
+<h2>NEXT STEP</h2>
+
+<p>Your Journey to a Successful Career</p>
+
 </div>
+
+</div>
+
 <nav>
 
 <ul>
@@ -151,8 +227,6 @@ width:100%;
 </ul>
 
 </nav>
-
-<a href="#" class="login">Login</a>
 
 </header>
 
@@ -175,17 +249,14 @@ prepare for placements and get hired by top IT companies.
 
 </p>
 
-<a href="#" class="btn">
-
-Start Learning
-
-</a>
 
 </div>
 
 <div class="right">
 
-<img src="image/Software Development.jpg">
+
+<img src="image/Software Development.jpg"
+     style="width:100%; border-radius:25px; padding:8px; background:#fff; box-shadow:0 15px 40px rgba(0,0,0,0.15);">
 
 </div>
 
@@ -302,7 +373,7 @@ global job opportunities and continuous learning.
 </div>
 
 <div class="right">
-    <img src="image/software development 2.png" alt="Software Development" style="width:100%;display:block;">
+    <img src="image/software development 2.png" alt="Software Development"  style="width:100%; border-radius:25px; padding:8px; background:#fff; box-shadow:0 15px 40px rgba(0,0,0,0.15);">
 </div>
 
 </section>
@@ -314,25 +385,25 @@ global job opportunities and continuous learning.
 <div class="skill-grid">
 
 <div class="skill-card">
-<i class="fa-brands fa-html5"></i>
+<img src="icon/html-5.png" width="50">
 <h3>HTML & CSS</h3>
 <p>Create responsive and attractive web pages.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-brands fa-js"></i>
+<img src="icon/java-script.png" width="50">
 <h3>JavaScript</h3>
 <p>Add interactive features and dynamic functionality.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-solid fa-database"></i>
+<img src="icon/database.png" width="50">
 <h3>PHP & MySQL</h3>
 <p>Build powerful backend applications and databases.</p>
 </div>
 
 <div class="skill-card">
-<i class="fa-brands fa-github"></i>
+<img src="icon/github.png" width="50">
 <h3>Git & GitHub</h3>
 <p>Manage source code and collaborate with teams.</p>
 </div>
@@ -459,25 +530,25 @@ box-shadow:0 8px 20px rgba(0,0,0,.08);
 <div class="roadmap-grid">
 
 <div class="road-card">
-<i class="fa-solid fa-code"></i>
+<img src="icon/code.png" width="50">
 <h3>Step 1</h3>
 <p>Learn HTML, CSS and JavaScript.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-laptop-code"></i>
+<img src="icon/php.png" width="50">
 <h3>Step 2</h3>
 <p>Learn PHP, Python or Java with MySQL.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-diagram-project"></i>
+<img src="icon/git.png" width="50">
 <h3>Step 3</h3>
 <p>Build real-world projects and upload them on GitHub.</p>
 </div>
 
 <div class="road-card">
-<i class="fa-solid fa-briefcase"></i>
+<img src="icon/briefcase.png" width="50">
 <h3>Step 4</h3>
 <p>Prepare for interviews and apply to companies.</p>
 </div>
@@ -679,13 +750,6 @@ font-weight:bold;
 
 /*========== FOOTER ==========*/
 
-footer{
-background:#0F172A;
-color:#fff;
-text-align:center;
-padding:30px;
-margin-top:80px;
-}
 
 </style>
 
@@ -696,25 +760,25 @@ margin-top:80px;
 <div class="tools-grid">
 
 <div class="tool-card">
-<i class="fa-brands fa-html5"></i>
+<img src="icon/html-5.png" width="50">
 <h3>HTML5</h3>
 <p>Website Structure</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-brands fa-css3-alt"></i>
+<img src="icon/css-3.png" width="50">
 <h3>CSS3</h3>
 <p>Website Design</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-brands fa-js"></i>
+<img src="icon/java-script.png" width="50">
 <h3>JavaScript</h3>
 <p>Interactive Features</p>
 </div>
 
 <div class="tool-card">
-<i class="fa-solid fa-database"></i>
+<img src="icon/database.png" width="50">
 <h3>MySQL</h3>
 <p>Database Management</p>
 </div>
@@ -730,6 +794,7 @@ margin-top:80px;
 <div class="course-list">
 
 <div class="course-box">
+
 <h3>Full Stack Web Development</h3>
 <p>HTML, CSS, JavaScript, PHP, MySQL, React</p>
 </div>
@@ -786,7 +851,51 @@ margin-top:80px;
 
 <footer>
 
-<p>© 2026 NextStep | Software Development | All Rights Reserved.</p>
+<div class="footer-container">
+
+<div>
+
+<h2>NEXT STEP</h2>
+
+<p>Your Journey to a Successful Career Starts Here.</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="index.php">Home</a>
+
+<a href="career.php">Career</a>
+
+<a href="company.php">Company</a>
+
+<a href="resume-builder.php">Resume Builder</a>
+
+<a href="interview.php">Interview Practice</a>
+
+<a href="feedback.php">Feedback</a>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>Email : nextstep@gmail.com</p>
+
+<p>Kolhapur, Maharashtra</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copy">
+Copyright © 2026 NEXT STEP | All Rights Reserved.
+</p>
 
 </footer>
 
