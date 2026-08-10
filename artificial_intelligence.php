@@ -138,7 +138,7 @@ width:100%;
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li><a href="home.php">Home</a></li>
 
 <li><a href="career.php">Career</a></li>
 

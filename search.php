@@ -6,6 +6,7 @@ if(isset($_GET['career'])){
 
     // Software Development
     if(
+	    $search=="Software development" ||
         $search=="software development" ||
         $search=="html" ||
         $search=="css" ||
@@ -21,6 +22,7 @@ if(isset($_GET['career'])){
 
     // Artificial Intelligence
     elseif(
+	    $search=="Artificial intelligence" ||
         $search=="artificial intelligence" ||
         $search=="ai" ||
         $search=="python" ||

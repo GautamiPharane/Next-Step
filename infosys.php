@@ -581,7 +581,7 @@ font-size:40px;
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li><a href="home.php">Home</a></li>
 <li><a href="career.php">Career</a></li>
 <li><a href="company.php">Company</a></li>
 <li><a href="resume-builder.php">Resume Builder</a></li>
@@ -618,7 +618,7 @@ Explore Company
 
 </a>
 
-<a href="interview_questions.php" class="hero-btn">
+<a href="infosys_interview_questions.php" class="hero-btn">
 
 Interview Questions
 
@@ -1002,7 +1002,7 @@ Top 50 Frequently Asked Interview Questions.
 
 <br>
 
-<a href="interview_questions.php" class="hero-btn">
+<a href="infosys_interview_questions.php" class="hero-btn">
 View Interview Questions
 </a>
 
@@ -1038,7 +1038,7 @@ Your Journey to a Successful Career Starts Here.
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">Home</a>
 <a href="career.php">Career</a>
 <a href="company.php">Company</a>
 

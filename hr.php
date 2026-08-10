@@ -140,7 +140,7 @@ margin:auto;
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li><a href="home.php">Home</a></li>
 <li><a href="career.php">Career</a></li>
 <li><a href="company.php">Company</a></li>
 <li><a href="resume-builder.php">Resume</a></li>
@@ -654,7 +654,7 @@ Practice HR Interview Questions and improve your confidence.
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">Home</a>
 <a href="career.php">Career</a>
 <a href="company.php">Company</a>
 <a href="interview.php">Interview</a>

@@ -179,7 +179,7 @@ width:100%;
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li><a href="home.php">Home</a></li>
 
 <li><a href="career.php">Career</a></li>
 
@@ -882,7 +882,7 @@ Learn cloud technologies, earn certifications, build real-world projects and bec
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">Home</a>
 
 <a href="career.php">Career</a>
 

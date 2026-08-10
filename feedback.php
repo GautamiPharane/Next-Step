@@ -651,7 +651,7 @@ footer hr{
         <ul>
 
             <li>
-                <a href="index.php">Home</a>
+                <a href="home.php">Home</a>
             </li>
 
             <li>
@@ -959,7 +959,7 @@ title="enter a vaild email address">
 
             <h3>Quick Links</h3>
 
-            <a href="index.php">Home</a>
+            <a href="home.php">Home</a>
 
             <a href="career.php">Career</a>
 

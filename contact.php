@@ -638,7 +638,7 @@ footer span{
 
     <nav>
 
-        <a href="index.php">Home</a>
+        <a href="home.php">Home</a>
 
         <a href="career.php">Career</a>
 

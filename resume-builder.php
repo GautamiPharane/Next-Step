@@ -204,117 +204,75 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
 }
 
 
-/* =========================
-   BODY
-========================= */
-
-body {
-    background: #f1f5f9;
-    color: #0f172a;
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:90px;
+    background:#000;      /* Black Header */
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 70px;
+    z-index:9999;
+    box-shadow:0 5px 20px rgba(0,0,0,.5);
 }
 
-
-/* =========================
-   HEADER
-========================= */
-
-header {
-    width: 100%;
-    min-height: 78px;
-    background: #ffffff;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    padding: 15px 6%;
-
-    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
-
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+/* Body 
+body{
+    padding-top:90px;
 }
 
+/* Logo */
 
-/* LOGO */
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
+.logo{
+    display:flex;
+    align-items:center;
 }
 
-
-.logo-icon {
-    width: 45px;
-    height: 45px;
-
-    border-radius: 12px;
-
-    background: #2563eb;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    color: white;
-    font-size: 20px;
+.logo img{
+    width:80px;        
+    height:80px;
+    border-radius:50%;
+    margin-right:15px;
 }
 
-
-.logo-text h2 {
-    color: #0f172a;
-    font-size: 23px;
-    font-weight: 800;
+.logo h2{
+    color:#fff;
+    font-size:34px;
+    font-weight:bold;
 }
 
-
-.logo-text h2 span {
-    color: #2563eb;
+.logo p{
+    color:#d1d5db;
+    font-size:15px;
 }
 
+/* Navigation */
 
-.logo-text p {
-    color: #64748b;
-    font-size: 9px;
-    letter-spacing: 1px;
-    margin-top: 3px;
+nav ul{
+    display:flex;
+    list-style:none;
 }
 
-
-/* =========================
-   NAVIGATION
-========================= */
-
-nav ul {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-    list-style: none;
+nav ul li{
+    margin-left:35px;
 }
 
-
-nav ul li a {
-    text-decoration: none;
-    color: #334155;
-    font-size: 14px;
-    font-weight: 600;
-
-    transition: 0.3s;
+nav ul li a{
+    text-decoration:none;
+    color:white;          /* White Menu */
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+    padding-bottom:5px;
 }
 
-
-nav ul li a:hover {
-    color: #2563eb;
+nav ul li a:hover{
+    color:#3b82f6;
+    border-bottom:2px solid #3b82f6;
 }
-
-
-nav ul li a.active {
-    color: #2563eb;
-}
-
 
 /* =========================
    HERO
@@ -724,40 +682,117 @@ input[type="file"]::file-selector-button {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+footer{
 
-footer {
-    background: #0f172a;
+background:#0F172A;
 
-    text-align: center;
+padding:70px 8% 20px;
 
-    padding: 35px 20px;
+color:white;
 
-    color: white;
 }
 
+.footer-container{
 
-.footer-logo {
-    font-size: 23px;
+display:grid;
 
-    font-weight: 800;
+grid-template-columns:repeat(4,1fr);
 
-    margin-bottom: 8px;
+gap:40px;
+
 }
 
+.footer-box h2,
+.footer-box h3{
 
-.footer-logo span {
-    color: #60a5fa;
+margin-bottom:20px;
+
 }
 
+.footer-box p{
 
-footer p {
-    color: #94a3b8;
+line-height:28px;
 
-    font-size: 13px;
+color:#CBD5E1;
+
 }
+
+.footer-box a{
+
+display:block;
+
+color:#CBD5E1;
+
+text-decoration:none;
+
+margin:12px 0;
+
+transition:.3s;
+
+}
+
+.footer-box a:hover{
+
+color:#60A5FA;
+
+padding-left:8px;
+
+}
+
+.social{
+
+display:flex;
+
+gap:15px;
+
+margin-top:20px;
+
+}
+
+.social a{
+
+width:45px;
+
+height:45px;
+
+background:#1E293B;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.social a:hover{
+
+background:#2563EB;
+
+transform:translateY(-5px);
+
+}
+
+.copyright{
+
+border-top:1px solid rgba(255,255,255,.1);
+
+margin-top:40px;
+
+padding-top:20px;
+
+text-align:center;
+
+color:#CBD5E1;
+
+}
+
 
 
 /* =========================
@@ -871,54 +906,42 @@ footer p {
      HEADER
 ========================= -->
 
+
 <header>
 
-    <a href="index.php" class="logo">
+<div class="logo">
 
-        <div class="logo-icon">
-            <i class="fa-solid fa-arrow-up-right-dots"></i>
-        </div>
+<img src="image/logo.jpeg" height=90% width=50%>
 
-        <div class="logo-text">
+<div>
 
-            <h2>NEXT <span>STEP</span></h2>
+<h2>NEXT STEP</h2>
 
-            <p>CAREER GUIDANCE PORTAL</p>
+<p>Your Journey to a Successful Career</p>
 
-        </div>
+</div>
 
-    </a>
+</div>
 
+<nav style="text-decoration:none;">
 
-    <nav>
+<ul>
 
-        <ul>
+<li><a href="home.php">Home</a></li>
 
-            <li>
-                <a href="index.php">Home</a>
-            </li>
+<li><a href="career.php">Career</a></li>
 
-            <li>
-                <a href="career.php">Career</a>
-            </li>
+<li><a href="company.php">Company</a></li>
 
-            <li>
-                <a href="Interview.php">Interview</a>
-            </li>
+<li><a href="resume-builder.php">Resume Builder</a></li>
 
-            <li>
-                <a href="resume-builder.php" class="active">
-                    Resume
-                </a>
-            </li>
+<li><a href="interview.php">Interview Practice</a></li>
 
-            <li>
-                <a href="contact.php">Contact</a>
-            </li>
+<li><a href="feedback.php">Feedback</a></li>
 
-        </ul>
+</ul>
 
-    </nav>
+</nav>
 
 </header>
 
@@ -934,7 +957,7 @@ footer p {
 
         <div class="hero-badge">
 
-            <i class="fa-solid fa-file-circle-check"></i>
+            
 
             Professional Resume Builder
 
@@ -1010,8 +1033,8 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-user"></i>
-        </div>
+            <img src="icon/user.png" width="50">
+			</div>
 
         <div>
 
@@ -1196,7 +1219,7 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-graduation-cap"></i>
+           <img src="icon/graduation.png" width="50">
         </div>
 
         <div>
@@ -1305,7 +1328,7 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-code"></i>
+            <img src="icon/code.png" width="50">
         </div>
 
         <div>
@@ -1363,7 +1386,7 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-diagram-project"></i>
+           <img src="icon/merge.png" width="50">
         </div>
 
         <div>
@@ -1439,7 +1462,7 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-briefcase"></i>
+            <img src="icon/office.png" width="50">
         </div>
 
         <div>
@@ -1528,7 +1551,7 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-certificate"></i>
+           <img src="icon/limited.png" width="50">
         </div>
 
         <div>
@@ -1587,7 +1610,7 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-trophy"></i>
+            <img src="icon/award.png" width="50">
         </div>
 
         <div>
@@ -1633,7 +1656,7 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-language"></i>
+            <img src="icon/language.png" width="50">
         </div>
 
         <div>
@@ -1693,7 +1716,7 @@ footer p {
     <div class="section-heading">
 
         <div class="section-icon">
-            <i class="fa-solid fa-bullseye"></i>
+            <img src="icon/target.png" width="50">
         </div>
 
         <div>
@@ -1734,7 +1757,7 @@ footer p {
 
     <p>
 
-        <i class="fa-solid fa-shield-halved"></i>
+        <img src="icon/shield resume.png" width="50">
 
         Your information will be used to create
         your professional resume.
@@ -1748,7 +1771,7 @@ footer p {
         class="btn"
     >
 
-        <i class="fa-solid fa-file-circle-plus"></i>
+        <img src="icon/pdf resume.png" width="50">
 
         Generate Resume
 
@@ -1767,19 +1790,70 @@ footer p {
 
 <footer>
 
-    <div class="footer-logo">
+<div class="footer-container">
 
-        NEXT <span>STEP</span>
+<div class="footer-box">
 
-    </div>
+<h2>Next Step</h2>
 
 
-    <p>
-        AI Career Guidance & Placement Preparation Portal
-    </p>
+<p>Your Journey to a Successful Career Starts Here.</P>
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<a href="home.php">Home</a>
+
+<a href="career.php">Career</a>
+
+<a href="company.php">Company</a>
+
+<a href="resume.php">Resume Builder</a>
+
+<a href="interview.php">Interview</a>
+
+<a href="feedback.php">Feedback</a>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Contact</h3>
+
+<p>Email : nextstep@gmail.com</p>
+
+<p>Phone : +91 9876543210</p>
+
+<p>India</p>
+
+</div>
+
+<div class="footer-box">
+
+
+</div>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2026 Next Step | All Rights Reserved.
+
+</div>
 
 </footer>
 
+<!-- Scroll Button -->
+
+<a href="#" class="top-btn">
+
+<i class="fas fa-arrow-up"></i>
+
+</a>
 
 </body>
 

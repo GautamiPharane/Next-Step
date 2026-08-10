@@ -503,7 +503,7 @@ grid-template-columns:1fr;
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li><a href="home.php">Home</a></li>
 <li><a href="career.php">Career</a></li>
 <li><a href="company.php">Company</a></li>
 <li><a href="resume-builder.php">Resume Builder</a></li>
@@ -998,7 +998,7 @@ Practice aptitude daily and crack placement interviews.
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">Home</a>
 <a href="career.php">Career</a>
 <a href="company.php">Company</a>
 <a href="resume-builder.php">Resume Builder</a>

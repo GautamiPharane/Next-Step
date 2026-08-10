@@ -212,7 +212,7 @@ font-size:15px;
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li><a href="home.php">Home</a></li>
 
 <li><a href="career.php">Career</a></li>
 
@@ -865,7 +865,7 @@ font-weight:bold;
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">Home</a>
 
 <a href="career.php">Career</a>
 

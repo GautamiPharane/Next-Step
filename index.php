@@ -22,12 +22,12 @@ if(isset($_POST['login']))
 
         if($row['role']=="admin")
         {
-            header("Location:index1.php");
+            header("Location:home.php");
             exit();
         }
         else
         {
-            header("Location:index1.php");
+            header("Location:home.php");
             exit();
         }
     }
@@ -710,9 +710,9 @@ margin:10px;
 
         <ul>
 
-            <li><a href="index.php">Home</a></li>
+            
             <li><a href="register.php">Register</a></li>
-            <li><a href="index.php">Login</a></li>
+            <li><a href="login.php">Login</a></li>
 
         </ul>
 
@@ -868,7 +868,7 @@ Your Journey to a Successful Career Starts Here.
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">Home</a>
 
 <a href="career.php">Career</a>
 

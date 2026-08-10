@@ -25,6 +25,8 @@ background:#eef4ff;
 padding-top:90px;
 }
 
+/* ================= HEADER ================= */
+
 header{
 position:fixed;
 top:0;
@@ -50,6 +52,7 @@ width:75px;
 height:75px;
 border-radius:50%;
 margin-right:15px;
+object-fit:cover;
 }
 
 .logo h2{
@@ -86,7 +89,6 @@ border-bottom:2px solid #3b82f6;
 }
 
 .login-btn{
-
 padding:11px 22px;
 background:#2ea8ff;
 color:white;
@@ -94,14 +96,12 @@ text-decoration:none;
 border-radius:30px;
 font-weight:bold;
 transition:.3s;
-
 }
 
 .login-btn:hover{
-
 background:#0057b8;
-
 }
+
 
 /* ================= HERO ================= */
 
@@ -125,6 +125,15 @@ text-align:center;
 
 }
 
+.hero-content{
+color:white;
+}
+
+.tag{
+font-size:17px;
+margin-bottom:18px;
+}
+
 .hero h1{
 
 font-size:65px;
@@ -134,9 +143,7 @@ line-height:80px;
 }
 
 .hero h1 span{
-
 color:#37b6ff;
-
 }
 
 .hero p{
@@ -170,61 +177,10 @@ transition:.4s;
 }
 
 .btn1:hover{
-
 background:#0057b8;
-
 }
 
-.btn2{
 
-padding:15px 35px;
-border:2px solid white;
-color:white;
-text-decoration:none;
-border-radius:35px;
-font-size:18px;
-font-weight:bold;
-transition:.4s;
-
-}
-
-.btn2:hover{
-
-background:white;
-color:#003b73;
-
-}
-
-/* ================= RESPONSIVE ================= */
-
-@media(max-width:900px){
-
-nav{
-
-padding:15px 5%;
-
-}
-
-nav ul{
-
-display:none;
-
-}
-
-.hero h1{
-
-font-size:45px;
-line-height:55px;
-
-}
-
-.hero p{
-
-font-size:18px;
-
-}
-
-}
 /* ================= STATS ================= */
 
 .stats{
@@ -252,17 +208,11 @@ transition:.4s;
 }
 
 .stat-card:hover{
-
 transform:translateY(-10px);
-
 }
 
-.stat-card i{
-
-font-size:40px;
-color:#0074cc;
+.stat-card img{
 margin-bottom:15px;
-
 }
 
 .stat-card h2{
@@ -274,10 +224,9 @@ margin-bottom:10px;
 }
 
 .stat-card p{
-
 color:#555;
-
 }
+
 
 /* ================= COMPANY ================= */
 
@@ -375,14 +324,262 @@ transition:.3s;
 }
 
 .company-card a:hover{
-
 background:#003b73;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+
+background:
+linear-gradient(
+135deg,
+#020617,
+#0f172a,
+#1e3a8a
+);
+
+color:white;
+
+padding:65px 8% 0;
+
+margin-top:60px;
 
 }
 
-/* ================= MOBILE ================= */
+.footer-container{
+
+display:grid;
+
+grid-template-columns:
+1.4fr
+1fr
+1fr
+1.2fr;
+
+gap:45px;
+
+padding-bottom:45px;
+
+}
+
+.footer-box h2{
+
+font-size:30px;
+
+margin-bottom:18px;
+
+color:#ffffff;
+
+}
+
+.footer-box h3{
+
+font-size:20px;
+
+margin-bottom:22px;
+
+color:#60a5fa;
+
+}
+
+.footer-box p{
+
+color:#cbd5e1;
+
+line-height:28px;
+
+margin-bottom:12px;
+
+font-size:15px;
+
+}
+
+.footer-box a{
+
+display:block;
+
+text-decoration:none;
+
+color:#cbd5e1;
+
+margin-bottom:13px;
+
+transition:.3s;
+
+font-size:15px;
+
+}
+
+.footer-box a i{
+
+width:25px;
+
+color:#60a5fa;
+
+}
+
+.footer-box a:hover{
+
+color:#ffffff;
+
+padding-left:7px;
+
+}
+
+.footer-box p i{
+
+width:25px;
+
+color:#60a5fa;
+
+}
+
+
+/* ================= SOCIAL ================= */
+
+.social{
+
+margin-top:22px;
+
+display:flex;
+
+gap:10px;
+
+}
+
+.social a{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+width:42px;
+
+height:42px;
+
+background:#172554;
+
+border-radius:50%;
+
+color:#ffffff;
+
+margin:0;
+
+padding:0;
+
+transition:.3s;
+
+}
+
+.social a i{
+
+width:auto;
+
+color:#ffffff;
+
+}
+
+.social a:hover{
+
+background:#2563eb;
+
+transform:translateY(-5px);
+
+padding-left:0;
+
+}
+
+
+/* ================= FOOTER BOTTOM ================= */
+
+.footer-bottom{
+
+border-top:
+1px solid rgba(255,255,255,.15);
+
+padding:22px 0;
+
+text-align:center;
+
+}
+
+.footer-bottom p{
+
+margin:0;
+
+color:#94a3b8;
+
+font-size:14px;
+
+}
+
+.footer-bottom strong{
+
+color:#60a5fa;
+
+}
+
+
+/* ================= TOP BUTTON ================= */
+
+#topBtn{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#0074cc;
+
+color:white;
+
+font-size:22px;
+
+cursor:pointer;
+
+display:none;
+
+box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+transition:.3s;
+
+z-index:999;
+
+}
+
+#topBtn:hover{
+
+background:#003b73;
+
+transform:scale(1.1);
+
+}
+
+
+/* ================= RESPONSIVE ================= */
 
 @media(max-width:992px){
+
+header{
+padding:0 25px;
+}
+
+nav ul li{
+margin-left:15px;
+}
 
 .stats,
 .company-container{
@@ -391,9 +588,66 @@ grid-template-columns:repeat(2,1fr);
 
 }
 
+.footer-container{
+
+grid-template-columns:repeat(2,1fr);
+
 }
 
+}
+
+
+@media(max-width:900px){
+
+nav ul{
+display:none;
+}
+
+.hero h1{
+
+font-size:45px;
+line-height:55px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+}
+
+
 @media(max-width:600px){
+
+body{
+padding-top:90px;
+}
+
+header{
+
+height:auto;
+min-height:90px;
+
+padding:10px 20px;
+
+}
+
+.logo img{
+
+width:55px;
+height:55px;
+
+}
+
+.logo h2{
+font-size:24px;
+}
+
+.logo p{
+font-size:11px;
+}
 
 .stats,
 .company-container{
@@ -408,142 +662,33 @@ font-size:34px;
 
 }
 
-}/*================ FOOTER ================*/
-footer{
-background:linear-gradient(135deg,#131C2F,#1E3A8A,#0F172A);
-color:#fff;
-padding:60px 8% 25px;
-margin-top:60px;
-}
+.hero{
 
-.footer-container{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:40px;
-}
-
-.footer-container h2,
-.footer-container h3{
-margin-bottom:20px;
-}
-
-.footer-container p{
-color:#d1d5db;
-line-height:28px;
-}
-
-.footer-container a{
-display:block;
-text-decoration:none;
-color:#d1d5db;
-margin-bottom:10px;
-transition:.3s;
-}
-
-.footer-container a:hover{
-color:#60a5fa;
-padding-left:8px;
-}
-
-footer hr{
-margin:30px 0 20px;
-border:1px solid rgba(255,255,255,.15);
-}
-
-.copy{
-text-align:center;
-color:#cbd5e1;
-font-size:15px;
-}
-
-
-.social{
-
-margin-top:20px;
+height:600px;
 
 }
 
-.social a{
+.hero h1{
 
-display:inline-flex;
-justify-content:center;
-align-items:center;
-width:45px;
-height:45px;
-background:#0b2d56;
-border-radius:50%;
-margin-right:10px;
-font-size:18px;
-color:white;
-transition:.3s;
+font-size:38px;
+line-height:48px;
 
 }
 
-.social a:hover{
+.hero p{
 
-background:#37b6ff;
-transform:translateY(-6px);
-
-}
-
-.copyright{
-
-background:#011124;
-text-align:center;
-padding:20px;
 font-size:16px;
+line-height:27px;
+
+padding:0 15px;
 
 }
-
-/*=============== Scroll Button ===============*/
-
-#topBtn{
-
-position:fixed;
-right:25px;
-bottom:25px;
-width:55px;
-height:55px;
-border:none;
-border-radius:50%;
-background:#0074cc;
-color:white;
-font-size:22px;
-cursor:pointer;
-display:none;
-box-shadow:0 10px 20px rgba(0,0,0,.25);
-transition:.3s;
-
-}
-
-#topBtn:hover{
-
-background:#003b73;
-transform:scale(1.1);
-
-}
-
-/*=============== Responsive ===============*/
-
-@media(max-width:992px){
-
-.footer-container{
-
-grid-template-columns:repeat(2,1fr);
-
-}
-
-}
-
-@media(max-width:600px){
 
 .footer-container{
 
 grid-template-columns:1fr;
 
-}
-
-.footer-box{
+gap:30px;
 
 text-align:center;
 
@@ -551,8 +696,13 @@ text-align:center;
 
 .social{
 
-display:flex;
 justify-content:center;
+
+}
+
+.footer-box a:hover{
+
+padding-left:0;
 
 }
 
@@ -562,8 +712,11 @@ justify-content:center;
 
 </head>
 
+
 <body>
 
+
+<!-- ================= HEADER ================= -->
 
 <header>
 
@@ -581,21 +734,40 @@ justify-content:center;
 
 </div>
 
+
 <nav>
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li>
+<a href="home.php">Home</a>
+</li>
 
-<li><a href="career.php">Career</a></li>
+<li>
+<a href="career.php">Career</a>
+</li>
 
-<li><a href="company.php">Company</a></li>
+<li>
+<a href="company.php">Company</a>
+</li>
 
-<li><a href="resume-builder.php">Resume Builder</a></li>
+<li>
+<a href="resume-builder.php">
+Resume Builder
+</a>
+</li>
 
-<li><a href="interview.php">Interview Practice</a></li>
+<li>
+<a href="interview.php">
+Interview Practice
+</a>
+</li>
 
-<li><a href="feedback.php">Feedback</a></li>
+<li>
+<a href="feedback.php">
+Feedback
+</a>
+</li>
 
 </ul>
 
@@ -603,16 +775,15 @@ justify-content:center;
 
 </header>
 
-<!-- HERO -->
+
+<!-- ================= HERO ================= -->
 
 <section class="hero">
 
 <div class="hero-content">
 
 <div class="tag">
-
 ⭐ Explore • Learn • Grow
-
 </div>
 
 <h1>
@@ -640,202 +811,450 @@ Explore Companies
 
 </a>
 
-
 </div>
 
 </div>
 
 </section>
-<!-- ================== STATS SECTION ================== -->
+
+
+<!-- ================= STATS ================= -->
 
 <section class="stats">
 
-    <div class="stat-card">
-	<img src="icon/city-building.png" alt="comapny" width="50">	  
-       <h2>200+</h2>
-        <p>Top Companies</p>
-    </div>
+<div class="stat-card">
 
-    <div class="stat-card">
-        <img src="icon/job-seeker.png" alt="comapny" width="50">	  
-        <h2>1000+</h2>
-        <p>Job Opportunities</p>
-    </div>
+<img src="icon/city-building.png"
+alt="Company"
+width="50">
 
-    <div class="stat-card">
-        <img src="icon/group.png" alt="comapny" width="50">	  
-        <h2>50K+</h2>
-        <p>Students Placed</p>
-    </div>
+<h2>200+</h2>
 
-    <div class="stat-card">
-        <img src="icon/star.png" alt="comapny" width="50">	
-        <h2>4.8/5</h2>
-        <p>Student Rating</p>
-    </div>
+<p>Top Companies</p>
+
+</div>
+
+
+<div class="stat-card">
+
+<img src="icon/job-seeker.png"
+alt="Jobs"
+width="50">
+
+<h2>1000+</h2>
+
+<p>Job Opportunities</p>
+
+</div>
+
+
+<div class="stat-card">
+
+<img src="icon/group.png"
+alt="Students"
+width="50">
+
+<h2>50K+</h2>
+
+<p>Students Placed</p>
+
+</div>
+
+
+<div class="stat-card">
+
+<img src="icon/star.png"
+alt="Rating"
+width="50">
+
+<h2>4.8/5</h2>
+
+<p>Student Rating</p>
+
+</div>
 
 </section>
 
 
-<!-- ================== COMPANY SECTION ================== -->
+<!-- ================= COMPANY SECTION ================= -->
 
-<section class="company-section" id="companies">
+<section class="company-section"
+id="companies">
 
-    <span class="title-small">EXPLORE THE BEST</span>
+<span class="title-small">
+EXPLORE THE BEST
+</span>
 
-    <h1>Explore Top 8 Companies</h1>
+<h1>
+Explore Top 8 Companies
+</h1>
 
-    <div class="company-container">
 
-        <div class="company-card">
+<div class="company-container">
 
-            <img src="image/Google.jpg">
 
-            <h3>Google</h3>
+<div class="company-card">
 
-            <p>Explore Google history, jobs, salary, branches and interview questions.</p>
+<img src="image/Google.jpg">
 
-            <a href="google.php">View Details</a>
+<h3>Google</h3>
 
-        </div>
+<p>
+Explore Google history, jobs, salary,
+branches and interview questions.
+</p>
 
-        <div class="company-card">
+<a href="google.php">
+View Details
+</a>
 
-            <img src="image/Microsoft.png">
+</div>
 
-            <h3>Microsoft</h3>
 
-            <p>Learn about Microsoft careers, salary packages and opportunities.</p>
+<div class="company-card">
 
-            <a href="microsoft.php">View Details</a>
+<img src="image/Microsoft.png">
 
-        </div>
+<h3>Microsoft</h3>
 
-        <div class="company-card">
+<p>
+Learn about Microsoft careers,
+salary packages and opportunities.
+</p>
 
-            <img src="image/Amazon.png">
+<a href="microsoft.php">
+View Details
+</a>
 
-            <h3>Amazon</h3>
+</div>
 
-            <p>Explore Amazon jobs, salary and career opportunities.</p>
 
-            <a href="amazon.php">View Details</a>
+<div class="company-card">
 
-        </div>
+<img src="image/Amazon.png">
 
-        <div class="company-card">
+<h3>Amazon</h3>
 
-            <img src="image/TCS.jpg">
+<p>
+Explore Amazon jobs, salary
+and career opportunities.
+</p>
 
-            <h3>TCS</h3>
+<a href="amazon.php">
+View Details
+</a>
 
-            <p>Know about TCS jobs, salary, branches and career growth.</p>
+</div>
 
-            <a href="tcs.php">View Details</a>
 
-        </div>
+<div class="company-card">
 
-        <div class="company-card">
+<img src="image/TCS.jpg">
 
-            <img src="image/infosys.jpg">
+<h3>TCS</h3>
 
-            <h3>Infosys</h3>
+<p>
+Know about TCS jobs, salary,
+branches and career growth.
+</p>
 
-            <p>Explore Infosys job profiles, salaries and career opportunities.</p>
+<a href="tcs.php">
+View Details
+</a>
 
-            <a href="infosys.php">View Details</a>
+</div>
 
-        </div>
 
-        <div class="company-card">
+<div class="company-card">
 
-            <img src="image/Wipro.jpg">
+<img src="image/infosys.jpg">
 
-            <h3>Wipro</h3>
+<h3>Infosys</h3>
 
-            <p>Learn about Wipro careers, salary and interview process.</p>
+<p>
+Explore Infosys job profiles,
+salaries and career opportunities.
+</p>
 
-            <a href="wipro.php">View Details</a>
+<a href="infosys.php">
+View Details
+</a>
 
-        </div>
+</div>
 
-        <div class="company-card">
 
-            <img src="image/cognizant.webp">
+<div class="company-card">
 
-            <h3>Cognizant</h3>
+<img src="image/Wipro.jpg">
 
-            <p>Explore Cognizant jobs, career and interview information.</p>
+<h3>Wipro</h3>
 
-            <a href="cognizant.php">View Details</a>
+<p>
+Learn about Wipro careers,
+salary and interview process.
+</p>
 
-        </div>
+<a href="wipro.php">
+View Details
+</a>
 
-        <div class="company-card">
+</div>
 
-            <img src="image/Accenture.png">
 
-            <h3>Accenture</h3>
+<div class="company-card">
 
-            <p>Know about Accenture jobs, salary and career opportunities.</p>
+<img src="image/cognizant.webp">
 
-            <a href="accenture.php">View Details</a>
+<h3>Cognizant</h3>
 
-        </div>
+<p>
+Explore Cognizant jobs, career
+and interview information.
+</p>
 
-    </div>
+<a href="cognizant.php">
+View Details
+</a>
 
-</section<!-- ================= FOOTER ================= -->
+</div>
+
+
+<div class="company-card">
+
+<img src="image/Accenture.png">
+
+<h3>Accenture</h3>
+
+<p>
+Know about Accenture jobs,
+salary and career opportunities.
+</p>
+
+<a href="accenture.php">
+View Details
+</a>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- ================= NEW FOOTER ================= -->
 
 <footer>
 
+
 <div class="footer-container">
 
-<div>
+
+<!-- ABOUT -->
+
+<div class="footer-box">
 
 <h2>NEXT STEP</h2>
 
-<p>Your Journey to a Successful Career Starts Here.</p>
+<p>
+Your Journey to a Successful Career Starts Here.
+</p>
+
+<p>
+Explore top companies, prepare for interviews,
+build your resume and take your career
+to the next level.
+</p>
+
+
+<div class="social">
+
+<a href="#" aria-label="Facebook">
+<i class="fa-brands fa-facebook-f"></i>
+</a>
+
+<a href="#" aria-label="Instagram">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<a href="#" aria-label="LinkedIn">
+<i class="fa-brands fa-linkedin-in"></i>
+</a>
+
+<a href="#" aria-label="GitHub">
+<i class="fa-brands fa-github"></i>
+</a>
 
 </div>
 
-<div>
+</div>
+
+
+<!-- QUICK LINKS -->
+
+<div class="footer-box">
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">
 
-<a href="career.php">Career</a>
+<i class="fa-solid fa-house"></i>
 
-<a href="company.php">Company</a>
+Home
 
-<a href="resume-builder.php">Resume Builder</a>
+</a>
 
-<a href="interview.php">Interview Practice</a>
+<a href="career.php">
 
-<a href="feedback.php">Feedback</a>
+<i class="fa-solid fa-briefcase"></i>
+
+Career
+
+</a>
+
+<a href="company.php">
+
+<i class="fa-solid fa-building"></i>
+
+Companies
+
+</a>
+
+<a href="resume-builder.php">
+
+<i class="fa-solid fa-file-lines"></i>
+
+Resume Builder
+
+</a>
+
+<a href="interview.php">
+
+<i class="fa-solid fa-code"></i>
+
+Interview Practice
+
+</a>
+
+<a href="feedback.php">
+
+<i class="fa-solid fa-comment-dots"></i>
+
+Feedback
+
+</a>
 
 </div>
 
-<div>
 
-<h3>Contact</h3>
+<!-- CONTACT -->
 
-<p>Email : nextstep@gmail.com</p>
+<div class="footer-box">
 
-<p>Kolhapur, Maharashtra</p>
+<h3>Contact Us</h3>
 
-</div>
+<p>
 
-</div>
+<i class="fa-solid fa-envelope"></i>
 
-<hr>
+nextstep@gmail.com
 
-<p class="copy">
-Copyright © 2026 NEXT STEP | All Rights Reserved.
 </p>
+
+
+<p>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Kolhapur, Maharashtra
+
+</p>
+
+
+<p>
+
+<i class="fa-solid fa-phone"></i>
+
++91 7499794215
+
+</p>
+
+
+
+</div>
+
+
+</div>
+
+
+<!-- FOOTER BOTTOM -->
+
+<div class="footer-bottom">
+
+<p>
+
+Copyright © 2026
+
+<strong>NEXT STEP</strong>
+
+| All Rights Reserved.
+
+</p>
+
+</div>
+
 
 </footer>
 
+
+<!-- ================= SCROLL BUTTON ================= -->
+
+<button id="topBtn">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+<script>
+
+let topBtn =
+document.getElementById("topBtn");
+
+
+window.onscroll = function(){
+
+if(document.documentElement.scrollTop > 250){
+
+topBtn.style.display = "block";
+
+}
+
+else{
+
+topBtn.style.display = "none";
+
+}
+
+};
+
+
+topBtn.onclick = function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+</script>
+
+
 </body>
+
 </html>
+

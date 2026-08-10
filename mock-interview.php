@@ -504,7 +504,7 @@ grid-template-columns:1fr;
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li><a href="home.php">Home</a></li>
 <li><a href="career.php">Career</a></li>
 <li><a href="company.php">Company</a></li>
 <li><a href="resume-builder.php">Resume Builder</a></li>
@@ -799,7 +799,7 @@ Practice mock interviews, improve communication skills and build interview confi
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">Home</a>
 <a href="career.php">Career</a>
 <a href="company.php">Company</a>
 <a href="resume-builder.php">Resume Builder</a>

@@ -690,7 +690,7 @@ overflow-x:auto;
 
 <ul>
 
-<li><a href="index.php">Home</a></li>
+<li><a href="home.php">Home</a></li>
 
 <li><a href="career.php">Career</a></li>
 
@@ -728,6 +728,8 @@ global offices and interview preparation.
 Explore Amazon
 
 </a>
+<a href="#about" class="hero-btn">
+Interview Question</a>
 
 </div>
 
@@ -1119,7 +1121,7 @@ Top 50 Important Interview Questions and placement preparation.
 
 </p>
 
-<a href="interview_questions.php" class="hero-btn">
+<a href="amazon_interview_question.php" class="hero-btn">
 
 View Top 50 Interview Questions ?
 
@@ -1157,7 +1159,7 @@ Your Journey to a Successful Career Starts Here.
 
 <h3>Quick Links</h3>
 
-<a href="index.php">Home</a>
+<a href="home.php">Home</a>
 <a href="career.php">Career</a>
 <a href="company.php">Company</a>
 <a href="resume-builder.php">Resume Builder</a>
