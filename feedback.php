@@ -674,6 +674,8 @@ footer hr{
                 <a href="feedback.php" class="active">Feedback</a>
             </li>
 
+            <li><a href="logout.php">Logout</a></li>
+
         </ul>
 
     </nav>

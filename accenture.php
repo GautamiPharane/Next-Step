@@ -584,7 +584,7 @@ font-size:42px;
 <li><a href="resume-builder.php">Resume Builder</a></li>
 <li><a href="interview.php">Interview Practice</a></li>
 <li><a href="feedback.php">Feedback</a></li>
-
+<li><a href="logout.php">Logout</a></li>
 </ul>
 
 </nav>
@@ -1052,7 +1052,7 @@ Your Journey to a Successful Career Starts Here.
 </div>
 
 <div class="copy">
-Copyright © 2026 NEXT STEP | All Rights Reserved.
+Copyright ï¿½ 2026 NEXT STEP | All Rights Reserved.
 </div>
 
 </footer>

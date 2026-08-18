@@ -647,7 +647,7 @@ footer span{
         <a href="Interview.php">Interview</a>
 
         <a href="feedback.php">Feedback</a>
-
+        <a href="logout.php">Logout</a>
     </nav>
 
 </header>

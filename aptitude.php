@@ -509,7 +509,7 @@ grid-template-columns:1fr;
 <li><a href="resume-builder.php">Resume Builder</a></li>
 <li><a href="interview.php">Interview</a></li>
 <li><a href="feedback.php">Feedback</a></li>
-
+<li><a href="logout.php">Logout</a></li>
 </ul>
 
 </nav>

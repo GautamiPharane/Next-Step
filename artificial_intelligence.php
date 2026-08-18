@@ -149,7 +149,7 @@ width:100%;
 <li><a href="interview.php">Interview Practice</a></li>
 
 <li><a href="feedback.php">Feedback</a></li>li>
-
+<li><a href="logout.php">Logout</a></li>
 </ul>
 
 </nav>

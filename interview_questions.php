@@ -918,7 +918,7 @@ Interview Practice
 <li>
 <a href="feedback.php">Feedback</a>
 </li>
-
+<li><a href="logout.php">Logout</a></li>
 </ul>
 
 </nav>

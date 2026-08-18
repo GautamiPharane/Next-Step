@@ -530,7 +530,8 @@ footer{
 <li><a href="company.php">Company</a></li>
 <li><a href="resume-builder.php">Resume Builder</a></li>
 <li><a href="interview.php">Interview Practice</a></li><li>
-<a href="feedback.php">Feedback</a></li></ul></nav></header>
+<a href="feedback.php">Feedback</a></li>
+<li><a href="logout.php">Logout</a></li></ul></nav></header>
 <!-- ================= HERO ================= -->
 <section class="interview-hero"><div class="interview-hero-content">
 <img src="image/Microsoft.png"

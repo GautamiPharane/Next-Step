@@ -701,7 +701,7 @@ overflow-x:auto;
 <li><a href="interview.php">Interview Practice</a></li>
 
 <li><a href="feedback.php">Feedback</a></li>
-
+<li><a href="logout.php">Logout</a></li>
 </ul>
 
 </nav>
@@ -1198,7 +1198,7 @@ Your Journey to a Successful Career Starts Here.
 
 <div class="copy">
 
-Copyright © 2026 NEXT STEP |
+Copyright ï¿½ 2026 NEXT STEP |
 All Rights Reserved.
 
 </div>

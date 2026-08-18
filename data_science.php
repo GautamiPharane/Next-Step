@@ -142,6 +142,7 @@ width:100%;
 <li><a href="company.php">Company</a></li>
 <li><a href="feddback.php">feedback</a>
 <li><a href="contact.php">Contact</a></li>
+<li><a href="logout.php">Logout</a></li>
 </ul>
 
 </nav>

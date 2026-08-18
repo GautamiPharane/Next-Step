@@ -1,11 +1,9 @@
 <?php
-
-$conn = mysqli_connect("localhost","root","","NextStep");
-
-if(!$conn)
+$conn=mysqli_connect("localhost","root","","NextStep");
+if($conn->connect_error)
 {
-    die("Connection Failed");
+	die("connection failed".$conn->connect_error);
 }
-
-?>
-
+ 
+ ?>
+ 
